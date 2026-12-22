@@ -8,7 +8,8 @@ use strum::router::{Ask, Conn, choices};
 const NOW: i64 = 1_798_000_000_000;
 
 fn row(id: &str, scores: Option<(i64, Option<i64>, Option<i64>)>, out: f64, makes: &[&str], age: i64) -> Value {
-    let mut r = json!({ "id": id, "created": NOW / 1000 - age, "architecture": { "output_modalities": makes }, "pricing": { "prompt": (out / 5.0 / 1e6).to_string(), "completion": (out / 1e6).to_string() } });
+    let mut r =
+        json!({ "id": id, "created": NOW / 1000 - age, "architecture": { "output_modalities": makes }, "pricing": { "prompt": (out / 5.0 / 1e6).to_string(), "completion": (out / 1e6).to_string() } });
     if let Some((iq, code, web)) = scores {
         let sites = web.map(|w| json!({ "arena": "models", "category": "website", "elo": w })).into_iter().collect::<Vec<_>>();
         r["benchmarks"] = json!({ "artificial_analysis": { "intelligence_index": iq, "coding_agent_index": code }, "design_arena": sites });

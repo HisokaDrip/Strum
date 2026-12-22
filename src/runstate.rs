@@ -219,15 +219,40 @@ impl Set {
 #[derive(Clone, Debug, Serialize)]
 #[serde(tag = "k", rename_all = "lowercase")]
 pub enum Event {
-    Plan { plan: PlanNote, parts: Vec<Part> },
-    Add { part: Box<Part> },
-    Part { id: String, set: Box<Set> },
-    Text { id: String, text: String },
-    Note { id: String, text: String },
-    Source { id: String, source: Link, cited: bool },
-    Files { id: String, files: Vec<String> },
-    Result { result: Outcome },
-    Reset { ids: Vec<String> },
+    Plan {
+        plan: PlanNote,
+        parts: Vec<Part>,
+    },
+    Add {
+        part: Box<Part>,
+    },
+    Part {
+        id: String,
+        set: Box<Set>,
+    },
+    Text {
+        id: String,
+        text: String,
+    },
+    Note {
+        id: String,
+        text: String,
+    },
+    Source {
+        id: String,
+        source: Link,
+        cited: bool,
+    },
+    Files {
+        id: String,
+        files: Vec<String>,
+    },
+    Result {
+        result: Outcome,
+    },
+    Reset {
+        ids: Vec<String>,
+    },
     Status {
         status: Status,
         at: i64,

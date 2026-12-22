@@ -5,6 +5,7 @@
 //! lengths and pattern library would give other answers for emoji, accents and unusual spaces.
 
 use regress::{Match, Regex};
+use serde::de::DeserializeOwned;
 use serde::{Deserialize, Deserializer, Serialize, Serializer};
 use serde_json::Value;
 
@@ -286,6 +287,41 @@ pub fn string(v: &Value) -> String {
 /// `String(v || '')`
 pub fn string_or_empty(v: &Value) -> String {
     if truthy(v) { string(v) } else { String::new() }
+}
+
+/* ---------- JSON with half a character in it ---------- */
+
+/// JSON.parse. JavaScript cuts text between the two halves of an emoji without a thought and saves the half as
+/// "\\ud83d". Rust text cannot hold that, so the half becomes the usual replacement mark.
+pub fn parse_json<T: DeserializeOwned>(json: &str) -> serde_json::Result<T> {
+    serde_json::from_str(json).or_else(|e| match mend_halves(json, |_| char::REPLACEMENT_CHARACTER) {
+        Some(mended) => serde_json::from_str(&mended),
+        None => Err(e),
+    })
+}
+
+/// Replaces every half that stands alone. Nothing when there is none.
+pub fn mend_halves(json: &str, with: impl Fn(u16) -> char) -> Option<String> {
+    let code = |at: usize| json.get(at..at + 6).filter(|s| s.starts_with("\\u")).and_then(|s| u16::from_str_radix(&s[2..], 16).ok());
+    let bytes = json.as_bytes();
+    let (mut out, mut from, mut i) = (String::new(), 0, 0);
+    while i < bytes.len() {
+        if bytes[i] != b'\\' {
+            i += 1;
+            continue;
+        }
+        match code(i) {
+            Some(0xd800..=0xdbff) if matches!(code(i + 6), Some(0xdc00..=0xdfff)) => i += 12,
+            Some(half @ 0xd800..=0xdfff) => {
+                out.push_str(&json[from..i]);
+                out.push(with(half));
+                i += 6;
+                from = i;
+            }
+            _ => i += 2,
+        }
+    }
+    (from > 0).then(|| out + &json[from..])
 }
 
 #[cfg(test)]

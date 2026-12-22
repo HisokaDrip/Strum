@@ -6,3 +6,5 @@
 - Atkinson Hyperlegible Next and Mono, SIL Open Font Licence. The full text is in `app/fonts/LICENSE.txt`.
 
 The poster in the sample run was drawn with code for this app. Its lettering uses the font Shrikhand, SIL Open Font Licence.
+
+The 139 Rust libraries inside `strum.exe` and all their licence texts are in [THIRD-PARTY-RUST.txt](THIRD-PARTY-RUST.txt).

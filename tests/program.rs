@@ -6,7 +6,7 @@ mod common;
 
 use std::io::{Read, Write};
 use std::net::{TcpListener, TcpStream};
-use std::path::Path;
+use std::path::{Path, PathBuf};
 use std::process::{Child, Command, Output, Stdio};
 use std::time::{Duration, Instant};
 
@@ -24,6 +24,10 @@ fn strum(program: &Path, home: &Path, args: &[&str]) -> Command {
     // No internet for today's scores: this address answers nobody.
     c.env("PATH", format!(r"{windows}\System32")).env("SystemRoot", windows).env("STRUM_SCORES", "http://127.0.0.1:9");
     c
+}
+/// STRUM_EXE chooses another file, for example the release build that people will download.
+fn the_program() -> PathBuf {
+    std::env::var_os("STRUM_EXE").map_or_else(|| env!("CARGO_BIN_EXE_strum").into(), PathBuf::from)
 }
 fn free_port() -> String {
     TcpListener::bind("127.0.0.1:0").unwrap().local_addr().unwrap().port().to_string()
@@ -59,7 +63,7 @@ fn said(o: Output) -> String {
 #[test]
 fn start_second_start_newer_copy_and_quit() {
     let (home, apps) = (TempDir::new(), TempDir::new());
-    let (home, program) = (home.path(), Path::new(env!("CARGO_BIN_EXE_strum")));
+    let (home, program) = (home.path(), &the_program());
     let port = free_port();
     let mut first = strum(program, home, &["--no-open", "--port", &port]).spawn().unwrap();
     let n = started(&first, home);
@@ -99,7 +103,7 @@ fn a_note_about_another_program_is_ignored() {
     let home = TempDir::new();
     std::fs::create_dir_all(home.path().join(".strum")).unwrap();
     std::fs::write(home.path().join(".strum/running.json"), format!(r#"{{"pid":{},"url":"http://127.0.0.1:{}/?t=x","dir":"x","version":"1.1.0"}}"#, std::process::id(), free_port())).unwrap();
-    let program = Path::new(env!("CARGO_BIN_EXE_strum"));
+    let program = &the_program();
     let mut child = strum(program, home.path(), &["--no-open", "--port", &free_port()]).spawn().unwrap();
     started(&child, home.path());
     child.kill().unwrap();

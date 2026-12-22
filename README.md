@@ -69,7 +69,7 @@ Version 1 needed Node.js. Version 2 has the same screen and the same data, but e
 | From start to the first page (middle of 15 starts) | 120 ms | 26 ms |
 | Memory when idle | 62 MB | 13 MB |
 | Memory after ten runs | 75 MB | 15 MB |
-| Size | 96 MB, with Node.js | 8.7 MB |
+| Size | 96 MB, with Node.js | 8.8 MB |
 
 This is the program behind the window. The window itself is Edge or Chrome and uses its own memory, the same as before. The AI models are not faster.
 

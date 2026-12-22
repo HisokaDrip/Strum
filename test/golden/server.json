@@ -481,7 +481,7 @@
     "cache-control": "no-cache"
    },
    "size": 31485,
-   "sha256": "96d49c7554b2909f0a5419b4cb24978f113d60e1c43d37496eb782e4f6b173cb"
+   "sha256": "7cb9085a96f6cd025b9d37d0fd0e2c74505f17abb26f8236e96fbd1efc8e7105"
   },
   {
    "request": {
@@ -2500,7 +2500,7 @@
      {
       "id": "ID",
       "title": "Fix my countdown script, paint a poster for it, and write the invite m",
-      "updatedAt": 1797913348136,
+      "updatedAt": 1797914253006,
       "runs": 1,
       "files": 6,
       "families": [
@@ -2529,8 +2529,8 @@
    "json": {
     "id": "ID",
     "title": "Fix my countdown script, paint a poster for it, and write the invite m",
-    "createdAt": 1797913348091,
-    "updatedAt": 1797913348136,
+    "createdAt": 1797914252927,
+    "updatedAt": 1797914253006,
     "runs": [
      {
       "id": "RUN",
@@ -2542,8 +2542,8 @@
       ],
       "mode": "auto",
       "priority": "best",
-      "startedAt": 1797913348091,
-      "endedAt": 1797913348132,
+      "startedAt": 1797914252927,
+      "endedAt": 1797914253002,
       "status": "done",
       "plan": {
        "solo": false,
@@ -2568,8 +2568,8 @@
         "via": "anthropic",
         "paidBy": "key",
         "status": "done",
-        "startedAt": 1797913348111,
-        "endedAt": 1797913348128,
+        "startedAt": 1797914252947,
+        "endedAt": 1797914252997,
         "text": "The timer went below zero because nothing stopped it. Now it stops at 0.\n\n```js file=countdown.js\nconst left = Math.max(0, end - Date.now());\n```",
         "files": [
          "countdown.js"
@@ -2602,8 +2602,8 @@
         "via": "openai",
         "paidBy": "key",
         "status": "done",
-        "startedAt": 1797913348121,
-        "endedAt": 1797913348127,
+        "startedAt": 1797914252988,
+        "endedAt": 1797914252996,
         "text": "",
         "files": [
          "poster.png"
@@ -2635,8 +2635,8 @@
         "via": "openai",
         "paidBy": "key",
         "status": "done",
-        "startedAt": 1797913348121,
-        "endedAt": 1797913348128,
+        "startedAt": 1797914252989,
+        "endedAt": 1797914252997,
         "text": "The timer went below zero because nothing stopped it. Now it stops at 0.\n\n```js file=countdown.js\nconst left = Math.max(0, end - Date.now());\n```",
         "files": [
          "countdown.js"
@@ -2671,8 +2671,8 @@
         "via": "openai",
         "paidBy": "key",
         "status": "done",
-        "startedAt": 1797913348128,
-        "endedAt": 1797913348130,
+        "startedAt": 1797914252997,
+        "endedAt": 1797914253000,
         "text": "The page is ready.\n\n```html file=index.html\n<!doctype html><html lang=\"en\"><title>Rooftop Friday</title><img src=\"poster.png\" alt=\"Poster\"><p>Come up on Friday.</p><script src=\"countdown.js\"></script></html>\n```",
         "files": [
          "index.html"
@@ -2706,25 +2706,25 @@
      "drawing.svg": {
       "mime": "image/svg+xml",
       "size": 41,
-      "at": 1797913348094,
+      "at": 1797914252929,
       "given": true
      },
      "two words.csv": {
       "mime": "text/csv",
       "size": 4,
-      "at": 1797913348095,
+      "at": 1797914252930,
       "given": true
      },
      "paper.pdf": {
       "mime": "application/pdf",
       "size": 4,
-      "at": 1797913348096,
+      "at": 1797914252931,
       "given": true
      },
      "poster.png": {
       "mime": "image/png",
       "size": 239,
-      "at": 1797913348127,
+      "at": 1797914252996,
       "by": "GPT Image 2.6 Sunburst",
       "family": "gpt",
       "ask": "A rooftop gig poster at dusk.",
@@ -2733,20 +2733,20 @@
      "countdown.js": {
       "mime": "text/javascript",
       "size": 44,
-      "at": 1797913348128,
-      "by": "Claude Opus 5.6",
-      "family": "claude"
+      "at": 1797914252997,
+      "by": "GPT-6.3 Astra",
+      "family": "gpt"
      },
      "index.html": {
       "mime": "text/html",
       "size": 164,
-      "at": 1797913348130,
+      "at": 1797914253000,
       "by": "GPT-6.3 Astra",
       "family": "gpt"
      }
     },
     "preview": "/preview/PASS/ID/",
-    "folder": "OUT\\2026-12-22 Fix my countdown script paint a poster for it an c00"
+    "folder": "OUT\\2026-12-22 Fix my countdown script paint a poster for it an vn8"
    }
   },
   {
@@ -4358,7 +4358,7 @@
      {
       "id": "ID",
       "title": "A new name",
-      "updatedAt": 1797913348181,
+      "updatedAt": 1797914253060,
       "runs": 1,
       "files": 6,
       "families": [

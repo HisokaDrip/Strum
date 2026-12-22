@@ -3,6 +3,7 @@
 
 mod common;
 
+use common::{shown, task};
 use std::sync::{Arc, Mutex};
 
 use axum::Router;
@@ -11,8 +12,7 @@ use axum::extract::{Request, State};
 use axum::http::Response;
 use serde_json::{Map, Value, json};
 use strum::providers::api::{self, Door};
-use strum::providers::{Effort, EventReader, File, Halves, Kind, ModelError, Out, Task, http_error};
-use strum::runstate::Link;
+use strum::providers::{EventReader, Halves, Kind, ModelError, Out, Task, http_error};
 
 fn golden(name: &str) -> Value {
     serde_json::from_str(&std::fs::read_to_string(format!("{}/test/golden/{name}.json", env!("CARGO_MANIFEST_DIR"))).unwrap()).unwrap()
@@ -54,39 +54,6 @@ async fn server() -> (Shared, Door) {
     (shared, door)
 }
 
-fn task(o: &Value) -> Task {
-    let text = |k: &str, or: &str| o[k].as_str().unwrap_or(or).to_string();
-    Task {
-        model: text("model", "m-1"),
-        system: text("system", ""),
-        prompt: text("prompt", ""),
-        files: o["files"]
-            .as_array()
-            .into_iter()
-            .flatten()
-            .map(|f| File { name: f["name"].as_str().unwrap().into(), mime: f["mime"].as_str().unwrap().into(), base64: f["base64"].as_str().unwrap().into() })
-            .collect(),
-        tools: o["tools"].as_array().into_iter().flatten().map(|t| t.as_str().unwrap().into()).collect(),
-        effort: match o["effort"].as_str() {
-            Some("quick") => Effort::Quick,
-            Some("deep") => Effort::Deep,
-            _ => Effort::Normal,
-        },
-        shape: text("shape", "auto"),
-    }
-}
-fn shown(o: Out) -> Value {
-    let link = |l: Link| json!(l);
-    match o {
-        Out::Text(t) => json!({ "text": t }),
-        Out::Thinking => json!({ "thinking": true }),
-        Out::Source(l) => json!({ "source": link(l) }),
-        Out::Found(l) => json!({ "found": link(l) }),
-        Out::Picture { base64, mime } => json!({ "picture": { "base64": base64, "mime": mime } }),
-        Out::Usage(u) => json!({ "usage": u }),
-        Out::Note(n) => json!({ "note": n }),
-    }
-}
 fn error(e: Option<&ModelError>) -> Value {
     e.map_or(Value::Null, |e| json!({ "kind": e.kind.name(), "message": e.message }))
 }

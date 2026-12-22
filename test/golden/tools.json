@@ -1,0 +1,2200 @@
+{
+ "cases": [
+  {
+   "fn": "claudeCode",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more",
+    "files": [
+     {
+      "name": "my \"shot\" é.png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.txt",
+      "mime": "text/plain",
+      "base64": "aGk="
+     }
+    ],
+    "tools": [
+     "web"
+    ],
+    "effort": "deep"
+   },
+   "lines": [
+    "{\"type\":\"system\",\"subtype\":\"init\"}",
+    "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_start\",\"content_block\":{\"type\":\"thinking\"}}}",
+    "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_delta\",\"delta\":{\"type\":\"thinking_delta\"}}}",
+    "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_start\",\"content_block\":{\"type\":\"text\"}}}",
+    "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_delta\",\"delta\":{\"type\":\"text_delta\",\"text\":\"One \"}}}",
+    "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_delta\",\"delta\":{\"type\":\"text_delta\",\"text\":\"two 🎸\"}}}",
+    "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_start\",\"content_block\":{\"type\":\"tool_use\"}}}",
+    "{\"type\":\"user\",\"tool_use_result\":{\"results\":[{\"url\":\"https://a.b/1\"},\"see https://a.b/2) and \\\"http://c.d/é\\\"\"]}}",
+    "{\"type\":\"user\",\"message\":{\"content\":[{\"type\":\"tool_result\",\"content\":\"https://e.f/x\\\\n\"}]}}",
+    "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_start\",\"content_block\":{\"type\":\"text\"}}}",
+    "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_delta\",\"delta\":{\"type\":\"text_delta\",\"text\":\"three\"}}}",
+    "{\"type\":\"result\",\"subtype\":\"success\",\"usage\":{\"input_tokens\":1,\"cache_read_input_tokens\":2,\"cache_creation_input_tokens\":3,\"output_tokens\":4}}"
+   ],
+   "sent": {
+    "path": "BIN/claude.exe",
+    "args": [
+     "-p",
+     "--input-format",
+     "stream-json",
+     "--output-format",
+     "stream-json",
+     "--include-partial-messages",
+     "--verbose",
+     "--model",
+     "m-1",
+     "--effort",
+     "high",
+     "--system-prompt-file",
+     "$DIR/system.txt",
+     "--tools",
+     "WebSearch,WebFetch",
+     "--allowedTools",
+     "WebSearch,WebFetch",
+     "--strict-mcp-config",
+     "--safe-mode",
+     "--no-session-persistence"
+    ],
+    "stdin": "{\"type\":\"user\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"image\",\"source\":{\"type\":\"base64\",\"media_type\":\"image/png\",\"data\":\"iVBORw0KGgo=\"}},{\"type\":\"document\",\"source\":{\"type\":\"base64\",\"media_type\":\"application/pdf\",\"data\":\"JVBERi0=\"}},{\"type\":\"text\",\"text\":\"Hi é 🎸 \\\"quoted\\\" %PATH% & more\"}]}}\n",
+    "unset": [
+     "ANTHROPIC_API_KEY",
+     "ANTHROPIC_AUTH_TOKEN",
+     "CLAUDECODE",
+     "CLAUDE_CODE_ENTRYPOINT"
+    ],
+    "cwd": true,
+    "files": {
+     "system.txt": "QmUga2luZC4KU2Vjb25kIGxpbmUgw6k="
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "thinking": true
+    },
+    {
+     "text": "One "
+    },
+    {
+     "text": "two 🎸"
+    },
+    {
+     "thinking": true
+    },
+    {
+     "found": {
+      "url": "https://a.b/1"
+     }
+    },
+    {
+     "found": {
+      "url": "https://a.b/2"
+     }
+    },
+    {
+     "found": {
+      "url": "http://c.d/é"
+     }
+    },
+    {
+     "found": {
+      "url": "https://e.f/x"
+     }
+    },
+    {
+     "text": "\n\nthree"
+    },
+    {
+     "usage": {
+      "in": 6,
+      "out": 4
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "claudeCode",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more",
+    "effort": "quick"
+   },
+   "lines": [
+    "not json",
+    "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_start\",\"content_block\":{\"type\":\"text\"}}}",
+    "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_delta\",\"delta\":{\"type\":\"text_delta\",\"text\":\"Hi\"}}}",
+    "{\"type\":\"result\",\"subtype\":\"success\",\"usage\":{\"input_tokens\":1,\"cache_read_input_tokens\":2,\"cache_creation_input_tokens\":3,\"output_tokens\":4},\"is_error\":true,\"result\":\"Claude AI usage limit reached|1798000000\"}"
+   ],
+   "sent": {
+    "path": "BIN/claude.exe",
+    "args": [
+     "-p",
+     "--input-format",
+     "stream-json",
+     "--output-format",
+     "stream-json",
+     "--include-partial-messages",
+     "--verbose",
+     "--model",
+     "m-1",
+     "--effort",
+     "low",
+     "--system-prompt-file",
+     "$DIR/system.txt",
+     "--tools",
+     "",
+     "--strict-mcp-config",
+     "--safe-mode",
+     "--no-session-persistence"
+    ],
+    "stdin": "{\"type\":\"user\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Hi é 🎸 \\\"quoted\\\" %PATH% & more\"}]}}\n",
+    "unset": [
+     "ANTHROPIC_API_KEY",
+     "ANTHROPIC_AUTH_TOKEN",
+     "CLAUDECODE",
+     "CLAUDE_CODE_ENTRYPOINT"
+    ],
+    "cwd": true,
+    "files": {
+     "system.txt": "QmUga2luZC4KU2Vjb25kIGxpbmUgw6k="
+    }
+   },
+   "out": [
+    {
+     "text": "Hi"
+    }
+   ],
+   "error": {
+    "kind": "limit",
+    "message": "Claude Code says your plan's limit is used up for now. Claude AI usage limit reached|1798000000"
+   }
+  },
+  {
+   "fn": "claudeCode",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more"
+   },
+   "lines": [
+    "{\"type\":\"result\",\"subtype\":\"error_max_turns\",\"errors\":[\"a\",\"b\"]}"
+   ],
+   "sent": {
+    "path": "BIN/claude.exe",
+    "args": [
+     "-p",
+     "--input-format",
+     "stream-json",
+     "--output-format",
+     "stream-json",
+     "--include-partial-messages",
+     "--verbose",
+     "--model",
+     "m-1",
+     "--effort",
+     "medium",
+     "--system-prompt-file",
+     "$DIR/system.txt",
+     "--tools",
+     "",
+     "--strict-mcp-config",
+     "--safe-mode",
+     "--no-session-persistence"
+    ],
+    "stdin": "{\"type\":\"user\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Hi é 🎸 \\\"quoted\\\" %PATH% & more\"}]}}\n",
+    "unset": [
+     "ANTHROPIC_API_KEY",
+     "ANTHROPIC_AUTH_TOKEN",
+     "CLAUDECODE",
+     "CLAUDE_CODE_ENTRYPOINT"
+    ],
+    "cwd": true,
+    "files": {
+     "system.txt": "QmUga2luZC4KU2Vjb25kIGxpbmUgw6k="
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "Claude Code stopped with an error. a b"
+   }
+  },
+  {
+   "fn": "claudeCode",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more"
+   },
+   "lines": [
+    "{\"type\":\"result\",\"subtype\":\"error_during_execution\"}"
+   ],
+   "code": 1,
+   "sent": {
+    "path": "BIN/claude.exe",
+    "args": [
+     "-p",
+     "--input-format",
+     "stream-json",
+     "--output-format",
+     "stream-json",
+     "--include-partial-messages",
+     "--verbose",
+     "--model",
+     "m-1",
+     "--effort",
+     "medium",
+     "--system-prompt-file",
+     "$DIR/system.txt",
+     "--tools",
+     "",
+     "--strict-mcp-config",
+     "--safe-mode",
+     "--no-session-persistence"
+    ],
+    "stdin": "{\"type\":\"user\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Hi é 🎸 \\\"quoted\\\" %PATH% & more\"}]}}\n",
+    "unset": [
+     "ANTHROPIC_API_KEY",
+     "ANTHROPIC_AUTH_TOKEN",
+     "CLAUDECODE",
+     "CLAUDE_CODE_ENTRYPOINT"
+    ],
+    "cwd": true,
+    "files": {
+     "system.txt": "QmUga2luZC4KU2Vjb25kIGxpbmUgw6k="
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "Claude Code stopped with an error. error_during_execution"
+   }
+  },
+  {
+   "fn": "claudeCode",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more"
+   },
+   "lines": [
+    "{\"type\":\"assistant\",\"message\":{\"model\":\"<synthetic>\",\"content\":[{\"type\":\"text\",\"text\":\"Not logged in · Please run /login\"}]}}"
+   ],
+   "code": 1,
+   "sent": {
+    "path": "BIN/claude.exe",
+    "args": [
+     "-p",
+     "--input-format",
+     "stream-json",
+     "--output-format",
+     "stream-json",
+     "--include-partial-messages",
+     "--verbose",
+     "--model",
+     "m-1",
+     "--effort",
+     "medium",
+     "--system-prompt-file",
+     "$DIR/system.txt",
+     "--tools",
+     "",
+     "--strict-mcp-config",
+     "--safe-mode",
+     "--no-session-persistence"
+    ],
+    "stdin": "{\"type\":\"user\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Hi é 🎸 \\\"quoted\\\" %PATH% & more\"}]}}\n",
+    "unset": [
+     "ANTHROPIC_API_KEY",
+     "ANTHROPIC_AUTH_TOKEN",
+     "CLAUDECODE",
+     "CLAUDE_CODE_ENTRYPOINT"
+    ],
+    "cwd": true,
+    "files": {
+     "system.txt": "QmUga2luZC4KU2Vjb25kIGxpbmUgw6k="
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "auth",
+    "message": "Claude Code is not signed in. Open a terminal and run: claude auth login"
+   }
+  },
+  {
+   "fn": "claudeCode",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more"
+   },
+   "lines": [],
+   "stderr": "\u001b[31mError: model m-1 not found\u001b[0m\n",
+   "code": 1,
+   "sent": {
+    "path": "BIN/claude.exe",
+    "args": [
+     "-p",
+     "--input-format",
+     "stream-json",
+     "--output-format",
+     "stream-json",
+     "--include-partial-messages",
+     "--verbose",
+     "--model",
+     "m-1",
+     "--effort",
+     "medium",
+     "--system-prompt-file",
+     "$DIR/system.txt",
+     "--tools",
+     "",
+     "--strict-mcp-config",
+     "--safe-mode",
+     "--no-session-persistence"
+    ],
+    "stdin": "{\"type\":\"user\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Hi é 🎸 \\\"quoted\\\" %PATH% & more\"}]}}\n",
+    "unset": [
+     "ANTHROPIC_API_KEY",
+     "ANTHROPIC_AUTH_TOKEN",
+     "CLAUDECODE",
+     "CLAUDE_CODE_ENTRYPOINT"
+    ],
+    "cwd": true,
+    "files": {
+     "system.txt": "QmUga2luZC4KU2Vjb25kIGxpbmUgw6k="
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "model",
+    "message": "Claude Code does not offer this model on your plan. Error: model m-1 not found"
+   }
+  },
+  {
+   "fn": "claudeCode",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more"
+   },
+   "lines": [],
+   "code": 3,
+   "sent": {
+    "path": "BIN/claude.exe",
+    "args": [
+     "-p",
+     "--input-format",
+     "stream-json",
+     "--output-format",
+     "stream-json",
+     "--include-partial-messages",
+     "--verbose",
+     "--model",
+     "m-1",
+     "--effort",
+     "medium",
+     "--system-prompt-file",
+     "$DIR/system.txt",
+     "--tools",
+     "",
+     "--strict-mcp-config",
+     "--safe-mode",
+     "--no-session-persistence"
+    ],
+    "stdin": "{\"type\":\"user\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Hi é 🎸 \\\"quoted\\\" %PATH% & more\"}]}}\n",
+    "unset": [
+     "ANTHROPIC_API_KEY",
+     "ANTHROPIC_AUTH_TOKEN",
+     "CLAUDECODE",
+     "CLAUDE_CODE_ENTRYPOINT"
+    ],
+    "cwd": true,
+    "files": {
+     "system.txt": "QmUga2luZC4KU2Vjb25kIGxpbmUgw6k="
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "Claude Code stopped with an error. exit code 3"
+   }
+  },
+  {
+   "fn": "claudeCode",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more"
+   },
+   "lines": [],
+   "sent": {
+    "path": "BIN/claude.exe",
+    "args": [
+     "-p",
+     "--input-format",
+     "stream-json",
+     "--output-format",
+     "stream-json",
+     "--include-partial-messages",
+     "--verbose",
+     "--model",
+     "m-1",
+     "--effort",
+     "medium",
+     "--system-prompt-file",
+     "$DIR/system.txt",
+     "--tools",
+     "",
+     "--strict-mcp-config",
+     "--safe-mode",
+     "--no-session-persistence"
+    ],
+    "stdin": "{\"type\":\"user\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Hi é 🎸 \\\"quoted\\\" %PATH% & more\"}]}}\n",
+    "unset": [
+     "ANTHROPIC_API_KEY",
+     "ANTHROPIC_AUTH_TOKEN",
+     "CLAUDECODE",
+     "CLAUDE_CODE_ENTRYPOINT"
+    ],
+    "cwd": true,
+    "files": {
+     "system.txt": "QmUga2luZC4KU2Vjb25kIGxpbmUgw6k="
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "Claude Code stopped with an error. It gave no answer."
+   }
+  },
+  {
+   "fn": "claudeCode",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more"
+   },
+   "lines": [
+    "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_delta\",\"delta\":{\"type\":\"text_delta\",\"text\":\"Half an answer\"}}}"
+   ],
+   "stderr": "broken pipe",
+   "code": 1,
+   "sent": {
+    "path": "BIN/claude.exe",
+    "args": [
+     "-p",
+     "--input-format",
+     "stream-json",
+     "--output-format",
+     "stream-json",
+     "--include-partial-messages",
+     "--verbose",
+     "--model",
+     "m-1",
+     "--effort",
+     "medium",
+     "--system-prompt-file",
+     "$DIR/system.txt",
+     "--tools",
+     "",
+     "--strict-mcp-config",
+     "--safe-mode",
+     "--no-session-persistence"
+    ],
+    "stdin": "{\"type\":\"user\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Hi é 🎸 \\\"quoted\\\" %PATH% & more\"}]}}\n",
+    "unset": [
+     "ANTHROPIC_API_KEY",
+     "ANTHROPIC_AUTH_TOKEN",
+     "CLAUDECODE",
+     "CLAUDE_CODE_ENTRYPOINT"
+    ],
+    "cwd": true,
+    "files": {
+     "system.txt": "QmUga2luZC4KU2Vjb25kIGxpbmUgw6k="
+    }
+   },
+   "out": [
+    {
+     "text": "Half an answer"
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "codexText",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more",
+    "files": [
+     {
+      "name": "my \"shot\" é.png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.txt",
+      "mime": "text/plain",
+      "base64": "aGk="
+     }
+    ],
+    "tools": [
+     "web"
+    ],
+    "effort": "deep"
+   },
+   "lines": [
+    "{\"type\":\"thread.started\",\"thread_id\":\"t-1\"}",
+    "{\"type\":\"turn.started\"}",
+    "{\"type\":\"item.started\",\"item\":{\"type\":\"reasoning\",\"text\":\"x\"}}",
+    "{\"type\":\"item.completed\",\"item\":{\"type\":\"web_search\",\"results\":[{\"url\":\"https://a.b\",\"title\":\"A\"},{\"title\":\"none\"},{\"url\":\"https://c.d\"}]}}",
+    "{\"type\":\"item.completed\",\"item\":{\"type\":\"web_search\"}}",
+    "{\"type\":\"item.completed\",\"item\":{\"type\":\"agent_message\",\"text\":\"First\"}}",
+    "{\"type\":\"item.completed\",\"item\":{\"type\":\"agent_message\",\"text\":\"\"}}",
+    "{\"type\":\"item.completed\",\"item\":{\"type\":\"agent_message\",\"text\":\"Second\"}}",
+    "{\"type\":\"turn.completed\",\"usage\":{\"input_tokens\":5,\"output_tokens\":6}}"
+   ],
+   "sent": {
+    "path": "BIN/codex.exe",
+    "args": [
+     "exec",
+     "--json",
+     "--ephemeral",
+     "--skip-git-repo-check",
+     "--sandbox",
+     "read-only",
+     "--ignore-user-config",
+     "--ignore-rules",
+     "--color",
+     "never",
+     "-c",
+     "approval_policy=\"never\"",
+     "-c",
+     "web_search=\"live\"",
+     "-c",
+     "model_reasoning_effort=\"high\"",
+     "-m",
+     "m-1",
+     "-C",
+     "$DIR",
+     "-i",
+     "$DIR/1-my_shot_.png",
+     "-"
+    ],
+    "stdin": "Be kind.\nSecond line é\n\nAnswer in your reply. Do not create or change any files and do not run commands, except to read these attached files in the current folder: 2-c.pdf.\n\nHi é 🎸 \"quoted\" %PATH% & more",
+    "unset": [
+     "OPENAI_API_KEY",
+     "CODEX_API_KEY"
+    ],
+    "cwd": true,
+    "files": {
+     "1-my_shot_.png": "iVBORw0KGgo=",
+     "2-c.pdf": "JVBERi0="
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "found": {
+      "url": "https://a.b",
+      "title": "A"
+     }
+    },
+    {
+     "found": {
+      "url": "https://c.d"
+     }
+    },
+    {
+     "text": "First"
+    },
+    {
+     "thinking": true
+    },
+    {
+     "text": "\n\nSecond"
+    },
+    {
+     "usage": {
+      "in": 5,
+      "out": 6
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "codexText",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more",
+    "effort": "quick"
+   },
+   "lines": [
+    "{\"type\":\"error\",\"message\":\"Reconnecting\"}",
+    "{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit.\"}}"
+   ],
+   "code": 1,
+   "sent": {
+    "path": "BIN/codex.exe",
+    "args": [
+     "exec",
+     "--json",
+     "--ephemeral",
+     "--skip-git-repo-check",
+     "--sandbox",
+     "read-only",
+     "--ignore-user-config",
+     "--ignore-rules",
+     "--color",
+     "never",
+     "-c",
+     "approval_policy=\"never\"",
+     "-c",
+     "web_search=\"disabled\"",
+     "-c",
+     "model_reasoning_effort=\"low\"",
+     "-m",
+     "m-1",
+     "-C",
+     "$DIR",
+     "-"
+    ],
+    "stdin": "Be kind.\nSecond line é\n\nAnswer in your reply. Do not create or change any files and do not run commands.\n\nHi é 🎸 \"quoted\" %PATH% & more",
+    "unset": [
+     "OPENAI_API_KEY",
+     "CODEX_API_KEY"
+    ],
+    "cwd": true,
+    "files": {}
+   },
+   "out": [],
+   "error": {
+    "kind": "limit",
+    "message": "Codex says your plan's limit is used up for now. You've hit your usage limit."
+   }
+  },
+  {
+   "fn": "codexText",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more"
+   },
+   "lines": [
+    "{\"type\":\"error\"}"
+   ],
+   "code": 1,
+   "sent": {
+    "path": "BIN/codex.exe",
+    "args": [
+     "exec",
+     "--json",
+     "--ephemeral",
+     "--skip-git-repo-check",
+     "--sandbox",
+     "read-only",
+     "--ignore-user-config",
+     "--ignore-rules",
+     "--color",
+     "never",
+     "-c",
+     "approval_policy=\"never\"",
+     "-c",
+     "web_search=\"disabled\"",
+     "-c",
+     "model_reasoning_effort=\"medium\"",
+     "-m",
+     "m-1",
+     "-C",
+     "$DIR",
+     "-"
+    ],
+    "stdin": "Be kind.\nSecond line é\n\nAnswer in your reply. Do not create or change any files and do not run commands.\n\nHi é 🎸 \"quoted\" %PATH% & more",
+    "unset": [
+     "OPENAI_API_KEY",
+     "CODEX_API_KEY"
+    ],
+    "cwd": true,
+    "files": {}
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "Codex stopped with an error. error"
+   }
+  },
+  {
+   "fn": "codexText",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more"
+   },
+   "lines": [],
+   "stderr": "Not logged in",
+   "code": 1,
+   "sent": {
+    "path": "BIN/codex.exe",
+    "args": [
+     "exec",
+     "--json",
+     "--ephemeral",
+     "--skip-git-repo-check",
+     "--sandbox",
+     "read-only",
+     "--ignore-user-config",
+     "--ignore-rules",
+     "--color",
+     "never",
+     "-c",
+     "approval_policy=\"never\"",
+     "-c",
+     "web_search=\"disabled\"",
+     "-c",
+     "model_reasoning_effort=\"medium\"",
+     "-m",
+     "m-1",
+     "-C",
+     "$DIR",
+     "-"
+    ],
+    "stdin": "Be kind.\nSecond line é\n\nAnswer in your reply. Do not create or change any files and do not run commands.\n\nHi é 🎸 \"quoted\" %PATH% & more",
+    "unset": [
+     "OPENAI_API_KEY",
+     "CODEX_API_KEY"
+    ],
+    "cwd": true,
+    "files": {}
+   },
+   "out": [],
+   "error": {
+    "kind": "auth",
+    "message": "Codex is not signed in. Open a terminal and run: codex login"
+   }
+  },
+  {
+   "fn": "codexImage",
+   "options": {
+    "prompt": "a kite \"é\"",
+    "shape": "3:4",
+    "files": [
+     {
+      "name": "my \"shot\" é.png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.txt",
+      "mime": "text/plain",
+      "base64": "aGk="
+     }
+    ]
+   },
+   "lines": [
+    "{\"type\":\"thread.started\",\"thread_id\":\"t-1\"}",
+    "{\"type\":\"item.completed\",\"item\":{\"type\":\"agent_message\",\"text\":\"done\"}}",
+    "{\"type\":\"turn.completed\",\"usage\":{\"input_tokens\":5,\"output_tokens\":6}}"
+   ],
+   "leave": {
+    "$HOME/.codex/generated_images/t-1/a.png": "b2xk",
+    "$HOME/.codex/generated_images/t-1/b.png": "bmV3",
+    "$HOME/.codex/generated_images/t-1/c.txt": "eA=="
+   },
+   "sent": {
+    "path": "BIN/codex.exe",
+    "args": [
+     "exec",
+     "--json",
+     "--ephemeral",
+     "--skip-git-repo-check",
+     "--sandbox",
+     "read-only",
+     "--ignore-user-config",
+     "--ignore-rules",
+     "--color",
+     "never",
+     "-c",
+     "approval_policy=\"never\"",
+     "-c",
+     "web_search=\"disabled\"",
+     "-c",
+     "model_reasoning_effort=\"low\"",
+     "-C",
+     "$DIR",
+     "-i",
+     "$DIR/1-my_shot_.png",
+     "-"
+    ],
+    "stdin": "Use your built-in image generation tool once to edit the attached picture in 3:4 shape. Do not write code and do not run commands. Do not describe the picture afterwards, just say \"done\".\n\na kite \"é\"",
+    "unset": [
+     "OPENAI_API_KEY",
+     "CODEX_API_KEY"
+    ],
+    "cwd": true,
+    "files": {
+     "1-my_shot_.png": "iVBORw0KGgo="
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "usage": {
+      "in": 5,
+      "out": 6
+     }
+    },
+    {
+     "picture": {
+      "base64": "bmV3"
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "codexImage",
+   "options": {
+    "prompt": "a kite \"é\"",
+    "shape": "auto"
+   },
+   "lines": [
+    "{\"type\":\"turn.completed\"}"
+   ],
+   "leave": {
+    "out.webp": "d2VicA=="
+   },
+   "sent": {
+    "path": "BIN/codex.exe",
+    "args": [
+     "exec",
+     "--json",
+     "--ephemeral",
+     "--skip-git-repo-check",
+     "--sandbox",
+     "read-only",
+     "--ignore-user-config",
+     "--ignore-rules",
+     "--color",
+     "never",
+     "-c",
+     "approval_policy=\"never\"",
+     "-c",
+     "web_search=\"disabled\"",
+     "-c",
+     "model_reasoning_effort=\"low\"",
+     "-C",
+     "$DIR",
+     "-"
+    ],
+    "stdin": "Use your built-in image generation tool once to make one picture. Do not write code and do not run commands. Do not describe the picture afterwards, just say \"done\".\n\na kite \"é\"",
+    "unset": [
+     "OPENAI_API_KEY",
+     "CODEX_API_KEY"
+    ],
+    "cwd": true,
+    "files": {}
+   },
+   "out": [
+    {
+     "usage": {
+      "in": 0,
+      "out": 0
+     }
+    },
+    {
+     "picture": {
+      "base64": "d2VicA=="
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "codexImage",
+   "options": {
+    "prompt": "a kite \"é\"",
+    "shape": "3:4"
+   },
+   "lines": [
+    "{\"type\":\"thread.started\",\"thread_id\":\"t-1\"}",
+    "{\"type\":\"item.completed\",\"item\":{\"type\":\"agent_message\",\"text\":\"I can't make that.\"}}",
+    "{\"type\":\"turn.completed\"}"
+   ],
+   "sent": {
+    "path": "BIN/codex.exe",
+    "args": [
+     "exec",
+     "--json",
+     "--ephemeral",
+     "--skip-git-repo-check",
+     "--sandbox",
+     "read-only",
+     "--ignore-user-config",
+     "--ignore-rules",
+     "--color",
+     "never",
+     "-c",
+     "approval_policy=\"never\"",
+     "-c",
+     "web_search=\"disabled\"",
+     "-c",
+     "model_reasoning_effort=\"low\"",
+     "-C",
+     "$DIR",
+     "-"
+    ],
+    "stdin": "Use your built-in image generation tool once to make one picture in 3:4 shape. Do not write code and do not run commands. Do not describe the picture afterwards, just say \"done\".\n\na kite \"é\"",
+    "unset": [
+     "OPENAI_API_KEY",
+     "CODEX_API_KEY"
+    ],
+    "cwd": true,
+    "files": {}
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "usage": {
+      "in": 0,
+      "out": 0
+     }
+    }
+   ],
+   "error": {
+    "kind": "refused",
+    "message": "Codex did not make a picture. I can't make that."
+   }
+  },
+  {
+   "fn": "codexImage",
+   "options": {
+    "prompt": "a kite \"é\"",
+    "shape": "3:4"
+   },
+   "lines": [
+    "{\"type\":\"item.completed\",\"item\":{\"type\":\"agent_message\",\"text\":\"done\"}}",
+    "{\"type\":\"turn.completed\"}"
+   ],
+   "sent": {
+    "path": "BIN/codex.exe",
+    "args": [
+     "exec",
+     "--json",
+     "--ephemeral",
+     "--skip-git-repo-check",
+     "--sandbox",
+     "read-only",
+     "--ignore-user-config",
+     "--ignore-rules",
+     "--color",
+     "never",
+     "-c",
+     "approval_policy=\"never\"",
+     "-c",
+     "web_search=\"disabled\"",
+     "-c",
+     "model_reasoning_effort=\"low\"",
+     "-C",
+     "$DIR",
+     "-"
+    ],
+    "stdin": "Use your built-in image generation tool once to make one picture in 3:4 shape. Do not write code and do not run commands. Do not describe the picture afterwards, just say \"done\".\n\na kite \"é\"",
+    "unset": [
+     "OPENAI_API_KEY",
+     "CODEX_API_KEY"
+    ],
+    "cwd": true,
+    "files": {}
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "usage": {
+      "in": 0,
+      "out": 0
+     }
+    }
+   ],
+   "error": {
+    "kind": "other",
+    "message": "Codex did not make a picture. done"
+   }
+  },
+  {
+   "fn": "codexImage",
+   "options": {
+    "prompt": "a kite \"é\"",
+    "shape": "3:4"
+   },
+   "lines": [
+    "{\"type\":\"turn.completed\"}"
+   ],
+   "sent": {
+    "path": "BIN/codex.exe",
+    "args": [
+     "exec",
+     "--json",
+     "--ephemeral",
+     "--skip-git-repo-check",
+     "--sandbox",
+     "read-only",
+     "--ignore-user-config",
+     "--ignore-rules",
+     "--color",
+     "never",
+     "-c",
+     "approval_policy=\"never\"",
+     "-c",
+     "web_search=\"disabled\"",
+     "-c",
+     "model_reasoning_effort=\"low\"",
+     "-C",
+     "$DIR",
+     "-"
+    ],
+    "stdin": "Use your built-in image generation tool once to make one picture in 3:4 shape. Do not write code and do not run commands. Do not describe the picture afterwards, just say \"done\".\n\na kite \"é\"",
+    "unset": [
+     "OPENAI_API_KEY",
+     "CODEX_API_KEY"
+    ],
+    "cwd": true,
+    "files": {}
+   },
+   "out": [
+    {
+     "usage": {
+      "in": 0,
+      "out": 0
+     }
+    }
+   ],
+   "error": {
+    "kind": "other",
+    "message": "Codex did not make a picture."
+   }
+  },
+  {
+   "fn": "grokText",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more",
+    "files": [
+     {
+      "name": "my \"shot\" é.png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.txt",
+      "mime": "text/plain",
+      "base64": "aGk="
+     }
+    ],
+    "tools": [
+     "x",
+     "web"
+    ],
+    "effort": "deep"
+   },
+   "lines": [
+    "{\"type\":\"thought\",\"data\":\"x\"}",
+    "{\"type\":\"text\",\"data\":\"One\"}",
+    "{\"type\":\"tool_call\"}",
+    "{\"type\":\"tool_call_update\",\"rawOutput\":{\"a\":\"https://x.com/1\"}}",
+    "{\"type\":\"tool_call_update\",\"content\":[\"https://x.com/2\"]}",
+    "{\"type\":\"tool_call_update\"}",
+    "{\"type\":\"text\",\"data\":\"Two\"}",
+    "{\"type\":\"end\",\"usage\":{\"total_tokens\":10,\"output_tokens\":4}}"
+   ],
+   "sent": {
+    "path": "BIN/grok.exe",
+    "args": [
+     "--prompt-file",
+     "$DIR/prompt.txt",
+     "--system-prompt-file",
+     "$DIR/system.txt",
+     "-m",
+     "m-1",
+     "--effort",
+     "high",
+     "--output-format",
+     "streaming-json",
+     "--no-auto-update",
+     "--no-subagents",
+     "--no-memory",
+     "--no-plan",
+     "--disallowed-tools",
+     "run_terminal_cmd,search_replace,write,image_gen,image_edit,image_to_video,reference_to_video",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "20"
+    ],
+    "stdin": "",
+    "unset": [
+     "XAI_API_KEY",
+     "GROK_CODE_XAI_API_KEY"
+    ],
+    "cwd": true,
+    "files": {
+     "1-my_shot_.png": "iVBORw0KGgo=",
+     "2-c.pdf": "JVBERi0=",
+     "system.txt": "QmUga2luZC4KU2Vjb25kIGxpbmUgw6k=",
+     "prompt.txt": "QXR0YWNoZWQgZmlsZXMgYXJlIGluIHRoZSBjdXJyZW50IGZvbGRlci4gUmVhZCB0aGVtIGZpcnN0OiAxLW15X3Nob3RfLnBuZywgMi1jLnBkZgoKSGkgw6kg8J+OuCAicXVvdGVkIiAlUEFUSCUgJiBtb3Jl"
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "text": "One"
+    },
+    {
+     "thinking": true
+    },
+    {
+     "found": {
+      "url": "https://x.com/1"
+     }
+    },
+    {
+     "found": {
+      "url": "https://x.com/2"
+     }
+    },
+    {
+     "text": "\n\nTwo"
+    },
+    {
+     "usage": {
+      "in": 6,
+      "out": 4
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "grokText",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more",
+    "effort": "quick"
+   },
+   "lines": [
+    "{\"type\":\"text\",\"data\":\"a\"}",
+    "{\"type\":\"end\"}"
+   ],
+   "sent": {
+    "path": "BIN/grok.exe",
+    "args": [
+     "--prompt-file",
+     "$DIR/prompt.txt",
+     "--system-prompt-file",
+     "$DIR/system.txt",
+     "-m",
+     "m-1",
+     "--effort",
+     "low",
+     "--output-format",
+     "streaming-json",
+     "--no-auto-update",
+     "--no-subagents",
+     "--no-memory",
+     "--no-plan",
+     "--disallowed-tools",
+     "run_terminal_cmd,search_replace,write,image_gen,image_edit,image_to_video,reference_to_video,web_search,web_fetch",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "3"
+    ],
+    "stdin": "",
+    "unset": [
+     "XAI_API_KEY",
+     "GROK_CODE_XAI_API_KEY"
+    ],
+    "cwd": true,
+    "files": {
+     "system.txt": "QmUga2luZC4KU2Vjb25kIGxpbmUgw6k=",
+     "prompt.txt": "SGkgw6kg8J+OuCAicXVvdGVkIiAlUEFUSCUgJiBtb3Jl"
+    }
+   },
+   "out": [
+    {
+     "text": "a"
+    },
+    {
+     "usage": {
+      "in": 0,
+      "out": 0
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "grokText",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more"
+   },
+   "lines": [
+    "Error: Not authenticated. Run grok login",
+    "plain words"
+   ],
+   "code": 1,
+   "sent": {
+    "path": "BIN/grok.exe",
+    "args": [
+     "--prompt-file",
+     "$DIR/prompt.txt",
+     "--system-prompt-file",
+     "$DIR/system.txt",
+     "-m",
+     "m-1",
+     "--effort",
+     "medium",
+     "--output-format",
+     "streaming-json",
+     "--no-auto-update",
+     "--no-subagents",
+     "--no-memory",
+     "--no-plan",
+     "--disallowed-tools",
+     "run_terminal_cmd,search_replace,write,image_gen,image_edit,image_to_video,reference_to_video,web_search,web_fetch",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "3"
+    ],
+    "stdin": "",
+    "unset": [
+     "XAI_API_KEY",
+     "GROK_CODE_XAI_API_KEY"
+    ],
+    "cwd": true,
+    "files": {
+     "system.txt": "QmUga2luZC4KU2Vjb25kIGxpbmUgw6k=",
+     "prompt.txt": "SGkgw6kg8J+OuCAicXVvdGVkIiAlUEFUSCUgJiBtb3Jl"
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "auth",
+    "message": "Grok is not signed in. Open a terminal and run: grok login"
+   }
+  },
+  {
+   "fn": "grokText",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more"
+   },
+   "lines": [
+    "{\"type\":\"text\",\"data\":\"a\"}",
+    "{\"type\":\"error\",\"message\":\"rate limit\"}"
+   ],
+   "sent": {
+    "path": "BIN/grok.exe",
+    "args": [
+     "--prompt-file",
+     "$DIR/prompt.txt",
+     "--system-prompt-file",
+     "$DIR/system.txt",
+     "-m",
+     "m-1",
+     "--effort",
+     "medium",
+     "--output-format",
+     "streaming-json",
+     "--no-auto-update",
+     "--no-subagents",
+     "--no-memory",
+     "--no-plan",
+     "--disallowed-tools",
+     "run_terminal_cmd,search_replace,write,image_gen,image_edit,image_to_video,reference_to_video,web_search,web_fetch",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "3"
+    ],
+    "stdin": "",
+    "unset": [
+     "XAI_API_KEY",
+     "GROK_CODE_XAI_API_KEY"
+    ],
+    "cwd": true,
+    "files": {
+     "system.txt": "QmUga2luZC4KU2Vjb25kIGxpbmUgw6k=",
+     "prompt.txt": "SGkgw6kg8J+OuCAicXVvdGVkIiAlUEFUSCUgJiBtb3Jl"
+    }
+   },
+   "out": [
+    {
+     "text": "a"
+    }
+   ],
+   "error": {
+    "kind": "limit",
+    "message": "Grok says your plan's limit is used up for now. rate limit"
+   }
+  },
+  {
+   "fn": "grokText",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more",
+    "files": [
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     }
+    ]
+   },
+   "lines": [
+    "{\"type\":\"text\",\"data\":\"read it\"}"
+   ],
+   "sent": {
+    "path": "BIN/grok.exe",
+    "args": [
+     "--prompt-file",
+     "$DIR/prompt.txt",
+     "--system-prompt-file",
+     "$DIR/system.txt",
+     "-m",
+     "m-1",
+     "--effort",
+     "medium",
+     "--output-format",
+     "streaming-json",
+     "--no-auto-update",
+     "--no-subagents",
+     "--no-memory",
+     "--no-plan",
+     "--disallowed-tools",
+     "run_terminal_cmd,search_replace,write,image_gen,image_edit,image_to_video,reference_to_video,web_search,web_fetch",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "20"
+    ],
+    "stdin": "",
+    "unset": [
+     "XAI_API_KEY",
+     "GROK_CODE_XAI_API_KEY"
+    ],
+    "cwd": true,
+    "files": {
+     "1-c.pdf": "JVBERi0=",
+     "system.txt": "QmUga2luZC4KU2Vjb25kIGxpbmUgw6k=",
+     "prompt.txt": "QXR0YWNoZWQgZmlsZXMgYXJlIGluIHRoZSBjdXJyZW50IGZvbGRlci4gUmVhZCB0aGVtIGZpcnN0OiAxLWMucGRmCgpIaSDDqSDwn464ICJxdW90ZWQiICVQQVRIJSAmIG1vcmU="
+    }
+   },
+   "out": [
+    {
+     "text": "read it"
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "grokImage",
+   "options": {
+    "prompt": "a kite \"é\"",
+    "shape": "3:4"
+   },
+   "lines": [
+    "{\"type\":\"tool_call\"}",
+    "{\"type\":\"tool_call_update\",\"status\":\"completed\",\"rawOutput\":{\"path\":\"$HOME/k.png\"}}",
+    "{\"type\":\"text\",\"data\":\"done\"}",
+    "{\"type\":\"end\"}"
+   ],
+   "leave": {
+    "$HOME/k.png": "a2l0ZQ=="
+   },
+   "sent": {
+    "path": "BIN/grok.exe",
+    "args": [
+     "--prompt-file",
+     "$DIR/prompt.txt",
+     "--output-format",
+     "streaming-json",
+     "--no-auto-update",
+     "--no-subagents",
+     "--no-memory",
+     "--no-plan",
+     "--tools",
+     "image_gen",
+     "--always-approve",
+     "--max-turns",
+     "6"
+    ],
+    "stdin": "",
+    "unset": [
+     "XAI_API_KEY",
+     "GROK_CODE_XAI_API_KEY"
+    ],
+    "cwd": true,
+    "files": {
+     "prompt.txt": "Q2FsbCB0aGUgaW1hZ2VfZ2VuIHRvb2wgZXhhY3RseSBvbmNlIHdpdGggYXNwZWN0X3JhdGlvICIzOjQiLiBUaGVuIHN0b3AgYW5kIHNheSAiZG9uZSIuIFRoZSBwaWN0dXJlOgoKYSBraXRlICLDqSI="
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "thinking": true
+    },
+    {
+     "thinking": true
+    },
+    {
+     "thinking": true
+    },
+    {
+     "picture": {
+      "base64": "a2l0ZQ=="
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "grokImage",
+   "options": {
+    "prompt": "a kite \"é\"",
+    "shape": "auto",
+    "files": [
+     {
+      "name": "my \"shot\" é.png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.txt",
+      "mime": "text/plain",
+      "base64": "aGk="
+     }
+    ]
+   },
+   "lines": [
+    "{\"type\":\"tool_call_update\",\"status\":\"failed\",\"rawOutput\":{\"message\":\"rate limit hit\"}}",
+    "{\"type\":\"end\"}"
+   ],
+   "sent": {
+    "path": "BIN/grok.exe",
+    "args": [
+     "--prompt-file",
+     "$DIR/prompt.txt",
+     "--output-format",
+     "streaming-json",
+     "--no-auto-update",
+     "--no-subagents",
+     "--no-memory",
+     "--no-plan",
+     "--tools",
+     "image_edit,read_file",
+     "--always-approve",
+     "--max-turns",
+     "6"
+    ],
+    "stdin": "",
+    "unset": [
+     "XAI_API_KEY",
+     "GROK_CODE_XAI_API_KEY"
+    ],
+    "cwd": true,
+    "files": {
+     "1-my_shot_.png": "iVBORw0KGgo=",
+     "prompt.txt": "Q2FsbCB0aGUgaW1hZ2VfZWRpdCB0b29sIGV4YWN0bHkgb25jZSBvbiAkRElSLzEtbXlfc2hvdF8ucG5nLiBUaGVuIHN0b3AgYW5kIHNheSAiZG9uZSIuIFRoZSBwaWN0dXJlOgoKYSBraXRlICLDqSI="
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "thinking": true
+    }
+   ],
+   "error": {
+    "kind": "limit",
+    "message": "Grok says your plan's limit is used up for now. rate limit hit"
+   }
+  },
+  {
+   "fn": "grokImage",
+   "options": {
+    "prompt": "a kite \"é\"",
+    "shape": "3:4"
+   },
+   "lines": [
+    "{\"type\":\"text\",\"data\":\"I will not\"}",
+    "{\"type\":\"end\"}"
+   ],
+   "sent": {
+    "path": "BIN/grok.exe",
+    "args": [
+     "--prompt-file",
+     "$DIR/prompt.txt",
+     "--output-format",
+     "streaming-json",
+     "--no-auto-update",
+     "--no-subagents",
+     "--no-memory",
+     "--no-plan",
+     "--tools",
+     "image_gen",
+     "--always-approve",
+     "--max-turns",
+     "6"
+    ],
+    "stdin": "",
+    "unset": [
+     "XAI_API_KEY",
+     "GROK_CODE_XAI_API_KEY"
+    ],
+    "cwd": true,
+    "files": {
+     "prompt.txt": "Q2FsbCB0aGUgaW1hZ2VfZ2VuIHRvb2wgZXhhY3RseSBvbmNlIHdpdGggYXNwZWN0X3JhdGlvICIzOjQiLiBUaGVuIHN0b3AgYW5kIHNheSAiZG9uZSIuIFRoZSBwaWN0dXJlOgoKYSBraXRlICLDqSI="
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "thinking": true
+    }
+   ],
+   "error": {
+    "kind": "other",
+    "message": "Grok did not make a picture. I will not"
+   }
+  },
+  {
+   "fn": "grokImage",
+   "options": {
+    "prompt": "a kite \"é\"",
+    "shape": "3:4"
+   },
+   "lines": [
+    "{\"type\":\"error\",\"message\":\"boom\"}"
+   ],
+   "code": 1,
+   "sent": {
+    "path": "BIN/grok.exe",
+    "args": [
+     "--prompt-file",
+     "$DIR/prompt.txt",
+     "--output-format",
+     "streaming-json",
+     "--no-auto-update",
+     "--no-subagents",
+     "--no-memory",
+     "--no-plan",
+     "--tools",
+     "image_gen",
+     "--always-approve",
+     "--max-turns",
+     "6"
+    ],
+    "stdin": "",
+    "unset": [
+     "XAI_API_KEY",
+     "GROK_CODE_XAI_API_KEY"
+    ],
+    "cwd": true,
+    "files": {
+     "prompt.txt": "Q2FsbCB0aGUgaW1hZ2VfZ2VuIHRvb2wgZXhhY3RseSBvbmNlIHdpdGggYXNwZWN0X3JhdGlvICIzOjQiLiBUaGVuIHN0b3AgYW5kIHNheSAiZG9uZSIuIFRoZSBwaWN0dXJlOgoKYSBraXRlICLDqSI="
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    }
+   ],
+   "error": {
+    "kind": "other",
+    "message": "Grok stopped with an error. boom"
+   }
+  },
+  {
+   "fn": "antigravityText",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more",
+    "files": [
+     {
+      "name": "my \"shot\" é.png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.txt",
+      "mime": "text/plain",
+      "base64": "aGk="
+     }
+    ],
+    "effort": "deep"
+   },
+   "lines": [
+    "{\"event\":\"step_update\",\"step_update\":{\"step_type\":\"thinking\"}}",
+    "{\"event\":\"step_update\",\"step_update\":{\"step_type\":\"agent_response\",\"text_delta\":\"Hi \"}}",
+    "{\"event\":\"step_update\",\"step_update\":{\"step_type\":\"agent_response\",\"text_delta\":\"there\"}}",
+    "{\"event\":\"result\",\"result\":{\"status\":\"SUCCESS\",\"response\":\"Hi there\",\"usage\":{\"input_tokens\":1,\"output_tokens\":2,\"thinking_tokens\":3}}}"
+   ],
+   "sent": {
+    "path": "BIN/agy.exe",
+    "args": [
+     "-p",
+     "Be kind.\nSecond line é\n\nAnswer in your reply. Do not create or change files and do not run commands. Attached files are in the current folder: 1-my_shot_.png, 2-c.pdf, 3-d.txt\n\nHi é 🎸 \"quoted\" %PATH% & more",
+     "--output-format",
+     "stream-json",
+     "--model",
+     "m-1",
+     "--effort",
+     "high"
+    ],
+    "stdin": "",
+    "unset": [],
+    "cwd": true,
+    "files": {
+     "1-my_shot_.png": "iVBORw0KGgo=",
+     "2-c.pdf": "JVBERi0=",
+     "3-d.txt": "aGk="
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "text": "Hi "
+    },
+    {
+     "text": "there"
+    },
+    {
+     "usage": {
+      "in": 1,
+      "out": 5
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "antigravityText",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more"
+   },
+   "lines": [
+    "{\"event\":\"result\",\"result\":{\"status\":\"SUCCESS\",\"response\":\"All at once\"}}"
+   ],
+   "sent": {
+    "path": "BIN/agy.exe",
+    "args": [
+     "-p",
+     "Be kind.\nSecond line é\n\nAnswer in your reply. Do not create or change files and do not run commands.\n\nHi é 🎸 \"quoted\" %PATH% & more",
+     "--output-format",
+     "stream-json",
+     "--model",
+     "m-1",
+     "--effort",
+     "medium"
+    ],
+    "stdin": "",
+    "unset": [],
+    "cwd": true,
+    "files": {}
+   },
+   "out": [
+    {
+     "text": "All at once"
+    },
+    {
+     "usage": {
+      "in": 0,
+      "out": 0
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "antigravityText",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more"
+   },
+   "lines": [
+    "{\"event\":\"result\",\"result\":{\"status\":\"ERROR\",\"error\":\"quota exceeded\"}}"
+   ],
+   "sent": {
+    "path": "BIN/agy.exe",
+    "args": [
+     "-p",
+     "Be kind.\nSecond line é\n\nAnswer in your reply. Do not create or change files and do not run commands.\n\nHi é 🎸 \"quoted\" %PATH% & more",
+     "--output-format",
+     "stream-json",
+     "--model",
+     "m-1",
+     "--effort",
+     "medium"
+    ],
+    "stdin": "",
+    "unset": [],
+    "cwd": true,
+    "files": {}
+   },
+   "out": [],
+   "error": {
+    "kind": "limit",
+    "message": "Antigravity says your plan's limit is used up for now. quota exceeded"
+   }
+  },
+  {
+   "fn": "antigravityText",
+   "options": {
+    "model": "m-1",
+    "system": "Be kind.\nSecond line é",
+    "prompt": "Hi é 🎸 \"quoted\" %PATH% & more"
+   },
+   "lines": [
+    "{\"event\":\"result\"}"
+   ],
+   "stderr": "authentication required",
+   "code": 1,
+   "sent": {
+    "path": "BIN/agy.exe",
+    "args": [
+     "-p",
+     "Be kind.\nSecond line é\n\nAnswer in your reply. Do not create or change files and do not run commands.\n\nHi é 🎸 \"quoted\" %PATH% & more",
+     "--output-format",
+     "stream-json",
+     "--model",
+     "m-1",
+     "--effort",
+     "medium"
+    ],
+    "stdin": "",
+    "unset": [],
+    "cwd": true,
+    "files": {}
+   },
+   "out": [],
+   "error": {
+    "kind": "auth",
+    "message": "Antigravity is not signed in. Open a terminal and run: agy"
+   }
+  }
+ ],
+ "checks": [
+  {
+   "id": "claude-code",
+   "text": "{\"loggedIn\":true,\"subscriptionType\":\"max\"}",
+   "stderr": "",
+   "code": 0,
+   "got": {
+    "installed": true,
+    "path": "BIN/claude.exe",
+    "ready": true,
+    "detail": "Signed in, max plan"
+   },
+   "sent": {
+    "path": "BIN/claude.exe",
+    "args": [
+     "auth",
+     "status"
+    ],
+    "stdin": "",
+    "unset": [
+     "ANTHROPIC_API_KEY",
+     "ANTHROPIC_AUTH_TOKEN",
+     "CLAUDECODE"
+    ],
+    "cwd": false,
+    "files": {}
+   }
+  },
+  {
+   "id": "claude-code",
+   "text": "note\n{\n \"loggedIn\": true\n}\n",
+   "stderr": "",
+   "code": 0,
+   "got": {
+    "installed": true,
+    "path": "BIN/claude.exe",
+    "ready": true,
+    "detail": "Signed in"
+   },
+   "sent": {
+    "path": "BIN/claude.exe",
+    "args": [
+     "auth",
+     "status"
+    ],
+    "stdin": "",
+    "unset": [
+     "ANTHROPIC_API_KEY",
+     "ANTHROPIC_AUTH_TOKEN",
+     "CLAUDECODE"
+    ],
+    "cwd": false,
+    "files": {}
+   }
+  },
+  {
+   "id": "claude-code",
+   "text": "{\"loggedIn\":false}",
+   "stderr": "",
+   "code": 1,
+   "got": {
+    "installed": true,
+    "path": "BIN/claude.exe",
+    "ready": false,
+    "detail": "Not signed in"
+   },
+   "sent": {
+    "path": "BIN/claude.exe",
+    "args": [
+     "auth",
+     "status"
+    ],
+    "stdin": "",
+    "unset": [
+     "ANTHROPIC_API_KEY",
+     "ANTHROPIC_AUTH_TOKEN",
+     "CLAUDECODE"
+    ],
+    "cwd": false,
+    "files": {}
+   }
+  },
+  {
+   "id": "claude-code",
+   "text": "nothing",
+   "stderr": "",
+   "code": 0,
+   "got": {
+    "installed": true,
+    "path": "BIN/claude.exe",
+    "ready": false,
+    "detail": "Not signed in"
+   },
+   "sent": {
+    "path": "BIN/claude.exe",
+    "args": [
+     "auth",
+     "status"
+    ],
+    "stdin": "",
+    "unset": [
+     "ANTHROPIC_API_KEY",
+     "ANTHROPIC_AUTH_TOKEN",
+     "CLAUDECODE"
+    ],
+    "cwd": false,
+    "files": {}
+   }
+  },
+  {
+   "id": "codex",
+   "text": "Logged in using ChatGPT",
+   "stderr": "",
+   "code": 0,
+   "got": {
+    "installed": true,
+    "path": "BIN/codex.exe",
+    "ready": true,
+    "detail": "Signed in with ChatGPT"
+   },
+   "sent": {
+    "path": "BIN/codex.exe",
+    "args": [
+     "login",
+     "status"
+    ],
+    "stdin": "",
+    "unset": [
+     "OPENAI_API_KEY"
+    ],
+    "cwd": false,
+    "files": {}
+   }
+  },
+  {
+   "id": "codex",
+   "text": "",
+   "stderr": "Logged in using an API key",
+   "code": 0,
+   "got": {
+    "installed": true,
+    "path": "BIN/codex.exe",
+    "ready": true,
+    "detail": "Signed in with an API key"
+   },
+   "sent": {
+    "path": "BIN/codex.exe",
+    "args": [
+     "login",
+     "status"
+    ],
+    "stdin": "",
+    "unset": [
+     "OPENAI_API_KEY"
+    ],
+    "cwd": false,
+    "files": {}
+   }
+  },
+  {
+   "id": "codex",
+   "text": "Not logged in",
+   "stderr": "",
+   "code": 1,
+   "got": {
+    "installed": true,
+    "path": "BIN/codex.exe",
+    "ready": false,
+    "detail": "Not signed in"
+   },
+   "sent": {
+    "path": "BIN/codex.exe",
+    "args": [
+     "login",
+     "status"
+    ],
+    "stdin": "",
+    "unset": [
+     "OPENAI_API_KEY"
+    ],
+    "cwd": false,
+    "files": {}
+   }
+  },
+  {
+   "id": "grok-cli",
+   "text": "Available models:\n  * grok-4.7 (default)\n  - grok-4.6\n",
+   "stderr": "",
+   "code": 0,
+   "got": {
+    "installed": true,
+    "path": "BIN/grok.exe",
+    "ready": true,
+    "models": [
+     "grok-4.7",
+     "grok-4.6"
+    ],
+    "detail": "Signed in"
+   },
+   "sent": {
+    "path": "BIN/grok.exe",
+    "args": [
+     "models"
+    ],
+    "stdin": "",
+    "unset": [
+     "XAI_API_KEY",
+     "GROK_CODE_XAI_API_KEY"
+    ],
+    "cwd": false,
+    "files": {}
+   }
+  },
+  {
+   "id": "grok-cli",
+   "text": "Available models:\n",
+   "stderr": "",
+   "code": 0,
+   "got": {
+    "installed": true,
+    "path": "BIN/grok.exe",
+    "ready": true,
+    "models": null,
+    "detail": "Signed in"
+   },
+   "sent": {
+    "path": "BIN/grok.exe",
+    "args": [
+     "models"
+    ],
+    "stdin": "",
+    "unset": [
+     "XAI_API_KEY",
+     "GROK_CODE_XAI_API_KEY"
+    ],
+    "cwd": false,
+    "files": {}
+   }
+  },
+  {
+   "id": "grok-cli",
+   "text": "You are not authenticated.\nAvailable models:\n * x",
+   "stderr": "",
+   "code": 0,
+   "got": {
+    "installed": true,
+    "path": "BIN/grok.exe",
+    "ready": false,
+    "models": null,
+    "detail": "Not signed in"
+   },
+   "sent": {
+    "path": "BIN/grok.exe",
+    "args": [
+     "models"
+    ],
+    "stdin": "",
+    "unset": [
+     "XAI_API_KEY",
+     "GROK_CODE_XAI_API_KEY"
+    ],
+    "cwd": false,
+    "files": {}
+   }
+  },
+  {
+   "id": "antigravity",
+   "text": "gemini-4-neon",
+   "stderr": "",
+   "code": 0,
+   "got": {
+    "installed": true,
+    "path": "BIN/agy.exe",
+    "ready": true,
+    "detail": "Signed in"
+   },
+   "sent": {
+    "path": "BIN/agy.exe",
+    "args": [
+     "models"
+    ],
+    "stdin": "",
+    "unset": [],
+    "cwd": false,
+    "files": {}
+   }
+  },
+  {
+   "id": "antigravity",
+   "text": "Please sign in",
+   "stderr": "",
+   "code": 0,
+   "got": {
+    "installed": true,
+    "path": "BIN/agy.exe",
+    "ready": false,
+    "detail": "Not signed in"
+   },
+   "sent": {
+    "path": "BIN/agy.exe",
+    "args": [
+     "models"
+    ],
+    "stdin": "",
+    "unset": [],
+    "cwd": false,
+    "files": {}
+   }
+  },
+  {
+   "id": "antigravity",
+   "text": "x",
+   "stderr": "",
+   "code": 1,
+   "got": {
+    "installed": true,
+    "path": "BIN/agy.exe",
+    "ready": false,
+    "detail": "Not signed in"
+   },
+   "sent": {
+    "path": "BIN/agy.exe",
+    "args": [
+     "models"
+    ],
+    "stdin": "",
+    "unset": [],
+    "cwd": false,
+    "files": {}
+   }
+  },
+  {
+   "id": "codex",
+   "text": null,
+   "stderr": "",
+   "code": 0,
+   "got": {
+    "installed": false,
+    "ready": false
+   },
+   "sent": {}
+  }
+ ]
+}

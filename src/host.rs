@@ -44,6 +44,7 @@ pub struct Host {
     pub home: PathBuf,
     pub data_dir: PathBuf,
     pub out_dir: PathBuf,
+    pub temp_dir: PathBuf,
     pub env: Env,
 }
 
@@ -90,7 +91,8 @@ pub async fn on_disk<T: Send + 'static>(f: impl FnOnce() -> T + Send + 'static) 
 
 impl Host {
     pub fn new(home: PathBuf, env: Env) -> Self {
-        Host { data_dir: home.join(".strum"), out_dir: home.join("Strum"), home, env }
+        let temp_dir = env.get("TEMP").map_or_else(std::env::temp_dir, PathBuf::from);
+        Host { data_dir: home.join(".strum"), out_dir: home.join("Strum"), temp_dir, home, env }
     }
 
     /* ---------- Saved things ---------- */

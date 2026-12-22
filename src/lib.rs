@@ -7,6 +7,7 @@ pub mod js;
 pub mod log;
 pub mod plan;
 pub mod plan_rules;
+pub mod programs;
 pub mod providers;
 pub mod rankings;
 pub mod router;

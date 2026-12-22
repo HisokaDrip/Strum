@@ -1,6 +1,7 @@
 //! The ways to reach the models, and the bits that every one of them needs.
 
 pub mod api;
+pub mod cli;
 
 use std::sync::Arc;
 use std::time::Duration;
@@ -242,8 +243,7 @@ impl EventReader {
         }
         let raw = std::mem::take(&mut self.data).join("\n");
         let done = raw == "[DONE]";
-        // Half a character is marked here and put together again by Halves.
-        let parsed = if done { None } else { serde_json::from_str(&raw).ok().or_else(|| serde_json::from_str(&js::mend_halves(&raw, mark)?).ok()) };
+        let parsed = if done { None } else { parse_event(&raw) };
         out.push(StreamEvent { event, data: parsed.unwrap_or(Value::String(raw)), done });
     }
 }
@@ -268,6 +268,10 @@ pub async fn read_events(mut reply: Reply, mut on: impl FnMut(StreamEvent) -> Re
     }
 }
 
+/// Reads one event. Half a character is marked and put together again by Halves.
+pub fn parse_event(raw: &str) -> Option<Value> {
+    serde_json::from_str(raw).ok().or_else(|| serde_json::from_str(&js::mend_halves(raw, mark)?).ok())
+}
 /// A stream may cut an emoji in two. The halves travel as marks in a range that is never used for text.
 fn mark(half: u16) -> char {
     char::from_u32(0x10_0000 + u32::from(half)).unwrap_or(char::REPLACEMENT_CHARACTER)

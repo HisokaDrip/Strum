@@ -113,11 +113,14 @@ impl Host {
     }
     /// Writes a new file next to the old one and swaps them, so a crash never leaves half a file.
     pub fn save<T: Serialize>(&self, name: &str, value: &T) -> io::Result<()> {
+        self.save_bytes(name, &serde_json::to_vec(value)?)
+    }
+    pub fn save_bytes(&self, name: &str, json: &[u8]) -> io::Result<()> {
         static COUNT: AtomicU64 = AtomicU64::new(0);
         fs::create_dir_all(&self.data_dir)?;
         let to = self.saved(name);
         let new = self.data_dir.join(format!("{name}.json.{}.{}.tmp", std::process::id(), COUNT.fetch_add(1, Ordering::Relaxed)));
-        let done = write_private(&new, &serde_json::to_vec(value)?).and_then(|()| patiently(|| fs::rename(&new, &to)));
+        let done = write_private(&new, json).and_then(|()| patiently(|| fs::rename(&new, &to)));
         if done.is_err() {
             let _ = fs::remove_file(&new);
         }

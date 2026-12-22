@@ -4,6 +4,7 @@
 //! Optional second source: a free Artificial Analysis key, for picture scores.
 
 use std::sync::Arc;
+use std::time::Duration;
 
 use chrono::{DateTime, SecondsFormat, Utc};
 use indexmap::IndexMap;
@@ -11,8 +12,9 @@ use serde::{Deserialize, Serialize};
 use serde_json::Value;
 
 use crate::catalog::{Model, Price, Source, catalog, family_of, from_feed_id, is_newer, lineage};
-use crate::js::{Num, number, round, string_or_empty, to_fixed};
+use crate::js::{self, Num, number, round, string_or_empty, to_fixed};
 use crate::re;
+use crate::web;
 
 pub const FEED_URL: &str = "https://openrouter.ai/api/v1/models";
 pub const AA_IMAGE_URL: &str = "https://artificialanalysis.ai/api/v2/media/text-to-image/models/free";
@@ -286,4 +288,26 @@ pub fn match_picture<'a>(label: &str, models: impl Iterator<Item = &'a Model>) -
         }
     }
     best.map(|(id, _)| id)
+}
+
+/// Gets today's scores from the internet. "base" is for tests. What could not be had is listed in "errors".
+pub async fn fetch_rankings(base: Option<&str>, key: Option<&str>) -> Rankings {
+    let at = |real: &str, test: &str| base.map_or_else(|| real.to_string(), |b| format!("{b}{test}"));
+    let feed = get_json(at(FEED_URL, "/feed"), None);
+    let image = async { Some(get_json(at(AA_IMAGE_URL, "/aa/image"), Some(key?)).await) };
+    let edit = async { Some(get_json(at(AA_EDIT_URL, "/aa/edit"), Some(key?)).await) };
+    let (feed, image, edit) = tokio::join!(feed, image, edit);
+    let mut errors = vec![];
+    let mut take = |r: Option<Result<Value, String>>| r?.map_err(|e| errors.push(e)).ok();
+    let (feed, image, edit) = (take(Some(feed)), take(image), take(edit));
+    Rankings { errors: Some(errors), ..build_rankings(feed.as_ref(), image.as_ref(), edit.as_ref(), Utc::now().timestamp_millis()) }
+}
+async fn get_json(url: String, key: Option<&str>) -> Result<Value, String> {
+    let mut headers = vec![("accept", "application/json".to_string())];
+    headers.extend(key.map(|k| ("x-api-key", k.to_string())));
+    let reply = web::send(&url, &headers, None, Duration::from_secs(45)).await.map_err(|e| e.0)?;
+    if reply.status != 200 {
+        return Err(format!("{} answered {}", url.split('/').nth(2).unwrap_or_default(), reply.status));
+    }
+    js::parse_json(&reply.text().await.map_err(|e| e.0)?).map_err(|e| e.to_string())
 }

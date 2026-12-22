@@ -1,6 +1,8 @@
 //! Strum: one request, the best AI model for each part, one finished result.
 
+pub mod brief;
 pub mod catalog;
+pub mod engine;
 pub mod files;
 pub mod host;
 pub mod js;

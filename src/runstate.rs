@@ -69,6 +69,9 @@ pub struct Part {
     pub notes: Vec<String>,
     pub error: Option<String>,
     pub thinking: bool,
+    /// Is this a picture that a text model draws as code? The parts that the engine adds do not have it.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub drawn: Option<bool>,
     #[serde(flatten)]
     pub extra: Map<String, Value>,
 }
@@ -94,6 +97,7 @@ impl Part {
             file: old.file,
             shape: old.shape,
             model: old.model,
+            drawn: old.drawn,
             extra: old.extra,
             ..Part::default()
         };

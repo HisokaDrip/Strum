@@ -23,11 +23,13 @@ const PLAN = { solo: false, why: 'Code, a picture and writing are different jobs
 export function answer(model, prompt, system = '') {
   if (/You plan work for a team/.test(prompt)) return /capital of france/i.test(prompt) ? '{"solo":true,"why":"A short question.","parts":[{"id":"a","title":"Answer","job":"chat"}]}' : /BLEND_ME/.test(prompt) ? JSON.stringify({ solo: false, why: 'Facts and writing.', brief: '', finish: 'blend', parts: [{ id: 'a', title: 'Look it up', job: 'research', ask: 'Find facts.' }, { id: 'b', title: 'Think it over', job: 'think', ask: 'Weigh them.' }] }) : `Here is the plan:\n\`\`\`json\n${JSON.stringify(PLAN)}\n\`\`\``;
   if (/Several AI models each did a part/.test(prompt)) return `Joined by ${model}. Everything in one place.`;
-  if (/Another AI model made the result below/.test(prompt)) return /FIND_BUG/.test(prompt) ? 'Fixed: the page had no title.\n\n```html file=index.html\n<!doctype html><title>Fixed</title><h1>Fixed page</h1>\n```' : 'OK';
+  if (/Another AI model made the result below/.test(prompt)) return /FIND_WORDS/.test(prompt) ? 'Fixed: a wrong name.\n\n```answer\nThe better words.\n```' : /FIND_BUG/.test(prompt) ? 'Fixed: the page had no title.\n\n```html file=index.html\n<!doctype html><title>Fixed</title><h1>Fixed page</h1>\n```' : 'OK';
   if (/describe pictures for people/.test(system)) return 'A rooftop at dusk with string lights. The words read "Rooftop Friday".';
   if (/Your part: Build the page/.test(prompt)) return 'The page is ready.\n\n```html file=index.html\n<!doctype html><html lang="en"><title>Rooftop Friday</title><img src="poster.png" alt="Poster"><p>Come up on Friday.</p><script src="countdown.js"></script></html>\n```';
   if (/countdown/i.test(prompt)) return 'The timer went below zero because nothing stopped it. Now it stops at 0.\n\n```js file=countdown.js\nconst left = Math.max(0, end - Date.now());\n```';
   if (/invite/i.test(prompt)) return 'Friday, 7 pm, on the roof. Bring a friend.';
+  if (/DRAW_ME/.test(prompt)) return 'Here it is:\n<svg viewBox="0 0 9 9" onload="x()"><script>1</script><circle r="4"/></svg>\nEnjoy.';
+  if (/SAY_NOTHING/.test(prompt)) return ' ';
   return `Hello from ${model}.`;
 }
 

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rooftop gig, Friday 8 pm</title>
+<style>
+  :root { --night: #1b0b29; --cream: #fff0cb; --gold: #ffc24d; --rust: #e4633f; }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; display: grid; grid-template-columns: min(46vw, 75vh) 1fr;
+    background: var(--night); color: var(--cream);
+    font: 18px/1.5 "Trebuchet MS", "Avenir Next", system-ui, sans-serif;
+  }
+  img { position: sticky; top: 0; width: 100%; height: auto; display: block; }
+  main { padding: clamp(24px, 4.5vw, 64px); display: grid; gap: 34px; align-content: center; max-width: 680px; }
+  h1 { font-size: clamp(30px, 3.6vw, 48px); line-height: 1.1; }
+  h2 { font-size: 21px; margin-bottom: 8px; }
+  .clock { font-size: clamp(20px, 2vw, 26px); display: flex; flex-wrap: wrap; gap: 0 .8em; align-items: baseline; }
+  .clock b { font-size: 2.5em; line-height: 1.15; color: var(--gold); font-variant-numeric: tabular-nums; }
+  table { border-collapse: collapse; width: 100%; }
+  td { padding: 9px 0; border-top: 2px solid #4a2455; }
+  td:first-child { width: 6em; color: var(--gold); font-weight: bold; }
+  button {
+    margin-top: 16px; min-height: 48px; padding: 0 22px; border: 0; border-radius: 24px;
+    background: var(--gold); color: var(--night); font: inherit; font-weight: bold; cursor: pointer;
+  }
+  button:hover { background: var(--cream); }
+  button:focus-visible { outline: 3px solid var(--rust); outline-offset: 3px; }
+  @media (max-width: 600px) {
+    body { grid-template-columns: 1fr; }
+    img { position: static; }
+  }
+</style>
+</head>
+<body>
+<img src="poster.webp" width="960" height="1280"
+  alt="Poster: Rooftop Gig, Friday 8 pm. A huge sun sits behind the city like the sound hole of a guitar, with six strings of lamps across it.">
+<main>
+  <h1>See you on the roof in</h1>
+  <p class="clock" role="timer">
+    <span><b id="days">0</b> days</span> <span><b id="hours">0</b> hours</span>
+    <span><b id="minutes">0</b> min</span> <span><b id="seconds">0</b> s</span>
+  </p>
+  <section>
+    <h2>Set times</h2>
+    <table>
+      <tr><td>7:30 pm</td><td>Doors</td></tr>
+      <tr><td>8:00 pm</td><td>The Water Tanks</td></tr>
+      <tr><td>8:50 pm</td><td>Auntie's Radio</td></tr>
+      <tr><td>10:15 pm</td><td>Last song</td></tr>
+    </table>
+  </section>
+  <section>
+    <h2>The invite</h2>
+    <p id="invite">Gig on my roof this Friday. Doors 7:30, The Water Tanks at 8, Auntie's Radio at 8:50, last song 10:15. Bring something warm, it gets windy up there. Tell me if you're coming so I can count chairs.</p>
+    <button type="button" onclick="copyInvite(this)">Copy the invite</button>
+  </section>
+</main>
+<script src="countdown.js"></script>
+<script>
+  async function copyInvite(button) {
+    const text = document.getElementById('invite').textContent;
+    try { await navigator.clipboard.writeText(text); button.textContent = 'Copied'; }
+    catch { getSelection().selectAllChildren(document.getElementById('invite')); button.textContent = 'Selected, press Ctrl+C'; }
+    setTimeout(() => { button.textContent = 'Copy the invite'; }, 2000);
+  }
+</script>
+</body>
+</html>

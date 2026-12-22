@@ -83,7 +83,7 @@ This is the program behind the window. The window itself is Edge or Chrome and u
 
 ## What was tested
 
-- 76 automatic tests on Windows 11, against stand-ins for every company's servers: splitting, joining, pictures, stopping, taking over, saving, security and starting twice.
+- 77 automatic tests on Windows 11, against stand-ins for every company's servers: splitting, joining, pictures, stopping, taking over, saving, security and starting twice.
 - The real Claude Code tool, also against a stand-in server: answers, pictures and stopping.
 - The window in real Microsoft Edge, side by side with version 1: the words on the screen are the same.
 - **Not tested:** full runs with real accounts, the real Codex and Grok tools with version 2, Antigravity, Windows 10, Mac and Linux.

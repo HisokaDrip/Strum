@@ -164,8 +164,8 @@
     "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
     "cache-control": "no-cache"
    },
-   "size": 1943,
-   "sha256": "d1fba56b2eca2368a1c18b262587388d009d8bbdfc57515153e69fe064a87fe4"
+   "size": 1975,
+   "sha256": "546f3a97c25c6ea33a0f278bf521698e990d359b06a6f7cc03080e7ffdab405b"
   },
   {
    "request": {
@@ -235,8 +235,8 @@
     "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
     "cache-control": "no-cache"
    },
-   "size": 1943,
-   "sha256": "d1fba56b2eca2368a1c18b262587388d009d8bbdfc57515153e69fe064a87fe4"
+   "size": 1975,
+   "sha256": "546f3a97c25c6ea33a0f278bf521698e990d359b06a6f7cc03080e7ffdab405b"
   },
   {
    "request": {
@@ -429,8 +429,8 @@
     "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
     "cache-control": "no-cache"
    },
-   "size": 1943,
-   "sha256": "d1fba56b2eca2368a1c18b262587388d009d8bbdfc57515153e69fe064a87fe4"
+   "size": 1975,
+   "sha256": "546f3a97c25c6ea33a0f278bf521698e990d359b06a6f7cc03080e7ffdab405b"
   },
   {
    "request": {
@@ -446,8 +446,8 @@
     "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
     "cache-control": "no-cache"
    },
-   "size": 1943,
-   "sha256": "d1fba56b2eca2368a1c18b262587388d009d8bbdfc57515153e69fe064a87fe4"
+   "size": 1975,
+   "sha256": "546f3a97c25c6ea33a0f278bf521698e990d359b06a6f7cc03080e7ffdab405b"
   },
   {
    "request": {
@@ -712,8 +712,8 @@
     "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
     "cache-control": "no-cache"
    },
-   "size": 1943,
-   "sha256": "d1fba56b2eca2368a1c18b262587388d009d8bbdfc57515153e69fe064a87fe4"
+   "size": 1975,
+   "sha256": "546f3a97c25c6ea33a0f278bf521698e990d359b06a6f7cc03080e7ffdab405b"
   },
   {
    "request": {
@@ -744,8 +744,8 @@
     "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
     "cache-control": "no-cache"
    },
-   "size": 1943,
-   "sha256": "d1fba56b2eca2368a1c18b262587388d009d8bbdfc57515153e69fe064a87fe4"
+   "size": 1975,
+   "sha256": "546f3a97c25c6ea33a0f278bf521698e990d359b06a6f7cc03080e7ffdab405b"
   },
   {
    "request": {
@@ -761,8 +761,8 @@
     "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
     "cache-control": "no-cache"
    },
-   "size": 1943,
-   "sha256": "d1fba56b2eca2368a1c18b262587388d009d8bbdfc57515153e69fe064a87fe4"
+   "size": 1975,
+   "sha256": "546f3a97c25c6ea33a0f278bf521698e990d359b06a6f7cc03080e7ffdab405b"
   },
   {
    "request": {
@@ -2500,7 +2500,7 @@
      {
       "id": "ID",
       "title": "Fix my countdown script, paint a poster for it, and write the invite m",
-      "updatedAt": 1797910839881,
+      "updatedAt": 1797913348136,
       "runs": 1,
       "files": 6,
       "families": [
@@ -2529,8 +2529,8 @@
    "json": {
     "id": "ID",
     "title": "Fix my countdown script, paint a poster for it, and write the invite m",
-    "createdAt": 1797910839834,
-    "updatedAt": 1797910839881,
+    "createdAt": 1797913348091,
+    "updatedAt": 1797913348136,
     "runs": [
      {
       "id": "RUN",
@@ -2542,8 +2542,8 @@
       ],
       "mode": "auto",
       "priority": "best",
-      "startedAt": 1797910839834,
-      "endedAt": 1797910839877,
+      "startedAt": 1797913348091,
+      "endedAt": 1797913348132,
       "status": "done",
       "plan": {
        "solo": false,
@@ -2568,8 +2568,8 @@
         "via": "anthropic",
         "paidBy": "key",
         "status": "done",
-        "startedAt": 1797910839854,
-        "endedAt": 1797910839872,
+        "startedAt": 1797913348111,
+        "endedAt": 1797913348128,
         "text": "The timer went below zero because nothing stopped it. Now it stops at 0.\n\n```js file=countdown.js\nconst left = Math.max(0, end - Date.now());\n```",
         "files": [
          "countdown.js"
@@ -2602,8 +2602,8 @@
         "via": "openai",
         "paidBy": "key",
         "status": "done",
-        "startedAt": 1797910839864,
-        "endedAt": 1797910839871,
+        "startedAt": 1797913348121,
+        "endedAt": 1797913348127,
         "text": "",
         "files": [
          "poster.png"
@@ -2635,8 +2635,8 @@
         "via": "openai",
         "paidBy": "key",
         "status": "done",
-        "startedAt": 1797910839864,
-        "endedAt": 1797910839872,
+        "startedAt": 1797913348121,
+        "endedAt": 1797913348128,
         "text": "The timer went below zero because nothing stopped it. Now it stops at 0.\n\n```js file=countdown.js\nconst left = Math.max(0, end - Date.now());\n```",
         "files": [
          "countdown.js"
@@ -2671,8 +2671,8 @@
         "via": "openai",
         "paidBy": "key",
         "status": "done",
-        "startedAt": 1797910839872,
-        "endedAt": 1797910839875,
+        "startedAt": 1797913348128,
+        "endedAt": 1797913348130,
         "text": "The page is ready.\n\n```html file=index.html\n<!doctype html><html lang=\"en\"><title>Rooftop Friday</title><img src=\"poster.png\" alt=\"Poster\"><p>Come up on Friday.</p><script src=\"countdown.js\"></script></html>\n```",
         "files": [
          "index.html"
@@ -2706,25 +2706,25 @@
      "drawing.svg": {
       "mime": "image/svg+xml",
       "size": 41,
-      "at": 1797910839835,
+      "at": 1797913348094,
       "given": true
      },
      "two words.csv": {
       "mime": "text/csv",
       "size": 4,
-      "at": 1797910839836,
+      "at": 1797913348095,
       "given": true
      },
      "paper.pdf": {
       "mime": "application/pdf",
       "size": 4,
-      "at": 1797910839837,
+      "at": 1797913348096,
       "given": true
      },
      "poster.png": {
       "mime": "image/png",
       "size": 239,
-      "at": 1797910839871,
+      "at": 1797913348127,
       "by": "GPT Image 2.6 Sunburst",
       "family": "gpt",
       "ask": "A rooftop gig poster at dusk.",
@@ -2733,20 +2733,20 @@
      "countdown.js": {
       "mime": "text/javascript",
       "size": 44,
-      "at": 1797910839872,
+      "at": 1797913348128,
       "by": "Claude Opus 5.6",
       "family": "claude"
      },
      "index.html": {
       "mime": "text/html",
       "size": 164,
-      "at": 1797910839875,
+      "at": 1797913348130,
       "by": "GPT-6.3 Astra",
       "family": "gpt"
      }
     },
     "preview": "/preview/PASS/ID/",
-    "folder": "OUT\\2026-12-22 Fix my countdown script paint a poster for it an o4g"
+    "folder": "OUT\\2026-12-22 Fix my countdown script paint a poster for it an c00"
    }
   },
   {
@@ -4358,7 +4358,7 @@
      {
       "id": "ID",
       "title": "A new name",
-      "updatedAt": 1797910839928,
+      "updatedAt": 1797913348181,
       "runs": 1,
       "files": 6,
       "families": [

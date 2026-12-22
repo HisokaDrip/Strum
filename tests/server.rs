@@ -275,6 +275,19 @@ async fn it_ends_by_itself_only_when_nobody_looks() {
 fn the_page_asks_only_for_files_that_are_there() {
     let page = include_str!("../app/index.html");
     for file in re!(r#"(?:href|src)="([^"]+)""#).group_all(page, 1) {
-        assert!(std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("app").join(&file).is_file(), "{file}");
+        let path = file.split('?').next().unwrap();
+        assert!(std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("app").join(path).is_file(), "{file}");
     }
+}
+
+/// Browsers remember an icon by its address, for days. With the old address, the taskbar keeps showing the old icon.
+#[tokio::test(flavor = "multi_thread")]
+async fn a_new_icon_gets_a_new_address() {
+    let u = up().await;
+    let page = String::from_utf8(u.get("/").await.body).unwrap();
+    let address = re!(r#"rel="icon" href="([^"]+)""#).group(&page, 1).unwrap();
+    let icon = u.get(&format!("/{address}")).await;
+    assert_eq!((icon.status, icon.header("content-type")), (200, "image/x-icon"));
+    let mark: String = Sha256::digest(&icon.body).iter().take(4).map(|b| format!("{b:02x}")).collect();
+    assert_eq!(address, format!("icon.ico?{mark}"), "app/icon.ico is new, so app/index.html needs this address");
 }

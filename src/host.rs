@@ -207,3 +207,11 @@ pub fn from_base64(text: &str) -> Result<Vec<u8>, String> {
     let bad = |_| "The file could not be read: it is not valid base64.".to_string();
     if text.contains(js::is_space) { BASE64.decode(text.replace(js::is_space, "")).map_err(bad) } else { BASE64.decode(text).map_err(bad) }
 }
+
+/// Random letters and digits from the operating system.
+pub fn random_id(len: usize) -> String {
+    let mut bytes = vec![0u8; len];
+    getrandom::fill(&mut bytes).expect("the system has random numbers");
+    // Good enough for names and form edges. Secrets use the raw bytes instead.
+    bytes.iter().map(|b| char::from(b"0123456789abcdefghijklmnopqrstuvwxyz"[usize::from(b % 36)])).collect()
+}

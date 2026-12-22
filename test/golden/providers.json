@@ -1,0 +1,3946 @@
+{
+ "cases": [
+  {
+   "fn": "anthropicText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸",
+    "files": [
+     {
+      "name": "a \"b\".png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.mp3",
+      "mime": "audio/mpeg",
+      "base64": "SUQz"
+     },
+     {
+      "name": "e.jpg",
+      "mime": "image/jpeg",
+      "base64": "/9j/4AAQ"
+     }
+    ],
+    "tools": [
+     "web"
+    ],
+    "effort": "deep"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"message_start\",\"message\":{\"usage\":{\"input_tokens\":5,\"cache_read_input_tokens\":7,\"cache_creation_input_tokens\":1}}}\n\nevent: ping\ndata: {\"type\":\"ping\"}\n\ndata: {\"type\":\"content_block_start\",\"content_block\":{\"type\":\"thinking\"}}\n\ndata: {\"type\":\"content_block_delta\",\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"x\"}}\n\ndata: {\"type\":\"content_block_start\",\"content_block\":{\"type\":\"web_search_tool_result\",\"content\":[{\"url\":\"https://a.b/1\",\"title\":\"One\"},{\"title\":\"no address\"},{\"url\":\"https://a.b/2\"}]}}\n\ndata: {\"type\":\"content_block_start\",\"content_block\":{\"type\":\"web_search_tool_result\",\"content\":{\"error_code\":\"x\"}}}\n\ndata: {\"type\":\"content_block_delta\",\"delta\":{\"type\":\"text_delta\",\"text\":\"Hello \"}}\n\ndata: {\"type\":\"content_block_delta\",\"delta\":{\"type\":\"citations_delta\",\"citation\":{\"url\":\"https://a.b/1\",\"title\":\"One\"}}}\n\ndata: {\"type\":\"content_block_delta\",\"delta\":{\"type\":\"text_delta\",\"text\":\"🎸\"}}\n\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"end_turn\"},\"usage\":{\"output_tokens\":9}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "headers": {
+     "content-type": "application/json",
+     "x-api-key": "k",
+     "anthropic-version": "2023-06-01"
+    },
+    "body": {
+     "model": "m-1",
+     "max_tokens": 64000,
+     "stream": true,
+     "system": "Be kind.",
+     "messages": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "image",
+         "source": {
+          "type": "base64",
+          "media_type": "image/png",
+          "data": "iVBORw0KGgo="
+         }
+        },
+        {
+         "type": "document",
+         "source": {
+          "type": "base64",
+          "media_type": "application/pdf",
+          "data": "JVBERi0="
+         }
+        },
+        {
+         "type": "image",
+         "source": {
+          "type": "base64",
+          "media_type": "image/jpeg",
+          "data": "/9j/4AAQ"
+         }
+        },
+        {
+         "type": "text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "output_config": {
+      "effort": "high"
+     },
+     "tools": [
+      {
+       "type": "web_search_20250305",
+       "name": "web_search",
+       "max_uses": 6
+      }
+     ]
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "thinking": true
+    },
+    {
+     "found": {
+      "url": "https://a.b/1",
+      "title": "One"
+     }
+    },
+    {
+     "found": {
+      "url": "https://a.b/2"
+     }
+    },
+    {
+     "text": "Hello "
+    },
+    {
+     "source": {
+      "url": "https://a.b/1",
+      "title": "One"
+     }
+    },
+    {
+     "text": "🎸"
+    },
+    {
+     "usage": {
+      "in": 13,
+      "out": 9
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "anthropicText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"content_block_delta\",\"delta\":{\"type\":\"text_delta\",\"text\":\"Half\"}}\n\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"max_tokens\"},\"usage\":{\"output_tokens\":3}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "headers": {
+     "content-type": "application/json",
+     "x-api-key": "k",
+     "anthropic-version": "2023-06-01"
+    },
+    "body": {
+     "model": "m-1",
+     "max_tokens": 64000,
+     "stream": true,
+     "system": "Be kind.",
+     "messages": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "output_config": {
+      "effort": "medium"
+     }
+    }
+   },
+   "out": [
+    {
+     "text": "Half"
+    },
+    {
+     "usage": {
+      "in": 0,
+      "out": 3
+     }
+    },
+    {
+     "note": "The answer hit the length limit and may be cut off."
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "anthropicText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸",
+    "effort": "quick"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"refusal\"}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "headers": {
+     "content-type": "application/json",
+     "x-api-key": "k",
+     "anthropic-version": "2023-06-01"
+    },
+    "body": {
+     "model": "m-1",
+     "max_tokens": 64000,
+     "stream": true,
+     "system": "Be kind.",
+     "messages": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "output_config": {
+      "effort": "low"
+     }
+    }
+   },
+   "out": [
+    {
+     "usage": {
+      "in": 0,
+      "out": 0
+     }
+    }
+   ],
+   "error": {
+    "kind": "refused",
+    "message": "Claude declined this request."
+   }
+  },
+  {
+   "fn": "anthropicText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"content_block_delta\",\"delta\":{\"type\":\"text_delta\",\"text\":\"a\"}}\n\ndata: {\"type\":\"error\",\"error\":{\"type\":\"overloaded_error\",\"message\":\"Overloaded\"}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "headers": {
+     "content-type": "application/json",
+     "x-api-key": "k",
+     "anthropic-version": "2023-06-01"
+    },
+    "body": {
+     "model": "m-1",
+     "max_tokens": 64000,
+     "stream": true,
+     "system": "Be kind.",
+     "messages": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "output_config": {
+      "effort": "medium"
+     }
+    }
+   },
+   "out": [
+    {
+     "text": "a"
+    }
+   ],
+   "error": {
+    "kind": "busy",
+    "message": "Anthropic: Overloaded"
+   }
+  },
+  {
+   "fn": "anthropicText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"error\",\"error\":{\"type\":\"api_error\"}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "headers": {
+     "content-type": "application/json",
+     "x-api-key": "k",
+     "anthropic-version": "2023-06-01"
+    },
+    "body": {
+     "model": "m-1",
+     "max_tokens": 64000,
+     "stream": true,
+     "system": "Be kind.",
+     "messages": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "output_config": {
+      "effort": "medium"
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "Anthropic: error"
+   }
+  },
+  {
+   "fn": "anthropicText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "",
+   "sent": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "headers": {
+     "content-type": "application/json",
+     "x-api-key": "k",
+     "anthropic-version": "2023-06-01"
+    },
+    "body": {
+     "model": "m-1",
+     "max_tokens": 64000,
+     "stream": true,
+     "system": "Be kind.",
+     "messages": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "output_config": {
+      "effort": "medium"
+     }
+    }
+   },
+   "out": [
+    {
+     "usage": {
+      "in": 0,
+      "out": 0
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "openaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸",
+    "files": [
+     {
+      "name": "a \"b\".png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.mp3",
+      "mime": "audio/mpeg",
+      "base64": "SUQz"
+     },
+     {
+      "name": "e.jpg",
+      "mime": "image/jpeg",
+      "base64": "/9j/4AAQ"
+     }
+    ],
+    "tools": [
+     "web"
+    ]
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"response.created\"}\n\ndata: {\"type\":\"response.reasoning_summary_text.delta\",\"delta\":\"x\"}\n\ndata: {\"type\":\"response.web_search_call.searching\"}\n\ndata: {\"type\":\"response.output_text.delta\",\"delta\":\"Hi\"}\n\ndata: {\"type\":\"response.output_text.annotation.added\",\"annotation\":{\"url\":\"https://a.b\",\"title\":\"A\"}}\n\ndata: {\"type\":\"response.output_text.annotation.added\",\"annotation\":{\"type\":\"file\"}}\n\ndata: {\"type\":\"response.completed\",\"response\":{\"usage\":{\"input_tokens\":3,\"output_tokens\":4,\"cost_in_usd_ticks\":25000000}}}\n\ndata: [DONE]\n\ndata: {\"type\":\"response.output_text.delta\",\"delta\":\"never\"}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "instructions": "Be kind.",
+     "input": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_image",
+         "image_url": "data:image/png;base64,iVBORw0KGgo="
+        },
+        {
+         "type": "input_file",
+         "filename": "c.pdf",
+         "file_data": "data:application/pdf;base64,JVBERi0="
+        },
+        {
+         "type": "input_image",
+         "image_url": "data:image/jpeg;base64,/9j/4AAQ"
+        },
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "tools": [
+      {
+       "type": "web_search"
+      }
+     ]
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "thinking": true
+    },
+    {
+     "text": "Hi"
+    },
+    {
+     "source": {
+      "url": "https://a.b",
+      "title": "A"
+     }
+    },
+    {
+     "usage": {
+      "in": 3,
+      "out": 4,
+      "cost": 0.0025
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "openaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸",
+    "tools": [
+     "x"
+    ],
+    "effort": "deep"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"response.x_search_call.done\"}\n\ndata: {\"type\":\"response.incomplete\",\"response\":{\"usage\":{\"input_tokens\":1}}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "high"
+     },
+     "instructions": "Be kind.",
+     "input": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "usage": {
+      "in": 1,
+      "out": 0
+     }
+    },
+    {
+     "note": "The answer hit a limit and may be cut off."
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "openaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"response.refusal.done\",\"refusal\":\"I will not.\"}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "instructions": "Be kind.",
+     "input": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "refused",
+    "message": "OpenAI declined this request. I will not."
+   }
+  },
+  {
+   "fn": "openaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"response.refusal.done\"}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "instructions": "Be kind.",
+     "input": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "refused",
+    "message": "OpenAI declined this request."
+   }
+  },
+  {
+   "fn": "openaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"response.failed\",\"response\":{\"error\":{\"code\":\"rate_limit_exceeded\",\"message\":\"Slow\"}}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "instructions": "Be kind.",
+     "input": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "limit",
+    "message": "OpenAI: Slow"
+   }
+  },
+  {
+   "fn": "openaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"error\",\"code\":\"server_error\",\"message\":\"Down\"}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "instructions": "Be kind.",
+     "input": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "busy",
+    "message": "OpenAI: Down"
+   }
+  },
+  {
+   "fn": "openaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"error\",\"error\":{\"message\":\"Odd\"}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "instructions": "Be kind.",
+     "input": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "OpenAI: Odd"
+   }
+  },
+  {
+   "fn": "openaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"response.done\",\"response\":{}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "instructions": "Be kind.",
+     "input": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": null
+  },
+  {
+   "fn": "xaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸",
+    "files": [
+     {
+      "name": "a \"b\".png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.mp3",
+      "mime": "audio/mpeg",
+      "base64": "SUQz"
+     },
+     {
+      "name": "e.jpg",
+      "mime": "image/jpeg",
+      "base64": "/9j/4AAQ"
+     }
+    ],
+    "tools": [
+     "web"
+    ]
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"response.created\"}\n\ndata: {\"type\":\"response.reasoning_summary_text.delta\",\"delta\":\"x\"}\n\ndata: {\"type\":\"response.web_search_call.searching\"}\n\ndata: {\"type\":\"response.output_text.delta\",\"delta\":\"Hi\"}\n\ndata: {\"type\":\"response.output_text.annotation.added\",\"annotation\":{\"url\":\"https://a.b\",\"title\":\"A\"}}\n\ndata: {\"type\":\"response.output_text.annotation.added\",\"annotation\":{\"type\":\"file\"}}\n\ndata: {\"type\":\"response.completed\",\"response\":{\"usage\":{\"input_tokens\":3,\"output_tokens\":4,\"cost_in_usd_ticks\":25000000}}}\n\ndata: [DONE]\n\ndata: {\"type\":\"response.output_text.delta\",\"delta\":\"never\"}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "input": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_image",
+         "image_url": "data:image/png;base64,iVBORw0KGgo="
+        },
+        {
+         "type": "input_file",
+         "filename": "c.pdf",
+         "file_data": "data:application/pdf;base64,JVBERi0="
+        },
+        {
+         "type": "input_image",
+         "image_url": "data:image/jpeg;base64,/9j/4AAQ"
+        },
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "tools": [
+      {
+       "type": "web_search"
+      }
+     ]
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "thinking": true
+    },
+    {
+     "text": "Hi"
+    },
+    {
+     "source": {
+      "url": "https://a.b",
+      "title": "A"
+     }
+    },
+    {
+     "usage": {
+      "in": 3,
+      "out": 4,
+      "cost": 0.0025
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "xaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸",
+    "tools": [
+     "x"
+    ],
+    "effort": "deep"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"response.x_search_call.done\"}\n\ndata: {\"type\":\"response.incomplete\",\"response\":{\"usage\":{\"input_tokens\":1}}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "high"
+     },
+     "input": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "tools": [
+      {
+       "type": "x_search"
+      },
+      {
+       "type": "web_search"
+      }
+     ]
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "usage": {
+      "in": 1,
+      "out": 0
+     }
+    },
+    {
+     "note": "The answer hit a limit and may be cut off."
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "xaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"response.refusal.done\",\"refusal\":\"I will not.\"}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "input": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "refused",
+    "message": "xAI declined this request. I will not."
+   }
+  },
+  {
+   "fn": "xaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"response.refusal.done\"}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "input": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "refused",
+    "message": "xAI declined this request."
+   }
+  },
+  {
+   "fn": "xaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"response.failed\",\"response\":{\"error\":{\"code\":\"rate_limit_exceeded\",\"message\":\"Slow\"}}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "input": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "limit",
+    "message": "xAI: Slow"
+   }
+  },
+  {
+   "fn": "xaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"error\",\"code\":\"server_error\",\"message\":\"Down\"}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "input": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "busy",
+    "message": "xAI: Down"
+   }
+  },
+  {
+   "fn": "xaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"error\",\"error\":{\"message\":\"Odd\"}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "input": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "xAI: Odd"
+   }
+  },
+  {
+   "fn": "xaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"type\":\"response.done\",\"response\":{}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "input": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": null
+  },
+  {
+   "fn": "openaiImage",
+   "options": {
+    "prompt": "a kite",
+    "shape": "3:4",
+    "effort": "quick"
+   },
+   "status": 200,
+   "answer": "{\"data\":[{\"b64_json\":\"iVBORw0KGgo=\"}],\"usage\":{\"input_tokens\":2,\"output_tokens\":3}}",
+   "sent": {
+    "method": "POST",
+    "url": "/images/generations",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "prompt": "a kite",
+     "size": "1024x1360",
+     "quality": "low",
+     "n": 1,
+     "output_format": "png"
+    }
+   },
+   "out": [
+    {
+     "picture": {
+      "base64": "iVBORw0KGgo=",
+      "mime": "image/png"
+     }
+    },
+    {
+     "usage": {
+      "in": 2,
+      "out": 3
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "openaiImage",
+   "options": {
+    "prompt": "a kite",
+    "shape": "auto",
+    "files": [
+     {
+      "name": "a \"b\".png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.mp3",
+      "mime": "audio/mpeg",
+      "base64": "SUQz"
+     },
+     {
+      "name": "e.jpg",
+      "mime": "image/jpeg",
+      "base64": "/9j/4AAQ"
+     }
+    ]
+   },
+   "status": 200,
+   "answer": "{\"data\":[{\"b64_json\":\"/9j/4AAQ\"}]}",
+   "sent": {
+    "method": "POST",
+    "url": "/images/edits",
+    "headers": {
+     "content-type": "multipart/form-data; boundary=EDGE",
+     "authorization": "Bearer k"
+    },
+    "body": "--EDGE\r\nContent-Disposition: form-data; name=\"model\"\r\n\r\nm-1\r\n--EDGE\r\nContent-Disposition: form-data; name=\"prompt\"\r\n\r\na kite\r\n--EDGE\r\nContent-Disposition: form-data; name=\"size\"\r\n\r\nauto\r\n--EDGE\r\nContent-Disposition: form-data; name=\"quality\"\r\n\r\nmedium\r\n--EDGE\r\nContent-Disposition: form-data; name=\"output_format\"\r\n\r\npng\r\n--EDGE\r\nContent-Disposition: form-data; name=\"image[]\"; filename=\"a b.png\"\r\nContent-Type: image/png\r\n\r\nPNG\r\n\u001a\n\r\n--EDGE\r\nContent-Disposition: form-data; name=\"image[]\"; filename=\"e.jpg\"\r\nContent-Type: image/jpeg\r\n\r\nÿØÿà\u0000\u0010\r\n--EDGE--\r\n"
+   },
+   "out": [
+    {
+     "picture": {
+      "base64": "/9j/4AAQ",
+      "mime": "image/jpeg"
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "openaiImage",
+   "options": {
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 200,
+   "answer": "{\"data\":[]}",
+   "sent": {
+    "method": "POST",
+    "url": "/images/generations",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "prompt": "a kite",
+     "size": "1024x1360",
+     "quality": "medium",
+     "n": 1,
+     "output_format": "png"
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "OpenAI did not return a picture."
+   }
+  },
+  {
+   "fn": "openaiImage",
+   "options": {
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 200,
+   "answer": "not json",
+   "sent": {
+    "method": "POST",
+    "url": "/images/generations",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "prompt": "a kite",
+     "size": "1024x1360",
+     "quality": "medium",
+     "n": 1,
+     "output_format": "png"
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "OpenAI sent an answer that could not be read."
+   }
+  },
+  {
+   "fn": "openaiImage",
+   "options": {
+    "prompt": "a kite",
+    "shape": "16:9",
+    "effort": "deep"
+   },
+   "status": 400,
+   "answer": "{\"error\":{\"message\":\"Your request was blocked by our safety system\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/images/generations",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "prompt": "a kite",
+     "size": "1792x1008",
+     "quality": "high",
+     "n": 1,
+     "output_format": "png"
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "refused",
+    "message": "OpenAI declined this request. Your request was blocked by our safety system"
+   }
+  },
+  {
+   "fn": "xaiImage",
+   "options": {
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 200,
+   "answer": "{\"data\":[{\"b64_json\":\"UklGRg==\"}],\"usage\":{\"cost_in_usd_ticks\":700000000}}",
+   "sent": {
+    "method": "POST",
+    "url": "/images/generations",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "prompt": "a kite",
+     "n": 1,
+     "response_format": "b64_json",
+     "aspect_ratio": "3:4"
+    }
+   },
+   "out": [
+    {
+     "picture": {
+      "base64": "UklGRg==",
+      "mime": "image/webp"
+     }
+    },
+    {
+     "usage": {
+      "in": 0,
+      "out": 0,
+      "cost": 0.07
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "xaiImage",
+   "options": {
+    "prompt": "a kite",
+    "shape": "3:4",
+    "files": [
+     {
+      "name": "a \"b\".png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     }
+    ]
+   },
+   "status": 200,
+   "answer": "{\"data\":[{\"b64_json\":\"AAAA\",\"mime_type\":\"image/gif\"}]}",
+   "sent": {
+    "method": "POST",
+    "url": "/images/edits",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "prompt": "a kite",
+     "n": 1,
+     "response_format": "b64_json",
+     "aspect_ratio": "3:4",
+     "image": {
+      "url": "data:image/png;base64,iVBORw0KGgo=",
+      "type": "image_url"
+     }
+    }
+   },
+   "out": [
+    {
+     "picture": {
+      "base64": "AAAA",
+      "mime": "image/gif"
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "xaiImage",
+   "options": {
+    "prompt": "a kite",
+    "shape": "3:4",
+    "files": [
+     {
+      "name": "a \"b\".png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.mp3",
+      "mime": "audio/mpeg",
+      "base64": "SUQz"
+     },
+     {
+      "name": "e.jpg",
+      "mime": "image/jpeg",
+      "base64": "/9j/4AAQ"
+     }
+    ]
+   },
+   "status": 200,
+   "answer": "{}",
+   "sent": {
+    "method": "POST",
+    "url": "/images/edits",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "prompt": "a kite",
+     "n": 1,
+     "response_format": "b64_json",
+     "aspect_ratio": "3:4",
+     "images": [
+      {
+       "url": "data:image/png;base64,iVBORw0KGgo=",
+       "type": "image_url"
+      },
+      {
+       "url": "data:image/jpeg;base64,/9j/4AAQ",
+       "type": "image_url"
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "xAI did not return a picture."
+   }
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸",
+    "files": [
+     {
+      "name": "a \"b\".png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.mp3",
+      "mime": "audio/mpeg",
+      "base64": "SUQz"
+     },
+     {
+      "name": "e.jpg",
+      "mime": "image/jpeg",
+      "base64": "/9j/4AAQ"
+     }
+    ],
+    "tools": [
+     "web"
+    ],
+    "effort": "quick"
+   },
+   "status": 200,
+   "answer": "data: {\"candidates\":[{\"content\":{\"parts\":[{\"text\":\"thinking\",\"thought\":true},{\"text\":\"Hi\"},{\"text\":\"\"}]}}]}\n\ndata: {\"candidates\":[{\"content\":{\"parts\":[{\"text\":\" there\"}]},\"finishReason\":\"STOP\",\"groundingMetadata\":{\"groundingChunks\":[{\"web\":{\"uri\":\"https://g.h\",\"title\":\"G\"}},{}]}}],\"usageMetadata\":{\"promptTokenCount\":4,\"candidatesTokenCount\":5,\"thoughtsTokenCount\":6}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/models/m-1:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "inlineData": {
+          "mimeType": "image/png",
+          "data": "iVBORw0KGgo="
+         }
+        },
+        {
+         "inlineData": {
+          "mimeType": "application/pdf",
+          "data": "JVBERi0="
+         }
+        },
+        {
+         "inlineData": {
+          "mimeType": "audio/mpeg",
+          "data": "SUQz"
+         }
+        },
+        {
+         "inlineData": {
+          "mimeType": "image/jpeg",
+          "data": "/9j/4AAQ"
+         }
+        },
+        {
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "systemInstruction": {
+      "parts": [
+       {
+        "text": "Be kind."
+       }
+      ]
+     },
+     "generationConfig": {
+      "thinkingConfig": {
+       "thinkingLevel": "low"
+      }
+     },
+     "tools": [
+      {
+       "googleSearch": {}
+      }
+     ]
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "text": "Hi"
+    },
+    {
+     "text": " there"
+    },
+    {
+     "source": {
+      "url": "https://g.h",
+      "title": "G"
+     }
+    },
+    {
+     "usage": {
+      "in": 4,
+      "out": 11
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"candidates\":[{\"finishReason\":\"MAX_TOKENS\"}]}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/models/m-1:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "systemInstruction": {
+      "parts": [
+       {
+        "text": "Be kind."
+       }
+      ]
+     },
+     "generationConfig": {
+      "thinkingConfig": {
+       "thinkingLevel": "medium"
+      }
+     }
+    }
+   },
+   "out": [
+    {
+     "note": "The answer hit the length limit and may be cut off."
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"candidates\":[{\"finishReason\":\"SAFETY\"}]}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/models/m-1:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "systemInstruction": {
+      "parts": [
+       {
+        "text": "Be kind."
+       }
+      ]
+     },
+     "generationConfig": {
+      "thinkingConfig": {
+       "thinkingLevel": "medium"
+      }
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "refused",
+    "message": "Google stopped this answer for safety reasons."
+   }
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"promptFeedback\":{\"blockReason\":\"OTHER\"}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/models/m-1:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "systemInstruction": {
+      "parts": [
+       {
+        "text": "Be kind."
+       }
+      ]
+     },
+     "generationConfig": {
+      "thinkingConfig": {
+       "thinkingLevel": "medium"
+      }
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "refused",
+    "message": "Google declined this request (OTHER)."
+   }
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"error\":{\"code\":429,\"message\":\"Quota\"}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/models/m-1:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "systemInstruction": {
+      "parts": [
+       {
+        "text": "Be kind."
+       }
+      ]
+     },
+     "generationConfig": {
+      "thinkingConfig": {
+       "thinkingLevel": "medium"
+      }
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "limit",
+    "message": "Google: Quota"
+   }
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"error\":{\"code\":500,\"message\":\"Bad\"}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/models/m-1:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "systemInstruction": {
+      "parts": [
+       {
+        "text": "Be kind."
+       }
+      ]
+     },
+     "generationConfig": {
+      "thinkingConfig": {
+       "thinkingLevel": "medium"
+      }
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "Google: Bad"
+   }
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "prompt": "a kite",
+    "shape": "3:4",
+    "files": [
+     {
+      "name": "a \"b\".png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.mp3",
+      "mime": "audio/mpeg",
+      "base64": "SUQz"
+     },
+     {
+      "name": "e.jpg",
+      "mime": "image/jpeg",
+      "base64": "/9j/4AAQ"
+     }
+    ],
+    "picture": true
+   },
+   "status": 200,
+   "answer": "data: {\"candidates\":[{\"content\":{\"parts\":[{\"text\":\"Here\"},{\"inlineData\":{\"data\":\"iVBORw0KGgo=\"}}]}}]}\n\ndata: {\"candidates\":[{\"content\":{\"parts\":[{\"inlineData\":{\"mimeType\":\"image/webp\",\"data\":\"UklG\"}}]},\"finishReason\":\"STOP\"}]}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/models/m-1:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "inlineData": {
+          "mimeType": "image/png",
+          "data": "iVBORw0KGgo="
+         }
+        },
+        {
+         "inlineData": {
+          "mimeType": "application/pdf",
+          "data": "JVBERi0="
+         }
+        },
+        {
+         "inlineData": {
+          "mimeType": "audio/mpeg",
+          "data": "SUQz"
+         }
+        },
+        {
+         "inlineData": {
+          "mimeType": "image/jpeg",
+          "data": "/9j/4AAQ"
+         }
+        },
+        {
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "generationConfig": {
+      "responseModalities": [
+       "TEXT",
+       "IMAGE"
+      ],
+      "imageConfig": {
+       "aspectRatio": "3:4",
+       "imageSize": "1K"
+      }
+     }
+    }
+   },
+   "out": [
+    {
+     "picture": {
+      "base64": "iVBORw0KGgo=",
+      "mime": "image/png"
+     }
+    },
+    {
+     "picture": {
+      "base64": "UklG",
+      "mime": "image/webp"
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "prompt": "a kite",
+    "shape": "auto",
+    "picture": true,
+    "effort": "deep",
+    "model": "a/b c"
+   },
+   "status": 200,
+   "answer": "data: {\"candidates\":[{\"finishReason\":\"IMAGE_SAFETY\"}]}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/models/a%2Fb%20c:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "generationConfig": {
+      "responseModalities": [
+       "TEXT",
+       "IMAGE"
+      ],
+      "imageConfig": {
+       "imageSize": "2K"
+      }
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "refused",
+    "message": "Google did not return a picture (image safety)."
+   }
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "prompt": "a kite",
+    "shape": "3:4",
+    "picture": true
+   },
+   "status": 200,
+   "answer": "data: {\"candidates\":[{\"finishReason\":\"NO_IMAGE\"}]}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/models/m-1:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "generationConfig": {
+      "responseModalities": [
+       "TEXT",
+       "IMAGE"
+      ],
+      "imageConfig": {
+       "aspectRatio": "3:4",
+       "imageSize": "1K"
+      }
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "Google did not return a picture (no image)."
+   }
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "prompt": "a kite",
+    "shape": "3:4",
+    "picture": true
+   },
+   "status": 200,
+   "answer": "",
+   "sent": {
+    "method": "POST",
+    "url": "/models/m-1:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "generationConfig": {
+      "responseModalities": [
+       "TEXT",
+       "IMAGE"
+      ],
+      "imageConfig": {
+       "aspectRatio": "3:4",
+       "imageSize": "1K"
+      }
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "Google did not return a picture."
+   }
+  },
+  {
+   "fn": "openrouterText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸",
+    "files": [
+     {
+      "name": "a \"b\".png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.mp3",
+      "mime": "audio/mpeg",
+      "base64": "SUQz"
+     },
+     {
+      "name": "e.jpg",
+      "mime": "image/jpeg",
+      "base64": "/9j/4AAQ"
+     }
+    ],
+    "tools": [
+     "web"
+    ]
+   },
+   "status": 200,
+   "answer": ": keep\n\ndata: {\"choices\":[{\"delta\":{\"reasoning\":\"x\"}}]}\n\ndata: {\"choices\":[{\"delta\":{\"reasoning_details\":[]}}]}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\"Hi\",\"annotations\":[{\"url_citation\":{\"url\":\"https://o.r\",\"title\":\"O\"}},{}]}}]}\n\ndata: {\"choices\":[],\"usage\":{\"prompt_tokens\":1,\"completion_tokens\":2,\"cost\":0.5}}\n\ndata: [DONE]\n\ndata: {\"choices\":[{\"delta\":{\"content\":\"never\"}}]}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/chat/completions",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k",
+     "x-title": "Strum"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "messages": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "image_url",
+         "image_url": {
+          "url": "data:image/png;base64,iVBORw0KGgo="
+         }
+        },
+        {
+         "type": "file",
+         "file": {
+          "filename": "c.pdf",
+          "file_data": "data:application/pdf;base64,JVBERi0="
+         }
+        },
+        {
+         "type": "image_url",
+         "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQ"
+         }
+        },
+        {
+         "type": "text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "reasoning": {
+      "effort": "medium"
+     },
+     "usage": {
+      "include": true
+     },
+     "plugins": [
+      {
+       "id": "web"
+      }
+     ]
+    }
+   },
+   "out": [
+    {
+     "thinking": true
+    },
+    {
+     "thinking": true
+    },
+    {
+     "text": "Hi"
+    },
+    {
+     "source": {
+      "url": "https://o.r",
+      "title": "O"
+     }
+    },
+    {
+     "usage": {
+      "in": 1,
+      "out": 2,
+      "cost": 0.5
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "openrouterText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸",
+    "effort": "deep"
+   },
+   "status": 200,
+   "answer": "data: {\"error\":{\"code\":429,\"message\":\"Slow\"}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/chat/completions",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k",
+     "x-title": "Strum"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "messages": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "reasoning": {
+      "effort": "high"
+     },
+     "usage": {
+      "include": true
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "limit",
+    "message": "OpenRouter: Slow"
+   }
+  },
+  {
+   "fn": "openrouterText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "Hi é 🎸"
+   },
+   "status": 200,
+   "answer": "data: {\"error\":{\"code\":\"x\",\"message\":\"Odd\"}}\n\n",
+   "sent": {
+    "method": "POST",
+    "url": "/chat/completions",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k",
+     "x-title": "Strum"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "messages": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hi é 🎸"
+        }
+       ]
+      }
+     ],
+     "reasoning": {
+      "effort": "medium"
+     },
+     "usage": {
+      "include": true
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "OpenRouter: Odd"
+   }
+  },
+  {
+   "fn": "openrouterImage",
+   "options": {
+    "prompt": "a kite",
+    "shape": "3:4",
+    "files": [
+     {
+      "name": "a \"b\".png",
+      "mime": "image/png",
+      "base64": "iVBORw0KGgo="
+     },
+     {
+      "name": "c.pdf",
+      "mime": "application/pdf",
+      "base64": "JVBERi0="
+     },
+     {
+      "name": "d.mp3",
+      "mime": "audio/mpeg",
+      "base64": "SUQz"
+     },
+     {
+      "name": "e.jpg",
+      "mime": "image/jpeg",
+      "base64": "/9j/4AAQ"
+     }
+    ]
+   },
+   "status": 200,
+   "answer": "{\"data\":[{\"b64_json\":\"AAAA\",\"media_type\":\"image/gif\"}],\"usage\":{\"cost\":0.04}}",
+   "sent": {
+    "method": "POST",
+    "url": "/images",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k",
+     "x-title": "Strum"
+    },
+    "body": {
+     "model": "m-1",
+     "prompt": "a kite",
+     "n": 1,
+     "aspect_ratio": "3:4",
+     "input_references": [
+      {
+       "type": "image_url",
+       "image_url": {
+        "url": "data:image/png;base64,iVBORw0KGgo="
+       }
+      },
+      {
+       "type": "image_url",
+       "image_url": {
+        "url": "data:image/jpeg;base64,/9j/4AAQ"
+       }
+      }
+     ]
+    }
+   },
+   "out": [
+    {
+     "picture": {
+      "base64": "AAAA",
+      "mime": "image/gif"
+     }
+    },
+    {
+     "usage": {
+      "in": 0,
+      "out": 0,
+      "cost": 0.04
+     }
+    }
+   ],
+   "error": null
+  },
+  {
+   "fn": "openrouterImage",
+   "options": {
+    "prompt": "a kite",
+    "shape": "auto"
+   },
+   "status": 200,
+   "answer": "{\"data\":[{}]}",
+   "sent": {
+    "method": "POST",
+    "url": "/images",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k",
+     "x-title": "Strum"
+    },
+    "body": {
+     "model": "m-1",
+     "prompt": "a kite",
+     "n": 1
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "other",
+    "message": "OpenRouter did not return a picture."
+   }
+  },
+  {
+   "fn": "anthropicText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 401,
+   "answer": "{\"error\":{\"message\":\"bad key\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "headers": {
+     "content-type": "application/json",
+     "x-api-key": "k",
+     "anthropic-version": "2023-06-01"
+    },
+    "body": {
+     "model": "m-1",
+     "max_tokens": 64000,
+     "stream": true,
+     "system": "Be kind.",
+     "messages": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "output_config": {
+      "effort": "medium"
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "auth",
+    "message": "Anthropic did not accept the key. bad key"
+   }
+  },
+  {
+   "fn": "anthropicText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 429,
+   "answer": "{\"error\":{\"message\":\"slow down\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "headers": {
+     "content-type": "application/json",
+     "x-api-key": "k",
+     "anthropic-version": "2023-06-01"
+    },
+    "body": {
+     "model": "m-1",
+     "max_tokens": 64000,
+     "stream": true,
+     "system": "Be kind.",
+     "messages": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "output_config": {
+      "effort": "medium"
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "limit",
+    "message": "Anthropic is asking for a pause (too many requests). slow down"
+   }
+  },
+  {
+   "fn": "anthropicText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 402,
+   "answer": "{\"error\":{\"message\":\"no credits\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "headers": {
+     "content-type": "application/json",
+     "x-api-key": "k",
+     "anthropic-version": "2023-06-01"
+    },
+    "body": {
+     "model": "m-1",
+     "max_tokens": 64000,
+     "stream": true,
+     "system": "Be kind.",
+     "messages": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "output_config": {
+      "effort": "medium"
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "credit",
+    "message": "Anthropic says there is no credit or quota left. no credits"
+   }
+  },
+  {
+   "fn": "anthropicText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 404,
+   "answer": "{\"error\":{\"message\":\"no such model\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "headers": {
+     "content-type": "application/json",
+     "x-api-key": "k",
+     "anthropic-version": "2023-06-01"
+    },
+    "body": {
+     "model": "m-1",
+     "max_tokens": 64000,
+     "stream": true,
+     "system": "Be kind.",
+     "messages": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "output_config": {
+      "effort": "medium"
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "model",
+    "message": "Anthropic does not offer this model to you. no such model"
+   }
+  },
+  {
+   "fn": "anthropicText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 503,
+   "answer": "oops",
+   "sent": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "headers": {
+     "content-type": "application/json",
+     "x-api-key": "k",
+     "anthropic-version": "2023-06-01"
+    },
+    "body": {
+     "model": "m-1",
+     "max_tokens": 64000,
+     "stream": true,
+     "system": "Be kind.",
+     "messages": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "output_config": {
+      "effort": "medium"
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "busy",
+    "message": "Anthropic is having trouble right now (503). oops"
+   }
+  },
+  {
+   "fn": "openaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 401,
+   "answer": "{\"error\":{\"message\":\"bad key\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "instructions": "Be kind.",
+     "input": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "auth",
+    "message": "OpenAI did not accept the key. bad key"
+   }
+  },
+  {
+   "fn": "openaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 429,
+   "answer": "{\"error\":{\"message\":\"slow down\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "instructions": "Be kind.",
+     "input": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "limit",
+    "message": "OpenAI is asking for a pause (too many requests). slow down"
+   }
+  },
+  {
+   "fn": "openaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 402,
+   "answer": "{\"error\":{\"message\":\"no credits\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "instructions": "Be kind.",
+     "input": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "credit",
+    "message": "OpenAI says there is no credit or quota left. no credits"
+   }
+  },
+  {
+   "fn": "openaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 404,
+   "answer": "{\"error\":{\"message\":\"no such model\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "instructions": "Be kind.",
+     "input": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "model",
+    "message": "OpenAI does not offer this model to you. no such model"
+   }
+  },
+  {
+   "fn": "openaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 503,
+   "answer": "oops",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "instructions": "Be kind.",
+     "input": [
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "busy",
+    "message": "OpenAI is having trouble right now (503). oops"
+   }
+  },
+  {
+   "fn": "xaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 401,
+   "answer": "{\"error\":{\"message\":\"bad key\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "input": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "auth",
+    "message": "xAI did not accept the key. bad key"
+   }
+  },
+  {
+   "fn": "xaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 429,
+   "answer": "{\"error\":{\"message\":\"slow down\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "input": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "limit",
+    "message": "xAI is asking for a pause (too many requests). slow down"
+   }
+  },
+  {
+   "fn": "xaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 402,
+   "answer": "{\"error\":{\"message\":\"no credits\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "input": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "credit",
+    "message": "xAI says there is no credit or quota left. no credits"
+   }
+  },
+  {
+   "fn": "xaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 404,
+   "answer": "{\"error\":{\"message\":\"no such model\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "input": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "model",
+    "message": "xAI does not offer this model to you. no such model"
+   }
+  },
+  {
+   "fn": "xaiText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 503,
+   "answer": "oops",
+   "sent": {
+    "method": "POST",
+    "url": "/responses",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "store": false,
+     "reasoning": {
+      "effort": "medium"
+     },
+     "input": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "input_text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "busy",
+    "message": "xAI is having trouble right now (503). oops"
+   }
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 401,
+   "answer": "{\"error\":{\"message\":\"bad key\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/models/m-1:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "systemInstruction": {
+      "parts": [
+       {
+        "text": "Be kind."
+       }
+      ]
+     },
+     "generationConfig": {
+      "thinkingConfig": {
+       "thinkingLevel": "medium"
+      }
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "auth",
+    "message": "Google did not accept the key. bad key"
+   }
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 429,
+   "answer": "{\"error\":{\"message\":\"slow down\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/models/m-1:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "systemInstruction": {
+      "parts": [
+       {
+        "text": "Be kind."
+       }
+      ]
+     },
+     "generationConfig": {
+      "thinkingConfig": {
+       "thinkingLevel": "medium"
+      }
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "limit",
+    "message": "Google is asking for a pause (too many requests). slow down"
+   }
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 402,
+   "answer": "{\"error\":{\"message\":\"no credits\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/models/m-1:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "systemInstruction": {
+      "parts": [
+       {
+        "text": "Be kind."
+       }
+      ]
+     },
+     "generationConfig": {
+      "thinkingConfig": {
+       "thinkingLevel": "medium"
+      }
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "credit",
+    "message": "Google says there is no credit or quota left. no credits"
+   }
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 404,
+   "answer": "{\"error\":{\"message\":\"no such model\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/models/m-1:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "systemInstruction": {
+      "parts": [
+       {
+        "text": "Be kind."
+       }
+      ]
+     },
+     "generationConfig": {
+      "thinkingConfig": {
+       "thinkingLevel": "medium"
+      }
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "model",
+    "message": "Google does not offer this model to you. no such model"
+   }
+  },
+  {
+   "fn": "geminiAny",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 503,
+   "answer": "oops",
+   "sent": {
+    "method": "POST",
+    "url": "/models/m-1:streamGenerateContent?alt=sse",
+    "headers": {
+     "content-type": "application/json",
+     "x-goog-api-key": "k"
+    },
+    "body": {
+     "contents": [
+      {
+       "role": "user",
+       "parts": [
+        {
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "systemInstruction": {
+      "parts": [
+       {
+        "text": "Be kind."
+       }
+      ]
+     },
+     "generationConfig": {
+      "thinkingConfig": {
+       "thinkingLevel": "medium"
+      }
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "busy",
+    "message": "Google is having trouble right now (503). oops"
+   }
+  },
+  {
+   "fn": "openrouterText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 401,
+   "answer": "{\"error\":{\"message\":\"bad key\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/chat/completions",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k",
+     "x-title": "Strum"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "messages": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "reasoning": {
+      "effort": "medium"
+     },
+     "usage": {
+      "include": true
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "auth",
+    "message": "OpenRouter did not accept the key. bad key"
+   }
+  },
+  {
+   "fn": "openrouterText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 429,
+   "answer": "{\"error\":{\"message\":\"slow down\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/chat/completions",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k",
+     "x-title": "Strum"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "messages": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "reasoning": {
+      "effort": "medium"
+     },
+     "usage": {
+      "include": true
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "limit",
+    "message": "OpenRouter is asking for a pause (too many requests). slow down"
+   }
+  },
+  {
+   "fn": "openrouterText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 402,
+   "answer": "{\"error\":{\"message\":\"no credits\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/chat/completions",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k",
+     "x-title": "Strum"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "messages": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "reasoning": {
+      "effort": "medium"
+     },
+     "usage": {
+      "include": true
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "credit",
+    "message": "OpenRouter says there is no credit or quota left. no credits"
+   }
+  },
+  {
+   "fn": "openrouterText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 404,
+   "answer": "{\"error\":{\"message\":\"no such model\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/chat/completions",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k",
+     "x-title": "Strum"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "messages": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "reasoning": {
+      "effort": "medium"
+     },
+     "usage": {
+      "include": true
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "model",
+    "message": "OpenRouter does not offer this model to you. no such model"
+   }
+  },
+  {
+   "fn": "openrouterText",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 503,
+   "answer": "oops",
+   "sent": {
+    "method": "POST",
+    "url": "/chat/completions",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k",
+     "x-title": "Strum"
+    },
+    "body": {
+     "model": "m-1",
+     "stream": true,
+     "messages": [
+      {
+       "role": "system",
+       "content": "Be kind."
+      },
+      {
+       "role": "user",
+       "content": [
+        {
+         "type": "text",
+         "text": "a kite"
+        }
+       ]
+      }
+     ],
+     "reasoning": {
+      "effort": "medium"
+     },
+     "usage": {
+      "include": true
+     }
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "busy",
+    "message": "OpenRouter is having trouble right now (503). oops"
+   }
+  },
+  {
+   "fn": "openaiImage",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 401,
+   "answer": "{\"error\":{\"message\":\"bad key\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/images/generations",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "prompt": "a kite",
+     "size": "1024x1360",
+     "quality": "medium",
+     "n": 1,
+     "output_format": "png"
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "auth",
+    "message": "OpenAI did not accept the key. bad key"
+   }
+  },
+  {
+   "fn": "openaiImage",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 429,
+   "answer": "{\"error\":{\"message\":\"slow down\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/images/generations",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "prompt": "a kite",
+     "size": "1024x1360",
+     "quality": "medium",
+     "n": 1,
+     "output_format": "png"
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "limit",
+    "message": "OpenAI is asking for a pause (too many requests). slow down"
+   }
+  },
+  {
+   "fn": "openaiImage",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 402,
+   "answer": "{\"error\":{\"message\":\"no credits\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/images/generations",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "prompt": "a kite",
+     "size": "1024x1360",
+     "quality": "medium",
+     "n": 1,
+     "output_format": "png"
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "credit",
+    "message": "OpenAI says there is no credit or quota left. no credits"
+   }
+  },
+  {
+   "fn": "openaiImage",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 404,
+   "answer": "{\"error\":{\"message\":\"no such model\"}}",
+   "sent": {
+    "method": "POST",
+    "url": "/images/generations",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "prompt": "a kite",
+     "size": "1024x1360",
+     "quality": "medium",
+     "n": 1,
+     "output_format": "png"
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "model",
+    "message": "OpenAI does not offer this model to you. no such model"
+   }
+  },
+  {
+   "fn": "openaiImage",
+   "options": {
+    "system": "Be kind.",
+    "prompt": "a kite",
+    "shape": "3:4"
+   },
+   "status": 503,
+   "answer": "oops",
+   "sent": {
+    "method": "POST",
+    "url": "/images/generations",
+    "headers": {
+     "content-type": "application/json",
+     "authorization": "Bearer k"
+    },
+    "body": {
+     "model": "m-1",
+     "prompt": "a kite",
+     "size": "1024x1360",
+     "quality": "medium",
+     "n": 1,
+     "output_format": "png"
+    }
+   },
+   "out": [],
+   "error": {
+    "kind": "busy",
+    "message": "OpenAI is having trouble right now (503). oops"
+   }
+  }
+ ],
+ "keys": [
+  {
+   "id": "anthropic",
+   "status": 200,
+   "answer": "{\"data\":[{\"id\":\"claude-a\"},{\"id\":\"\"}]}",
+   "sent": {
+    "method": "GET",
+    "url": "/v1/models?limit=100",
+    "headers": {
+     "x-api-key": "k",
+     "anthropic-version": "2023-06-01"
+    },
+    "body": null
+   },
+   "got": {
+    "models": [
+     "claude-a"
+    ]
+   },
+   "error": null
+  },
+  {
+   "id": "openai",
+   "status": 200,
+   "answer": "{\"data\":[{\"id\":\"gpt-a\"}]}",
+   "sent": {
+    "method": "GET",
+    "url": "/models",
+    "headers": {
+     "authorization": "Bearer k"
+    },
+    "body": null
+   },
+   "got": {
+    "models": [
+     "gpt-a"
+    ]
+   },
+   "error": null
+  },
+  {
+   "id": "gemini",
+   "status": 200,
+   "answer": "{\"models\":[{\"name\":\"models/gemini-a\"}]}",
+   "sent": {
+    "method": "GET",
+    "url": "/models?pageSize=1000",
+    "headers": {
+     "x-goog-api-key": "k"
+    },
+    "body": null
+   },
+   "got": {
+    "models": [
+     "gemini-a"
+    ]
+   },
+   "error": null
+  },
+  {
+   "id": "xai",
+   "status": 200,
+   "answer": "{\"data\":[]}",
+   "sent": {
+    "method": "GET",
+    "url": "/models",
+    "headers": {
+     "authorization": "Bearer k"
+    },
+    "body": null
+   },
+   "got": {
+    "models": []
+   },
+   "error": null
+  },
+  {
+   "id": "openrouter",
+   "status": 200,
+   "answer": "{\"data\":{\"label\":\"x\"}}",
+   "sent": {
+    "method": "GET",
+    "url": "/key",
+    "headers": {
+     "authorization": "Bearer k"
+    },
+    "body": null
+   },
+   "got": {
+    "models": null
+   },
+   "error": null
+  },
+  {
+   "id": "openai",
+   "status": 200,
+   "answer": "not json",
+   "sent": {
+    "method": "GET",
+    "url": "/models",
+    "headers": {
+     "authorization": "Bearer k"
+    },
+    "body": null
+   },
+   "got": {
+    "models": []
+   },
+   "error": null
+  },
+  {
+   "id": "anthropic",
+   "status": 401,
+   "answer": "{\"error\":{\"message\":\"invalid x-api-key\"}}",
+   "sent": {
+    "method": "GET",
+    "url": "/v1/models?limit=100",
+    "headers": {
+     "x-api-key": "k",
+     "anthropic-version": "2023-06-01"
+    },
+    "body": null
+   },
+   "got": null,
+   "error": {
+    "kind": "auth",
+    "message": "Anthropic did not accept the key. invalid x-api-key"
+   }
+  },
+  {
+   "id": "gemini",
+   "status": 400,
+   "answer": "{\"error\":{\"message\":\"API key not valid. Please pass a valid API key.\"}}",
+   "sent": {
+    "method": "GET",
+    "url": "/models?pageSize=1000",
+    "headers": {
+     "x-goog-api-key": "k"
+    },
+    "body": null
+   },
+   "got": null,
+   "error": {
+    "kind": "auth",
+    "message": "Google did not accept the key. API key not valid. Please pass a valid API key."
+   }
+  },
+  {
+   "id": "xai",
+   "status": 503,
+   "answer": "",
+   "sent": {
+    "method": "GET",
+    "url": "/models",
+    "headers": {
+     "authorization": "Bearer k"
+    },
+    "body": null
+   },
+   "got": null,
+   "error": {
+    "kind": "busy",
+    "message": "xAI is having trouble right now (503). "
+   }
+  },
+  {
+   "id": "openrouter",
+   "status": 429,
+   "answer": "{\"error\":{\"message\":\"Too many\"}}",
+   "sent": {
+    "method": "GET",
+    "url": "/key",
+    "headers": {
+     "authorization": "Bearer k"
+    },
+    "body": null
+   },
+   "got": null,
+   "error": {
+    "kind": "limit",
+    "message": "OpenRouter is asking for a pause (too many requests). Too many"
+   }
+  }
+ ]
+}

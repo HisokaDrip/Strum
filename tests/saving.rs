@@ -22,7 +22,11 @@ fn copy(from: &Path, to: &Path) {
     fs::create_dir_all(to).unwrap();
     for e in fs::read_dir(from).unwrap().map(Result::unwrap) {
         let target = to.join(e.file_name());
-        if e.path().is_dir() { copy(&e.path(), &target) } else { drop(fs::copy(e.path(), target).unwrap()) }
+        if e.path().is_dir() {
+            copy(&e.path(), &target);
+        } else {
+            fs::copy(e.path(), target).unwrap();
+        }
     }
 }
 

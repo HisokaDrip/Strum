@@ -1,0 +1,1096 @@
+{
+ "read": [
+  {
+   "doc": "```html file=index.html\n<p>hi</p>\n```\n\n**style.css**\n```css\np{}\n```\n\n`src/app.js`:\n```js\n1\n```\n\n```bash\nnpm start\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "{{file:index.html}}\n\n{{file:style.css}}\n\n{{file:src/app.js}}\n\n```bash\nnpm start\n```",
+    "files": [
+     {
+      "path": "index.html",
+      "content": "<p>hi</p>\n",
+      "lang": "html"
+     },
+     {
+      "path": "style.css",
+      "content": "p{}\n",
+      "lang": "css"
+     },
+     {
+      "path": "src/app.js",
+      "content": "1\n",
+      "lang": "js"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```html file=index.html\n<p>hi</p>\n```\n\n**style.css**\n```css\np{}\n```\n\n`src/app.js`:\n```js\n1\n```\n\n```bash\nnpm start\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:index.html}}\n\n{{file:style.css}}\n\n{{file:src/app.js}}\n\n```bash\nnpm start\n```",
+    "files": [
+     {
+      "path": "index.html",
+      "content": "<p>hi</p>\n",
+      "lang": "html"
+     },
+     {
+      "path": "style.css",
+      "content": "p{}\n",
+      "lang": "css"
+     },
+     {
+      "path": "src/app.js",
+      "content": "1\n",
+      "lang": "js"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```js file=a.js\nhalf",
+   "nameLoose": false,
+   "got": {
+    "text": "```js file=a.js\nhalf",
+    "files": []
+   }
+  },
+  {
+   "doc": "```js file=a.js\nhalf",
+   "nameLoose": true,
+   "got": {
+    "text": "```js file=a.js\nhalf",
+    "files": []
+   }
+  },
+  {
+   "doc": "````md file=a.md\n```js\n1\n```\n````",
+   "nameLoose": false,
+   "got": {
+    "text": "{{file:a.md}}",
+    "files": [
+     {
+      "path": "a.md",
+      "content": "```js\n1\n```\n",
+      "lang": "md"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "````md file=a.md\n```js\n1\n```\n````",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:a.md}}",
+    "files": [
+     {
+      "path": "a.md",
+      "content": "```js\n1\n```\n",
+      "lang": "md"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```css title=\"my file.css\"\na{}\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "{{file:my file.css}}",
+    "files": [
+     {
+      "path": "my file.css",
+      "content": "a{}\n",
+      "lang": "css"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```css title=\"my file.css\"\na{}\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:my file.css}}",
+    "files": [
+     {
+      "path": "my file.css",
+      "content": "a{}\n",
+      "lang": "css"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "~~~py path='x/y.py'\nprint()\n~~~",
+   "nameLoose": false,
+   "got": {
+    "text": "{{file:x/y.py}}",
+    "files": [
+     {
+      "path": "x/y.py",
+      "content": "print()\n",
+      "lang": "py"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "~~~py path='x/y.py'\nprint()\n~~~",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:x/y.py}}",
+    "files": [
+     {
+      "path": "x/y.py",
+      "content": "print()\n",
+      "lang": "py"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```js src/app.js\n1\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "{{file:src/app.js}}",
+    "files": [
+     {
+      "path": "src/app.js",
+      "content": "1\n",
+      "lang": "js"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```js src/app.js\n1\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:src/app.js}}",
+    "files": [
+     {
+      "path": "src/app.js",
+      "content": "1\n",
+      "lang": "js"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```index.html\n<p>\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "{{file:index.html}}",
+    "files": [
+     {
+      "path": "index.html",
+      "content": "<p>\n",
+      "lang": "index.html"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```index.html\n<p>\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:index.html}}",
+    "files": [
+     {
+      "path": "index.html",
+      "content": "<p>\n",
+      "lang": "index.html"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "### File: main.rs\n\n```rust\nfn main() {}\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "{{file:main.rs}}",
+    "files": [
+     {
+      "path": "main.rs",
+      "content": "fn main() {}\n",
+      "lang": "rust"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "### File: main.rs\n\n```rust\nfn main() {}\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:main.rs}}",
+    "files": [
+     {
+      "path": "main.rs",
+      "content": "fn main() {}\n",
+      "lang": "rust"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```1.5\nx\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "```1.5\nx\n```",
+    "files": []
+   }
+  },
+  {
+   "doc": "```1.5\nx\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "```1.5\nx\n```",
+    "files": []
+   }
+  },
+  {
+   "doc": "text only",
+   "nameLoose": false,
+   "got": {
+    "text": "text only",
+    "files": []
+   }
+  },
+  {
+   "doc": "text only",
+   "nameLoose": true,
+   "got": {
+    "text": "text only",
+    "files": []
+   }
+  },
+  {
+   "doc": "",
+   "nameLoose": false,
+   "got": {
+    "text": "",
+    "files": []
+   }
+  },
+  {
+   "doc": "",
+   "nameLoose": true,
+   "got": {
+    "text": "",
+    "files": []
+   }
+  },
+  {
+   "doc": "```js file=a.js\n1\n```\nagain\n```js file=a.js\n2\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "{{file:a.js}}\n\nagain\n\n{{file:a.js}}",
+    "files": [
+     {
+      "path": "a.js",
+      "content": "2\n",
+      "lang": "js"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```js file=a.js\n1\n```\nagain\n```js file=a.js\n2\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:a.js}}\n\nagain\n\n{{file:a.js}}",
+    "files": [
+     {
+      "path": "a.js",
+      "content": "2\n",
+      "lang": "js"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```answer\nnew text\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "```answer\nnew text\n```",
+    "files": []
+   }
+  },
+  {
+   "doc": "```answer\nnew text\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "```answer\nnew text\n```",
+    "files": []
+   }
+  },
+  {
+   "doc": "   ```js file=in.js\n x\n   ```",
+   "nameLoose": false,
+   "got": {
+    "text": "{{file:in.js}}",
+    "files": [
+     {
+      "path": "in.js",
+      "content": " x\n",
+      "lang": "js"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "   ```js file=in.js\n x\n   ```",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:in.js}}",
+    "files": [
+     {
+      "path": "in.js",
+      "content": " x\n",
+      "lang": "js"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "    ```js file=four.js\n x\n    ```",
+   "nameLoose": false,
+   "got": {
+    "text": "```js file=four.js\n x\n    ```",
+    "files": []
+   }
+  },
+  {
+   "doc": "    ```js file=four.js\n x\n    ```",
+   "nameLoose": true,
+   "got": {
+    "text": "```js file=four.js\n x\n    ```",
+    "files": []
+   }
+  },
+  {
+   "doc": "```js file=../../x.js\n1  \n\n\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "{{file:x.js}}",
+    "files": [
+     {
+      "path": "x.js",
+      "content": "1\n",
+      "lang": "js"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```js file=../../x.js\n1  \n\n\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:x.js}}",
+    "files": [
+     {
+      "path": "x.js",
+      "content": "1\n",
+      "lang": "js"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "a\r\n```js file=crlf.js\r\n1\r\n```\r\nb",
+   "nameLoose": false,
+   "got": {
+    "text": "a\r\n```js file=crlf.js\r\n1\r\n```\r\nb",
+    "files": []
+   }
+  },
+  {
+   "doc": "a\r\n```js file=crlf.js\r\n1\r\n```\r\nb",
+   "nameLoose": true,
+   "got": {
+    "text": "a\r\n```js file=crlf.js\r\n1\r\n```\r\nb",
+    "files": []
+   }
+  },
+  {
+   "doc": "```html\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "```html\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n```",
+    "files": []
+   }
+  },
+  {
+   "doc": "```html\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:index.html}}",
+    "files": [
+     {
+      "path": "index.html",
+      "content": "<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n<p>line</p>\n",
+      "lang": "html"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```python\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\n```\n\n```go\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "```python\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\n```\n\n```go\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\n```",
+    "files": []
+   }
+  },
+  {
+   "doc": "```python\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\n```\n\n```go\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:script.py}}\n\n{{file:file.go}}",
+    "files": [
+     {
+      "path": "script.py",
+      "content": "x = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\nx = 1\n",
+      "lang": "python"
+     },
+     {
+      "path": "file.go",
+      "content": "y\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\ny\n",
+      "lang": "go"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```text\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "```text\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\n```",
+    "files": []
+   }
+  },
+  {
+   "doc": "```text\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "```text\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\nz\n```",
+    "files": []
+   }
+  },
+  {
+   "doc": "```js file=🎸.js\n1\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "{{file:🎸.js}}",
+    "files": [
+     {
+      "path": "🎸.js",
+      "content": "1\n",
+      "lang": "js"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```js file=🎸.js\n1\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:🎸.js}}",
+    "files": [
+     {
+      "path": "🎸.js",
+      "content": "1\n",
+      "lang": "js"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "Here is `config.yml`\n```yaml\na: 1\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "Here is `config.yml`\n```yaml\na: 1\n```",
+    "files": []
+   }
+  },
+  {
+   "doc": "Here is `config.yml`\n```yaml\na: 1\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "Here is `config.yml`\n```yaml\na: 1\n```",
+    "files": []
+   }
+  },
+  {
+   "doc": "```\n\n```\n\n\n\n\nend",
+   "nameLoose": false,
+   "got": {
+    "text": "```\n\n```\n\nend",
+    "files": []
+   }
+  },
+  {
+   "doc": "```\n\n```\n\n\n\n\nend",
+   "nameLoose": true,
+   "got": {
+    "text": "```\n\n```\n\nend",
+    "files": []
+   }
+  },
+  {
+   "doc": "**index.html**:\n\n\n```\n<b>\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "{{file:index.html}}",
+    "files": [
+     {
+      "path": "index.html",
+      "content": "<b>\n",
+      "lang": "html"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "**index.html**:\n\n\n```\n<b>\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:index.html}}",
+    "files": [
+     {
+      "path": "index.html",
+      "content": "<b>\n",
+      "lang": "html"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```svg filename: pic.svg\n<svg/>\n```",
+   "nameLoose": false,
+   "got": {
+    "text": "{{file:pic.svg}}",
+    "files": [
+     {
+      "path": "pic.svg",
+      "content": "<svg/>\n",
+      "lang": "svg"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "```svg filename: pic.svg\n<svg/>\n```",
+   "nameLoose": true,
+   "got": {
+    "text": "{{file:pic.svg}}",
+    "files": [
+     {
+      "path": "pic.svg",
+      "content": "<svg/>\n",
+      "lang": "svg"
+     }
+    ]
+   }
+  }
+ ],
+ "names": [
+  {
+   "name": "../../etc/passwd",
+   "safe": "etc/passwd",
+   "ext": "",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "text"
+  },
+  {
+   "name": "C:\\Windows\\a.txt",
+   "safe": "Windows/a.txt",
+   "ext": "txt",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "txt"
+  },
+  {
+   "name": "con.txt",
+   "safe": "_con.txt",
+   "ext": "txt",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "txt"
+  },
+  {
+   "name": "...",
+   "safe": "file.txt",
+   "ext": "",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "text"
+  },
+  {
+   "name": "a/./b/../c.js",
+   "safe": "a/b/c.js",
+   "ext": "js",
+   "mime": "text/javascript",
+   "picture": false,
+   "text": true,
+   "lang": "javascript"
+  },
+  {
+   "name": "",
+   "safe": "file.txt",
+   "ext": "",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "text"
+  },
+  {
+   "name": " ",
+   "safe": "file.txt",
+   "ext": "",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "text"
+  },
+  {
+   "name": "a<b>c?.txt",
+   "safe": "abc.txt",
+   "ext": "txt",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "txt"
+  },
+  {
+   "name": "COM1",
+   "safe": "_COM1",
+   "ext": "",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "text"
+  },
+  {
+   "name": "com1.log",
+   "safe": "_com1.log",
+   "ext": "log",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "log"
+  },
+  {
+   "name": "console.txt",
+   "safe": "console.txt",
+   "ext": "txt",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "txt"
+  },
+  {
+   "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.txt",
+   "safe": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "ext": "txt",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "txt"
+  },
+  {
+   "name": "1/2/3/4/5/6/7/8.txt",
+   "safe": "3/4/5/6/7/8.txt",
+   "ext": "txt",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "txt"
+  },
+  {
+   "name": "trail. . .",
+   "safe": "trail",
+   "ext": "",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "text"
+  },
+  {
+   "name": "café/naïve.txt",
+   "safe": "café/naïve.txt",
+   "ext": "txt",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "txt"
+  },
+  {
+   "name": "🎸.txt",
+   "safe": "🎸.txt",
+   "ext": "txt",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "txt"
+  },
+  {
+   "name": "c:",
+   "safe": "file.txt",
+   "ext": "",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "text"
+  },
+  {
+   "name": "D:/x/y.png",
+   "safe": "x/y.png",
+   "ext": "png",
+   "mime": "image/png",
+   "picture": true,
+   "text": false,
+   "lang": "png"
+  },
+  {
+   "name": "nul/aux/prn.js",
+   "safe": "_nul/_aux/_prn.js",
+   "ext": "js",
+   "mime": "text/javascript",
+   "picture": false,
+   "text": true,
+   "lang": "javascript"
+  },
+  {
+   "name": "a\u0001b.txt",
+   "safe": "ab.txt",
+   "ext": "txt",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "txt"
+  },
+  {
+   "name": "UPPER.PNG",
+   "safe": "UPPER.PNG",
+   "ext": "png",
+   "mime": "image/png",
+   "picture": true,
+   "text": false,
+   "lang": "png"
+  },
+  {
+   "name": "a.tar.gz",
+   "safe": "a.tar.gz",
+   "ext": "gz",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "gz"
+  },
+  {
+   "name": "noext",
+   "safe": "noext",
+   "ext": "",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "text"
+  },
+  {
+   "name": "x.svg",
+   "safe": "x.svg",
+   "ext": "svg",
+   "mime": "image/svg+xml",
+   "picture": true,
+   "text": true,
+   "lang": "svg"
+  },
+  {
+   "name": "a.MP4",
+   "safe": "a.MP4",
+   "ext": "mp4",
+   "mime": "video/mp4",
+   "picture": false,
+   "text": false,
+   "lang": "mp4"
+  },
+  {
+   "name": "b.pdf",
+   "safe": "b.pdf",
+   "ext": "pdf",
+   "mime": "application/pdf",
+   "picture": false,
+   "text": false,
+   "lang": "pdf"
+  },
+  {
+   "name": "c.webm",
+   "safe": "c.webm",
+   "ext": "webm",
+   "mime": "video/webm",
+   "picture": false,
+   "text": false,
+   "lang": "webm"
+  },
+  {
+   "name": "d.tsx",
+   "safe": "d.tsx",
+   "ext": "tsx",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "typescript"
+  },
+  {
+   "name": "e.htm",
+   "safe": "e.htm",
+   "ext": "htm",
+   "mime": "text/html",
+   "picture": false,
+   "text": true,
+   "lang": "html"
+  },
+  {
+   "name": "f.unknown",
+   "safe": "f.unknown",
+   "ext": "unknown",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "unknown"
+  },
+  {
+   "name": ".gitignore",
+   "safe": ".gitignore",
+   "ext": "gitignore",
+   "mime": "text/plain",
+   "picture": false,
+   "text": true,
+   "lang": "gitignore"
+  },
+  {
+   "name": "a b.css",
+   "safe": "a b.css",
+   "ext": "css",
+   "mime": "text/css",
+   "picture": false,
+   "text": true,
+   "lang": "css"
+  },
+  {
+   "name": "x.JPEG",
+   "safe": "x.JPEG",
+   "ext": "jpeg",
+   "mime": "image/jpeg",
+   "picture": true,
+   "text": false,
+   "lang": "jpeg"
+  }
+ ],
+ "svgs": [
+  [
+   "<svg onload=\"x()\"><script>1</script><a href=\"javascript:1\"><image href=\"http://evil/x.png\"/></a><use href=\"#a\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\"><a href=\"\"><image href=\"\"/></a><use href=\"#a\"/></svg>"
+  ],
+  [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\"><rect/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\"><rect/></svg>"
+  ],
+  [
+   "<SVG viewBox='0 0 1 1' ONCLICK='a' ><foreignObject><div/></foreignObject></SVG>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox='0 0 1 1' ></SVG>"
+  ],
+  [
+   "<svg><image xlink:href=\"data:image/png;base64,AA\"/><a href = ' x'>k</a></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\"><image xlink:href=\"data:image/png;base64,AA\"/><a href = ''>k</a></svg>"
+  ],
+  [
+   "<svg><script>\n1\n</script ><g onmouseover = \"a'b\">é🎸</g></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\"><script>\n1\n</script ><g>é🎸</g></svg>"
+  ]
+ ],
+ "heads": [
+  [
+   [
+    137,
+    80,
+    78,
+    71
+   ],
+   "image/png"
+  ],
+  [
+   [
+    255,
+    216,
+    255
+   ],
+   "image/jpeg"
+  ],
+  [
+   [
+    71,
+    73,
+    70,
+    56
+   ],
+   "image/gif"
+  ],
+  [
+   [
+    82,
+    73,
+    70,
+    70,
+    49,
+    50,
+    51,
+    52,
+    87,
+    69,
+    66,
+    80,
+    86,
+    80,
+    56,
+    32
+   ],
+   "image/webp"
+  ],
+  [
+   [
+    60,
+    115,
+    118,
+    103,
+    32,
+    120,
+    109,
+    108,
+    110,
+    115,
+    61,
+    34,
+    120,
+    34,
+    47,
+    62
+   ],
+   "image/svg+xml"
+  ],
+  [
+   [
+    32,
+    32,
+    60,
+    63,
+    120,
+    109,
+    108,
+    32,
+    118,
+    101,
+    114,
+    115,
+    105,
+    111,
+    110,
+    61,
+    34,
+    49,
+    46,
+    48,
+    34,
+    63,
+    62,
+    10,
+    60,
+    33,
+    45,
+    45,
+    32,
+    97,
+    32,
+    45,
+    45,
+    62,
+    10,
+    60,
+    33,
+    68,
+    79,
+    67,
+    84,
+    89,
+    80,
+    69,
+    32,
+    115,
+    118,
+    103,
+    32,
+    80,
+    85,
+    66,
+    76,
+    73,
+    67,
+    32,
+    34,
+    120,
+    34,
+    62,
+    10,
+    60,
+    115,
+    118,
+    103,
+    47,
+    62
+   ],
+   "image/svg+xml"
+  ],
+  [
+   [
+    60,
+    104,
+    116,
+    109,
+    108,
+    62
+   ],
+   null
+  ],
+  [
+   [],
+   null
+  ],
+  [
+   [
+    82,
+    73
+   ],
+   null
+  ],
+  [
+   [
+    239,
+    187,
+    191,
+    60,
+    115,
+    118,
+    103,
+    47,
+    62
+   ],
+   "image/svg+xml"
+  ]
+ ]
+}

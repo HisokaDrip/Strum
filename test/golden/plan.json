@@ -1,0 +1,8824 @@
+{
+ "prompts": [
+  {
+   "text": "do something with this code . generate this image . then do that",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     30
+    ],
+    [
+     30,
+     52
+    ],
+    [
+     52,
+     64
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 30,
+      "job": "code"
+     },
+     {
+      "start": 30,
+      "end": 64,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "code",
+     "image"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (generate this image . then do that)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Do something with this code",
+      "quote": "do something with this code .",
+      "ask": "do something with this code .",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Generate this image . then do that",
+      "quote": "generate this image . then do that",
+      "ask": "generate this image . then do that",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "what is the capital of france",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     29
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 29,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "What is the capital of france",
+      "quote": "",
+      "ask": "what is the capital of france",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Fix this bug in my python script",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     32
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 32,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Fix this bug in my python script",
+      "quote": "",
+      "ask": "Fix this bug in my python script",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "make me a logo for my chai shop",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     31
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 31,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "make me a logo for my chai shop",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "write a youtube script about hackers",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     36
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 36,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "write"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Write a youtube script about hackers",
+      "quote": "",
+      "ask": "write a youtube script about hackers",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Write a python script that renames my photos",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     44
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 44,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Do the code",
+      "quote": "",
+      "ask": "Write a python script that renames my photos",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Remove the background from this photo",
+   "given": {
+    "images": 1
+   },
+   "clauses": [
+    [
+     0,
+     37
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 37,
+      "job": "edit"
+     }
+    ],
+    "jobs": [
+     "edit"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "edit",
+      "title": "Remove the background from this photo",
+      "quote": "",
+      "ask": "Remove the background from this photo",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Remove the background from this photo",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     37
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 37,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Remove the background from this photo",
+      "quote": "",
+      "ask": "Remove the background from this photo",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Plan a 3 day trip to Goa, check the weather this week, and make a poster for it",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     26
+    ],
+    [
+     26,
+     59
+    ],
+    [
+     59,
+     79
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 26,
+      "job": "think"
+     },
+     {
+      "start": 26,
+      "end": 59,
+      "job": "research"
+     },
+     {
+      "start": 59,
+      "end": 79,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "think",
+     "research",
+     "image"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-3.png (make a poster for it)",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "think",
+      "title": "Plan a 3 day trip to Goa",
+      "quote": "Plan a 3 day trip to Goa,",
+      "ask": "Plan a 3 day trip to Goa,",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "research",
+      "title": "Check the weather this week, and",
+      "quote": "check the weather this week, and",
+      "ask": "check the weather this week, and",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p3",
+      "job": "image",
+      "title": "Make a poster for it",
+      "quote": "make a poster for it",
+      "ask": "make a poster for it",
+      "needs": [],
+      "file": "picture-3.png",
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "what are people saying about the new iphone on X",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     48
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 48,
+      "job": "social"
+     }
+    ],
+    "jobs": [
+     "social"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "social",
+      "title": "Check X",
+      "quote": "",
+      "ask": "what are people saying about the new iphone on X",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Build a landing page for a bakery with a hero picture",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     34
+    ],
+    [
+     34,
+     53
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 34,
+      "job": "web"
+     },
+     {
+      "start": 34,
+      "end": 53,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "web",
+     "image"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (with a hero picture)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "web",
+      "title": "Build a landing page for a bakery",
+      "quote": "Build a landing page for a bakery",
+      "ask": "Build a landing page for a bakery",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "With a hero picture",
+      "quote": "with a hero picture",
+      "ask": "with a hero picture",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "summarize this pdf and draft an email to my professor",
+   "given": {
+    "files": 1
+   },
+   "clauses": [
+    [
+     0,
+     23
+    ],
+    [
+     23,
+     53
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 23,
+      "job": "media"
+     },
+     {
+      "start": 23,
+      "end": 53,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "media",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "media",
+      "title": "Summarize this pdf and",
+      "quote": "summarize this pdf and",
+      "ask": "summarize this pdf and",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Draft an email to my professor",
+      "quote": "draft an email to my professor",
+      "ask": "draft an email to my professor",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Make a snake game",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     17
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 17,
+      "job": "web"
+     }
+    ],
+    "jobs": [
+     "web"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "web",
+      "title": "Make a snake game",
+      "quote": "",
+      "ask": "Make a snake game",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "hi",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     2
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 2,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Hi",
+      "quote": "",
+      "ask": "hi",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "",
+   "given": {},
+   "clauses": [],
+   "sketch": {
+    "segments": [],
+    "jobs": [],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Answer",
+      "quote": "",
+      "ask": "",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "   ",
+   "given": {},
+   "clauses": [],
+   "sketch": {
+    "segments": [],
+    "jobs": [],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Answer",
+      "quote": "",
+      "ask": "   ",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "can you code a discord bot and design its avatar",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     31
+    ],
+    [
+     31,
+     48
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 31,
+      "job": "code"
+     },
+     {
+      "start": 31,
+      "end": 48,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "code",
+     "image"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (design its avatar)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Code a discord bot and",
+      "quote": "can you code a discord bot and",
+      "ask": "can you code a discord bot and",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Design its avatar",
+      "quote": "design its avatar",
+      "ask": "design its avatar",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Fix my code, then draw a cat and write a poem.",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     18
+    ],
+    [
+     18,
+     33
+    ],
+    [
+     33,
+     46
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 18,
+      "job": "code"
+     },
+     {
+      "start": 18,
+      "end": 33,
+      "job": "image"
+     },
+     {
+      "start": 33,
+      "end": 46,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "code",
+     "image",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (draw a cat and)",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Fix my code, then",
+      "quote": "Fix my code, then",
+      "ask": "Fix my code, then",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Draw a cat and",
+      "quote": "draw a cat and",
+      "ask": "draw a cat and",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p3",
+      "job": "write",
+      "title": "Write a poem",
+      "quote": "write a poem.",
+      "ask": "write a poem.",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "hello\n\nmake a logo\nwrite a tweet",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     7
+    ],
+    [
+     7,
+     19
+    ],
+    [
+     19,
+     32
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 19,
+      "job": "image"
+     },
+     {
+      "start": 19,
+      "end": 32,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "image",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-1.png (hello\n\nmake a logo)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Hello make a logo",
+      "quote": "hello\n\nmake a logo",
+      "ask": "hello\n\nmake a logo",
+      "needs": [],
+      "file": "picture-1.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write a tweet",
+      "quote": "write a tweet",
+      "ask": "write a tweet",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Fix my countdown script, paint a poster for it, and write the invite message. Put it all on one page.",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     25
+    ],
+    [
+     25,
+     52
+    ],
+    [
+     52,
+     78
+    ],
+    [
+     78,
+     101
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 25,
+      "job": "code"
+     },
+     {
+      "start": 25,
+      "end": 52,
+      "job": "image"
+     },
+     {
+      "start": 52,
+      "end": 78,
+      "job": "write"
+     },
+     {
+      "start": 78,
+      "end": 101,
+      "job": "web"
+     }
+    ],
+    "jobs": [
+     "code",
+     "image",
+     "write",
+     "web"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (paint a poster for it, and)",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Fix my countdown script",
+      "quote": "Fix my countdown script,",
+      "ask": "Fix my countdown script,",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Paint a poster for it, and",
+      "quote": "paint a poster for it, and",
+      "ask": "paint a poster for it, and",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p3",
+      "job": "write",
+      "title": "Write the invite message",
+      "quote": "write the invite message.",
+      "ask": "write the invite message.",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p4",
+      "job": "web",
+      "title": "Put it all on one page",
+      "quote": "Put it all on one page.",
+      "ask": "Put it all on one page.",
+      "needs": [
+       "p1",
+       "p3"
+      ],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "BLEND_ME find the latest scooter prices and compare which is best",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     44
+    ],
+    [
+     44,
+     65
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 44,
+      "job": "research"
+     },
+     {
+      "start": 44,
+      "end": 65,
+      "job": "think"
+     }
+    ],
+    "jobs": [
+     "research",
+     "think"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "research",
+      "title": "BLEND_ME find the latest scooter prices and",
+      "quote": "BLEND_ME find the latest scooter prices and",
+      "ask": "BLEND_ME find the latest scooter prices and",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "think",
+      "title": "Compare which is best",
+      "quote": "compare which is best",
+      "ask": "compare which is best",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "draw a picture of a kite",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     24
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 24,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Draw a picture of a kite",
+      "quote": "",
+      "ask": "draw a picture of a kite",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Fix my python script and write an email about it",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     25
+    ],
+    [
+     25,
+     48
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 25,
+      "job": "code"
+     },
+     {
+      "start": 25,
+      "end": 48,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "code",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Fix my python script and",
+      "quote": "Fix my python script and",
+      "ask": "Fix my python script and",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write an email about it",
+      "quote": "write an email about it",
+      "ask": "write an email about it",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Change the background of the poster image to night",
+   "given": {
+    "hasPicture": true
+   },
+   "clauses": [
+    [
+     0,
+     50
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 50,
+      "job": "edit"
+     }
+    ],
+    "jobs": [
+     "edit"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "edit",
+      "title": "Edit the picture",
+      "quote": "",
+      "ask": "Change the background of the poster image to night",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Fix the code so the title is bigger",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     35
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 35,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Do the code",
+      "quote": "",
+      "ask": "Fix the code so the title is bigger",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "write a poem about rain",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     23
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 23,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "write"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Write a poem about rain",
+      "quote": "",
+      "ask": "write a poem about rain",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "What does this error mean?",
+   "given": {
+    "images": 1
+   },
+   "clauses": [
+    [
+     0,
+     26
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 26,
+      "job": "media"
+     }
+    ],
+    "jobs": [
+     "media"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "media",
+      "title": "What does this error mean",
+      "quote": "",
+      "ask": "What does this error mean?",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Build a one page site for a night market. Paint the hero picture and write the menu.",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     42
+    ],
+    [
+     42,
+     69
+    ],
+    [
+     69,
+     84
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 42,
+      "job": "web"
+     },
+     {
+      "start": 42,
+      "end": 69,
+      "job": "image"
+     },
+     {
+      "start": 69,
+      "end": 84,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "web",
+     "image",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (Paint the hero picture and)",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "web",
+      "title": "Build the page",
+      "quote": "Build a one page site for a night market.",
+      "ask": "Build a one page site for a night market.",
+      "needs": [
+       "p3"
+      ],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Paint the hero picture and",
+      "quote": "Paint the hero picture and",
+      "ask": "Paint the hero picture and",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p3",
+      "job": "write",
+      "title": "Write the menu",
+      "quote": "write the menu.",
+      "ask": "write the menu.",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "What are people on X saying about electric bikes? Turn it into a 30 second video script.",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     50
+    ],
+    [
+     50,
+     88
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 50,
+      "job": "social"
+     },
+     {
+      "start": 50,
+      "end": 88,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "social",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "social",
+      "title": "Check X",
+      "quote": "What are people on X saying about electric bikes?",
+      "ask": "What are people on X saying about electric bikes?",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "Turn it into a 30 second video script.",
+      "ask": "Turn it into a 30 second video script.",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Compare the three biggest cloud providers for a small app, then draw the decision as a flow chart.",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     64
+    ],
+    [
+     64,
+     98
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 64,
+      "job": "think"
+     },
+     {
+      "start": 64,
+      "end": 98,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "think",
+     "image"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (draw the decision as a flow chart.)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "think",
+      "title": "Think it through",
+      "quote": "Compare the three biggest cloud providers for a small app, then",
+      "ask": "Compare the three biggest cloud providers for a small app, then",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Draw the decision as a flow chart",
+      "quote": "draw the decision as a flow chart.",
+      "ask": "draw the decision as a flow chart.",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Fix the bug in this script, paint a poster for my gig and write the invite. Then check what people on X say about it.",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     28
+    ],
+    [
+     28,
+     58
+    ],
+    [
+     58,
+     76
+    ],
+    [
+     76,
+     117
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 28,
+      "job": "code"
+     },
+     {
+      "start": 28,
+      "end": 58,
+      "job": "image"
+     },
+     {
+      "start": 58,
+      "end": 76,
+      "job": "write"
+     },
+     {
+      "start": 76,
+      "end": 117,
+      "job": "social"
+     }
+    ],
+    "jobs": [
+     "code",
+     "image",
+     "write",
+     "social"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (paint a poster for my gig and)",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Fix the bug in this script",
+      "quote": "Fix the bug in this script,",
+      "ask": "Fix the bug in this script,",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Paint a poster for my gig and",
+      "quote": "paint a poster for my gig and",
+      "ask": "paint a poster for my gig and",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p3",
+      "job": "write",
+      "title": "Write the invite",
+      "quote": "write the invite.",
+      "ask": "write the invite.",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p4",
+      "job": "social",
+      "title": "Check X",
+      "quote": "Then check what people on X say about it.",
+      "ask": "Then check what people on X say about it.",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "I’m hosting a rooftop gig on Friday. Get the set times out of band.pdf, fix my countdown script, paint a poster and write the invite. Check if anyone on X is talking about it yet. Then put it all on one page.",
+   "given": {
+    "files": 1,
+    "code": 1
+   },
+   "clauses": [
+    [
+     0,
+     37
+    ],
+    [
+     37,
+     72
+    ],
+    [
+     72,
+     97
+    ],
+    [
+     97,
+     116
+    ],
+    [
+     116,
+     134
+    ],
+    [
+     134,
+     180
+    ],
+    [
+     180,
+     208
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 97,
+      "job": "code"
+     },
+     {
+      "start": 97,
+      "end": 116,
+      "job": "image"
+     },
+     {
+      "start": 116,
+      "end": 134,
+      "job": "write"
+     },
+     {
+      "start": 134,
+      "end": 180,
+      "job": "social"
+     },
+     {
+      "start": 180,
+      "end": 208,
+      "job": "web"
+     }
+    ],
+    "jobs": [
+     "code",
+     "image",
+     "write",
+     "social",
+     "web"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (paint a poster and)",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Do the code",
+      "quote": "I’m hosting a rooftop gig on Friday. Get the set times out of band.pdf, fix my countdown script,",
+      "ask": "I’m hosting a rooftop gig on Friday. Get the set times out of band.pdf, fix my countdown script,",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Paint a poster and",
+      "quote": "paint a poster and",
+      "ask": "paint a poster and",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p3",
+      "job": "write",
+      "title": "Write the invite",
+      "quote": "write the invite.",
+      "ask": "write the invite.",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p4",
+      "job": "social",
+      "title": "Check X",
+      "quote": "Check if anyone on X is talking about it yet.",
+      "ask": "Check if anyone on X is talking about it yet.",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p5",
+      "job": "web",
+      "title": "Put it all on one page",
+      "quote": "Then put it all on one page.",
+      "ask": "Then put it all on one page.",
+      "needs": [
+       "p1",
+       "p3",
+       "p4"
+      ],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "refactor this function so it is faster",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     38
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 38,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Refactor this function so it is faster",
+      "quote": "",
+      "ask": "refactor this function so it is faster",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "explain this regex: ^\\d+$",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     25
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 25,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Explain this regex: ^\\d+$",
+      "quote": "",
+      "ask": "explain this regex: ^\\d+$",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "write unit tests for the login api",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     34
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 34,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Write unit tests for the login api",
+      "quote": "",
+      "ask": "write unit tests for the login api",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "speed up my sql query",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     21
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 21,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Speed up my sql query",
+      "quote": "",
+      "ask": "speed up my sql query",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "why do I get a null pointer exception",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     37
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 37,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Do the code",
+      "quote": "",
+      "ask": "why do I get a null pointer exception",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "const x = 1; why is x undefined",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     13
+    ],
+    [
+     13,
+     31
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 31,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Do the code",
+      "quote": "",
+      "ask": "const x = 1; why is x undefined",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "port this c++ class to rust",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     27
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 27,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Port this c++ class to rust",
+      "quote": "",
+      "ask": "port this c++ class to rust",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "#include <stdio.h> what does this do",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     36
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 36,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "#include <stdio.h> what does this do",
+      "quote": "",
+      "ask": "#include <stdio.h> what does this do",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "create a dashboard for my gym",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     29
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 29,
+      "job": "web"
+     }
+    ],
+    "jobs": [
+     "web"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "web",
+      "title": "Create a dashboard for my gym",
+      "quote": "",
+      "ask": "create a dashboard for my gym",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "make a calculator",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     17
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 17,
+      "job": "web"
+     }
+    ],
+    "jobs": [
+     "web"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "web",
+      "title": "Make a calculator",
+      "quote": "",
+      "ask": "make a calculator",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "design an app screen for a bank",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     31
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 31,
+      "job": "web"
+     }
+    ],
+    "jobs": [
+     "web"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "web",
+      "title": "Design an app screen for a bank",
+      "quote": "",
+      "ask": "design an app screen for a bank",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "make me a portfolio site",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     24
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 24,
+      "job": "web"
+     }
+    ],
+    "jobs": [
+     "web"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "web",
+      "title": "Make me a portfolio site",
+      "quote": "",
+      "ask": "make me a portfolio site",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "solve 3x + 4 = 19",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     17
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 17,
+      "job": "think"
+     }
+    ],
+    "jobs": [
+     "think"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "think",
+      "title": "Solve 3x + 4 = 19",
+      "quote": "",
+      "ask": "solve 3x + 4 = 19",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "how many ways can 5 people sit in a row",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     39
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 39,
+      "job": "think"
+     }
+    ],
+    "jobs": [
+     "think"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "think",
+      "title": "Think it through",
+      "quote": "",
+      "ask": "how many ways can 5 people sit in a row",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "make a study plan for my exams",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     30
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 30,
+      "job": "think"
+     }
+    ],
+    "jobs": [
+     "think"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "think",
+      "title": "Make a study plan for my exams",
+      "quote": "",
+      "ask": "make a study plan for my exams",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "pros and cons of buying a used car",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     34
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 34,
+      "job": "think"
+     }
+    ],
+    "jobs": [
+     "think"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "think",
+      "title": "Think it through",
+      "quote": "",
+      "ask": "pros and cons of buying a used car",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "which is better, solar or wind",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     30
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 30,
+      "job": "think"
+     }
+    ],
+    "jobs": [
+     "think"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "think",
+      "title": "Which is better, solar or wind",
+      "quote": "",
+      "ask": "which is better, solar or wind",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "translate this to French: good morning",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     38
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 38,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "write"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Translate this to French: good morning",
+      "quote": "",
+      "ask": "translate this to French: good morning",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "shorten this paragraph",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     22
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 22,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "write"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Shorten this paragraph",
+      "quote": "",
+      "ask": "shorten this paragraph",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "write a cover letter for a design job",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     37
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 37,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "write"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "",
+      "ask": "write a cover letter for a design job",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "reword my bio",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     13
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 13,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "write"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Reword my bio",
+      "quote": "",
+      "ask": "reword my bio",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "write a screenplay for a short film about a lighthouse",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     54
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 54,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "write"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "",
+      "ask": "write a screenplay for a short film about a lighthouse",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "podcast script about sleep",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     26
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 26,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "write"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Podcast script about sleep",
+      "quote": "",
+      "ask": "podcast script about sleep",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "who won the match today",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     23
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 23,
+      "job": "research"
+     }
+    ],
+    "jobs": [
+     "research"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "research",
+      "title": "Who won the match today",
+      "quote": "",
+      "ask": "who won the match today",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "cheapest flights to Tokyo this month",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     36
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 36,
+      "job": "research"
+     }
+    ],
+    "jobs": [
+     "research"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "research",
+      "title": "Cheapest flights to Tokyo this month",
+      "quote": "",
+      "ask": "cheapest flights to Tokyo this month",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "best phone under 300",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     20
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 20,
+      "job": "research"
+     }
+    ],
+    "jobs": [
+     "research"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "research",
+      "title": "Best phone under 300",
+      "quote": "",
+      "ask": "best phone under 300",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "look up the release date of the next Zelda",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     37
+    ],
+    [
+     37,
+     42
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 42,
+      "job": "research"
+     }
+    ],
+    "jobs": [
+     "research"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "research",
+      "title": "Look it up",
+      "quote": "",
+      "ask": "look up the release date of the next Zelda",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "fact-check this claim",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     21
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 21,
+      "job": "research"
+     }
+    ],
+    "jobs": [
+     "research"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "research",
+      "title": "Fact-check this claim",
+      "quote": "",
+      "ask": "fact-check this claim",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "google the opening hours",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     24
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 24,
+      "job": "research"
+     }
+    ],
+    "jobs": [
+     "research"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "research",
+      "title": "Google the opening hours",
+      "quote": "",
+      "ask": "google the opening hours",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "trending right now",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     18
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 18,
+      "job": "social"
+     }
+    ],
+    "jobs": [
+     "social"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "social",
+      "title": "Trending right now",
+      "quote": "",
+      "ask": "trending right now",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "search twitter for reviews of the pixel",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     39
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 39,
+      "job": "social"
+     }
+    ],
+    "jobs": [
+     "social"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "social",
+      "title": "Search twitter for reviews of the pixel",
+      "quote": "",
+      "ask": "search twitter for reviews of the pixel",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "plot y on the x axis",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     20
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 20,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Plot y on the x axis",
+      "quote": "",
+      "ask": "plot y on the x axis",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "tweets about the eclipse",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     24
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 24,
+      "job": "social"
+     }
+    ],
+    "jobs": [
+     "social"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "social",
+      "title": "Tweets about the eclipse",
+      "quote": "",
+      "ask": "tweets about the eclipse",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "generate an icon of a fox",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     25
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 25,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Generate an icon of a fox",
+      "quote": "",
+      "ask": "generate an icon of a fox",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "a poster for a jazz night",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     25
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 25,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "A poster for a jazz night",
+      "quote": "",
+      "ask": "a poster for a jazz night",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "paint my cat as an astronaut",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     28
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 28,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Paint my cat as an astronaut",
+      "quote": "",
+      "ask": "paint my cat as an astronaut",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "draw up a contract",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     18
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 18,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Draw up a contract",
+      "quote": "",
+      "ask": "draw up a contract",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "draw conclusions from this report",
+   "given": {
+    "files": 1
+   },
+   "clauses": [
+    [
+     0,
+     33
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 33,
+      "job": "media"
+     }
+    ],
+    "jobs": [
+     "media"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "media",
+      "title": "Draw conclusions from this report",
+      "quote": "",
+      "ask": "draw conclusions from this report",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "album art for a lofi record",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     27
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 27,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Album art for a lofi record",
+      "quote": "",
+      "ask": "album art for a lofi record",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "I want a wallpaper with mountains",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     33
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 33,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "I want a wallpaper with mountains",
+      "quote": "",
+      "ask": "I want a wallpaper with mountains",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "upscale these photos",
+   "given": {
+    "images": 2
+   },
+   "clauses": [
+    [
+     0,
+     20
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 20,
+      "job": "edit"
+     }
+    ],
+    "jobs": [
+     "edit"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "edit",
+      "title": "Upscale these photos",
+      "quote": "",
+      "ask": "upscale these photos",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "combine these pictures",
+   "given": {
+    "images": 2
+   },
+   "clauses": [
+    [
+     0,
+     22
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 22,
+      "job": "edit"
+     }
+    ],
+    "jobs": [
+     "edit"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "edit",
+      "title": "Combine these pictures",
+      "quote": "",
+      "ask": "combine these pictures",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "turn this photo into a cartoon",
+   "given": {
+    "images": 1
+   },
+   "clauses": [
+    [
+     0,
+     30
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 30,
+      "job": "edit"
+     }
+    ],
+    "jobs": [
+     "edit"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "edit",
+      "title": "Turn this photo into a cartoon",
+      "quote": "",
+      "ask": "turn this photo into a cartoon",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "make my picture brighter",
+   "given": {
+    "images": 1
+   },
+   "clauses": [
+    [
+     0,
+     24
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 24,
+      "job": "edit"
+     }
+    ],
+    "jobs": [
+     "edit"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "edit",
+      "title": "Make my picture brighter",
+      "quote": "",
+      "ask": "make my picture brighter",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "swap the sky in this photo",
+   "given": {
+    "images": 1
+   },
+   "clauses": [
+    [
+     0,
+     26
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 26,
+      "job": "edit"
+     }
+    ],
+    "jobs": [
+     "edit"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "edit",
+      "title": "Swap the sky in this photo",
+      "quote": "",
+      "ask": "swap the sky in this photo",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "replace the logo in the image and write a caption",
+   "given": {
+    "images": 1
+   },
+   "clauses": [
+    [
+     0,
+     34
+    ],
+    [
+     34,
+     49
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 34,
+      "job": "edit"
+     },
+     {
+      "start": 34,
+      "end": 49,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "edit",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-1.png (replace the logo in the image and)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "edit",
+      "title": "Replace the logo in the image and",
+      "quote": "replace the logo in the image and",
+      "ask": "replace the logo in the image and",
+      "needs": [],
+      "file": "picture-1.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write a caption",
+      "quote": "write a caption",
+      "ask": "write a caption",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "restyle this selfie as an oil painting",
+   "given": {
+    "hasPicture": true
+   },
+   "clauses": [
+    [
+     0,
+     38
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 38,
+      "job": "edit"
+     }
+    ],
+    "jobs": [
+     "edit"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "edit",
+      "title": "Restyle this selfie as an oil painting",
+      "quote": "",
+      "ask": "restyle this selfie as an oil painting",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "transcribe this recording",
+   "given": {
+    "files": 1
+   },
+   "clauses": [
+    [
+     0,
+     25
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 25,
+      "job": "media"
+     }
+    ],
+    "jobs": [
+     "media"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "media",
+      "title": "Transcribe this recording",
+      "quote": "",
+      "ask": "transcribe this recording",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "what is in this screenshot",
+   "given": {
+    "images": 1
+   },
+   "clauses": [
+    [
+     0,
+     26
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 26,
+      "job": "media"
+     }
+    ],
+    "jobs": [
+     "media"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "media",
+      "title": "What is in this screenshot",
+      "quote": "",
+      "ask": "what is in this screenshot",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "read the contract and list the risks",
+   "given": {
+    "files": 1
+   },
+   "clauses": [
+    [
+     0,
+     22
+    ],
+    [
+     22,
+     36
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 36,
+      "job": "media"
+     }
+    ],
+    "jobs": [
+     "media"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "media",
+      "title": "Read the contract and list the risks",
+      "quote": "",
+      "ask": "read the contract and list the risks",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "summarise the video",
+   "given": {
+    "files": 1
+   },
+   "clauses": [
+    [
+     0,
+     19
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 19,
+      "job": "media"
+     }
+    ],
+    "jobs": [
+     "media"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "media",
+      "title": "Summarise the video",
+      "quote": "",
+      "ask": "summarise the video",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "tell me about it",
+   "given": {
+    "files": 1
+   },
+   "clauses": [
+    [
+     0,
+     16
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 16,
+      "job": "media"
+     }
+    ],
+    "jobs": [
+     "media"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "media",
+      "title": "Tell me about it",
+      "quote": "",
+      "ask": "tell me about it",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "tell me about it",
+   "given": {
+    "images": 1
+   },
+   "clauses": [
+    [
+     0,
+     16
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 16,
+      "job": "media"
+     }
+    ],
+    "jobs": [
+     "media"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "media",
+      "title": "Tell me about it",
+      "quote": "",
+      "ask": "tell me about it",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "tell me about it",
+   "given": {
+    "files": 1,
+    "code": 1
+   },
+   "clauses": [
+    [
+     0,
+     16
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 16,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Tell me about it",
+      "quote": "",
+      "ask": "tell me about it",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "tell me about it",
+   "given": {
+    "images": 1,
+    "files": 2,
+    "code": 1
+   },
+   "clauses": [
+    [
+     0,
+     16
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 16,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Tell me about it",
+      "quote": "",
+      "ask": "tell me about it",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Research the history of tea, write a blog post, and generate a banner image",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     29
+    ],
+    [
+     29,
+     52
+    ],
+    [
+     52,
+     75
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 29,
+      "job": "research"
+     },
+     {
+      "start": 29,
+      "end": 52,
+      "job": "write"
+     },
+     {
+      "start": 52,
+      "end": 75,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "research",
+     "write",
+     "image"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-3.png (generate a banner image)",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "research",
+      "title": "Research the history of tea",
+      "quote": "Research the history of tea,",
+      "ask": "Research the history of tea,",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write a blog post, and",
+      "quote": "write a blog post, and",
+      "ask": "write a blog post, and",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p3",
+      "job": "image",
+      "title": "Generate a banner image",
+      "quote": "generate a banner image",
+      "ask": "generate a banner image",
+      "needs": [],
+      "file": "picture-3.png",
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "find the weather in Pune and suggest what to wear",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     29
+    ],
+    [
+     29,
+     49
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 49,
+      "job": "research"
+     }
+    ],
+    "jobs": [
+     "research"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "research",
+      "title": "Look it up",
+      "quote": "",
+      "ask": "find the weather in Pune and suggest what to wear",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Build a website for my cafe with a logo and write the copy",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     28
+    ],
+    [
+     28,
+     44
+    ],
+    [
+     44,
+     58
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 28,
+      "job": "web"
+     },
+     {
+      "start": 28,
+      "end": 44,
+      "job": "image"
+     },
+     {
+      "start": 44,
+      "end": 58,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "web",
+     "image",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (with a logo and)",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "web",
+      "title": "Build a website for my cafe",
+      "quote": "Build a website for my cafe",
+      "ask": "Build a website for my cafe",
+      "needs": [
+       "p3"
+      ],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "With a logo and",
+      "quote": "with a logo and",
+      "ask": "with a logo and",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p3",
+      "job": "write",
+      "title": "Write the copy",
+      "quote": "write the copy",
+      "ask": "write the copy",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "1. fix the bug\n2. write the docs\n3. draw a diagram",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     15
+    ],
+    [
+     15,
+     18
+    ],
+    [
+     18,
+     33
+    ],
+    [
+     33,
+     36
+    ],
+    [
+     36,
+     50
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 18,
+      "job": "code"
+     },
+     {
+      "start": 18,
+      "end": 36,
+      "job": "write"
+     },
+     {
+      "start": 36,
+      "end": 50,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "code",
+     "write",
+     "image"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-3.png (draw a diagram)",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "1. fix the bug 2",
+      "quote": "1. fix the bug\n2.",
+      "ask": "1. fix the bug\n2.",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write the docs 3",
+      "quote": "write the docs\n3.",
+      "ask": "write the docs\n3.",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p3",
+      "job": "image",
+      "title": "Draw a diagram",
+      "quote": "draw a diagram",
+      "ask": "draw a diagram",
+      "needs": [],
+      "file": "picture-3.png",
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "- draw a cat\n- draw a dog\n- write a story about both",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     13
+    ],
+    [
+     13,
+     26
+    ],
+    [
+     26,
+     52
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 26,
+      "job": "image"
+     },
+     {
+      "start": 26,
+      "end": 52,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "image",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-1.png (- draw a cat\n- draw a dog)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "- draw a cat\n- draw a dog",
+      "ask": "- draw a cat\n- draw a dog",
+      "needs": [],
+      "file": "picture-1.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "- write a story about both",
+      "quote": "- write a story about both",
+      "ask": "- write a story about both",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "make a logo and a poster and a banner",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     37
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 37,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "make a logo and a poster and a banner",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "write a song; then make the cover art; finally build a page for it",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     14
+    ],
+    [
+     14,
+     39
+    ],
+    [
+     39,
+     66
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 14,
+      "job": "write"
+     },
+     {
+      "start": 14,
+      "end": 66,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "write",
+     "image"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (then make the cover art; finally build a page for it)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Write a song",
+      "quote": "write a song;",
+      "ask": "write a song;",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "then make the cover art; finally build a page for it",
+      "ask": "then make the cover art; finally build a page for it",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "calculate the budget and make a table and draw a chart picture",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     25
+    ],
+    [
+     25,
+     42
+    ],
+    [
+     42,
+     62
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 42,
+      "job": "think"
+     },
+     {
+      "start": 42,
+      "end": 62,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "think",
+     "image"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (draw a chart picture)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "think",
+      "title": "Think it through",
+      "quote": "calculate the budget and make a table and",
+      "ask": "calculate the budget and make a table and",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Draw a chart picture",
+      "quote": "draw a chart picture",
+      "ask": "draw a chart picture",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "check the latest news, write a summary, translate it to Hindi, and make a thumbnail",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     23
+    ],
+    [
+     23,
+     40
+    ],
+    [
+     40,
+     67
+    ],
+    [
+     67,
+     83
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 23,
+      "job": "research"
+     },
+     {
+      "start": 23,
+      "end": 67,
+      "job": "write"
+     },
+     {
+      "start": 67,
+      "end": 83,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "research",
+     "write",
+     "image"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-3.png (make a thumbnail)",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "research",
+      "title": "Check the latest news",
+      "quote": "check the latest news,",
+      "ask": "check the latest news,",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "write a summary, translate it to Hindi, and",
+      "ask": "write a summary, translate it to Hindi, and",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p3",
+      "job": "image",
+      "title": "Make a thumbnail",
+      "quote": "make a thumbnail",
+      "ask": "make a thumbnail",
+      "needs": [],
+      "file": "picture-3.png",
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "write a function that parses dates and also explain how it works",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     44
+    ],
+    [
+     44,
+     64
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 64,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Do the code",
+      "quote": "",
+      "ask": "write a function that parses dates and also explain how it works",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "make a poster with a picture of a tiger",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     14
+    ],
+    [
+     14,
+     39
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 39,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "make a poster with a picture of a tiger",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "create an app with 3 images of cars",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     14
+    ],
+    [
+     14,
+     35
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 35,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "create an app with 3 images of cars",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Write a story! Draw it? Build a site…",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     15
+    ],
+    [
+     15,
+     24
+    ],
+    [
+     24,
+     37
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 15,
+      "job": "write"
+     },
+     {
+      "start": 15,
+      "end": 37,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "write",
+     "image"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (Draw it? Build a site…)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Write a story",
+      "quote": "Write a story!",
+      "ask": "Write a story!",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Draw it? Build a site…",
+      "quote": "Draw it? Build a site…",
+      "ask": "Draw it? Build a site…",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Please, can you make a game. Next, could you write its description.",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     29
+    ],
+    [
+     29,
+     67
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 29,
+      "job": "web"
+     },
+     {
+      "start": 29,
+      "end": 67,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "web",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "web",
+      "title": "Please, can you make a game",
+      "quote": "Please, can you make a game.",
+      "ask": "Please, can you make a game.",
+      "needs": [
+       "p2"
+      ],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Next, could you write its description",
+      "quote": "Next, could you write its description.",
+      "ask": "Next, could you write its description.",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Fix this:\n```js\nfunction draw() { return \"make a logo. write a poem\"; }\n```\nthen write an email about it",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     10
+    ],
+    [
+     10,
+     76
+    ],
+    [
+     76,
+     104
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 76,
+      "job": "image"
+     },
+     {
+      "start": 76,
+      "end": 104,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "image",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-1.png (Fix this:\n```js\nfunction draw() { return \"make a logo. write a poem\"; }\n```)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Fix this",
+      "quote": "Fix this:\n```js\nfunction draw() { return \"make a logo. write a poem\"; }\n```",
+      "ask": "Fix this:\n```js\nfunction draw() { return \"make a logo. write a poem\"; }\n```",
+      "needs": [],
+      "file": "picture-1.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write an email about it",
+      "quote": "then write an email about it",
+      "ask": "then write an email about it",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "```python\nprint(\"hi\")\n```",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     25
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 25,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Do the code",
+      "quote": "",
+      "ask": "```python\nprint(\"hi\")\n```",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "```\nunfinished block. then draw a cat",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     37
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 37,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Do the code",
+      "quote": "",
+      "ask": "```\nunfinished block. then draw a cat",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "what is `a => b` in js",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     22
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 22,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "What is `a => b` in js",
+      "quote": "",
+      "ask": "what is `a => b` in js",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "</div> is missing somewhere",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     27
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 27,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "code"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "</div> is missing somewhere",
+      "quote": "",
+      "ask": "</div> is missing somewhere",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "draw a 🐉 dragon and write a poem 🌧️ about it",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     21
+    ],
+    [
+     21,
+     46
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 21,
+      "job": "image"
+     },
+     {
+      "start": 21,
+      "end": 46,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "image",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-1.png (draw a 🐉 dragon and)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Draw a 🐉 dragon and",
+      "quote": "draw a 🐉 dragon and",
+      "ask": "draw a 🐉 dragon and",
+      "needs": [],
+      "file": "picture-1.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write a poem 🌧️ about it",
+      "quote": "write a poem 🌧️ about it",
+      "ask": "write a poem 🌧️ about it",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "🎸🎸🎸 fix my code, then paint a poster 🎨. check the news 📰",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     25
+    ],
+    [
+     25,
+     44
+    ],
+    [
+     44,
+     61
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 25,
+      "job": "code"
+     },
+     {
+      "start": 25,
+      "end": 44,
+      "job": "image"
+     },
+     {
+      "start": 44,
+      "end": 61,
+      "job": "research"
+     }
+    ],
+    "jobs": [
+     "code",
+     "image",
+     "research"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (paint a poster 🎨.)",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "🎸🎸🎸 fix my code, then",
+      "quote": "🎸🎸🎸 fix my code, then",
+      "ask": "🎸🎸🎸 fix my code, then",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Paint a poster 🎨",
+      "quote": "paint a poster 🎨.",
+      "ask": "paint a poster 🎨.",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p3",
+      "job": "research",
+      "title": "Check the news 📰",
+      "quote": "check the news 📰",
+      "ask": "check the news 📰",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "मेरे लिए एक logo बनाओ और एक email लिखो",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     38
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 38,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "मेरे लिए एक logo बनाओ और एक email लिखो",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "écris un poème, then draw a café picture",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     21
+    ],
+    [
+     21,
+     40
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 40,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "écris un poème, then draw a café picture",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "İstanbul için bir poster, make a poster and write a tweet",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     26
+    ],
+    [
+     26,
+     44
+    ],
+    [
+     44,
+     57
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 44,
+      "job": "image"
+     },
+     {
+      "start": 44,
+      "end": 57,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "image",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-1.png (İstanbul için bir poster, make a poster and)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "İstanbul için bir poster, make a poster and",
+      "ask": "İstanbul için bir poster, make a poster and",
+      "needs": [],
+      "file": "picture-1.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write a tweet",
+      "quote": "write a tweet",
+      "ask": "write a tweet",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "画一只猫 and write a story about it",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     9
+    ],
+    [
+     9,
+     31
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 31,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "write"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "画一只猫 and write a story about it",
+      "quote": "",
+      "ask": "画一只猫 and write a story about it",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "draw a cat\r\nwrite a poem\r\nfix my code",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     12
+    ],
+    [
+     12,
+     26
+    ],
+    [
+     26,
+     37
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 12,
+      "job": "image"
+     },
+     {
+      "start": 12,
+      "end": 26,
+      "job": "write"
+     },
+     {
+      "start": 26,
+      "end": 37,
+      "job": "code"
+     }
+    ],
+    "jobs": [
+     "image",
+     "write",
+     "code"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-1.png (draw a cat)",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Draw a cat",
+      "quote": "draw a cat",
+      "ask": "draw a cat",
+      "needs": [],
+      "file": "picture-1.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write a poem",
+      "quote": "write a poem",
+      "ask": "write a poem",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p3",
+      "job": "code",
+      "title": "Fix my code",
+      "quote": "fix my code",
+      "ask": "fix my code",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "draw a cat and write a poem",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     15
+    ],
+    [
+     15,
+     27
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 15,
+      "job": "image"
+     },
+     {
+      "start": 15,
+      "end": 27,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "image",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-1.png (draw a cat and)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Draw a cat and",
+      "quote": "draw a cat and",
+      "ask": "draw a cat and",
+      "needs": [],
+      "file": "picture-1.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write a poem",
+      "quote": "write a poem",
+      "ask": "write a poem",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "﻿make a logo",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     12
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 12,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make a logo",
+      "quote": "",
+      "ask": "﻿make a logo",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "write a poem then draw a cat",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     18
+    ],
+    [
+     18,
+     28
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 18,
+      "job": "write"
+     },
+     {
+      "start": 18,
+      "end": 28,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "write",
+     "image"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (draw a cat)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Write a poem then",
+      "quote": "write a poem then",
+      "ask": "write a poem then",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Draw a cat",
+      "quote": "draw a cat",
+      "ask": "draw a cat",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "maKe a logo and ſketch a picture",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     32
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 32,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "MaKe a logo and ſketch a picture",
+      "quote": "",
+      "ask": "maKe a logo and ſketch a picture",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "MAKE A LOGO AND WRITE A POEM",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     16
+    ],
+    [
+     16,
+     28
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 16,
+      "job": "image"
+     },
+     {
+      "start": 16,
+      "end": 28,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "image",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-1.png (MAKE A LOGO AND)",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "MAKE A LOGO AND",
+      "quote": "MAKE A LOGO AND",
+      "ask": "MAKE A LOGO AND",
+      "needs": [],
+      "file": "picture-1.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "WRITE A POEM",
+      "quote": "WRITE A POEM",
+      "ask": "WRITE A POEM",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "naïve résumé: rewrite my résumé",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     31
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 31,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Naïve résumé: rewrite my résumé",
+      "quote": "",
+      "ask": "naïve résumé: rewrite my résumé",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     204
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 204,
+      "job": "think"
+     }
+    ],
+    "jobs": [
+     "think"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "think",
+      "title": "Think it through",
+      "quote": "",
+      "ask": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     199
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 199,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Answer",
+      "quote": "",
+      "ask": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Fix my countdown script, paint a poster, write the invite. Fix my countdown script, paint a poster, write the invite. Fix my countdown script, paint a poster, write the invite. Fix my countdown script, paint a poster, write the invite. Fix my countdown script, paint a poster, write the invite. Fix my countdown script, paint a poster, write the invite. Fix my countdown script, paint a poster, write the invite. Fix my countdown script, paint a poster, write the invite. Fix my countdown script, paint a poster, write the invite. Fix my countdown script, paint a poster, write the invite. Fix my countdown script, paint a poster, write the invite. Fix my countdown script, paint a poster, write the invite. ",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     25
+    ],
+    [
+     25,
+     41
+    ],
+    [
+     41,
+     59
+    ],
+    [
+     59,
+     84
+    ],
+    [
+     84,
+     100
+    ],
+    [
+     100,
+     118
+    ],
+    [
+     118,
+     143
+    ],
+    [
+     143,
+     159
+    ],
+    [
+     159,
+     177
+    ],
+    [
+     177,
+     202
+    ],
+    [
+     202,
+     218
+    ],
+    [
+     218,
+     236
+    ],
+    [
+     236,
+     261
+    ],
+    [
+     261,
+     277
+    ],
+    [
+     277,
+     295
+    ],
+    [
+     295,
+     320
+    ],
+    [
+     320,
+     336
+    ],
+    [
+     336,
+     354
+    ],
+    [
+     354,
+     379
+    ],
+    [
+     379,
+     395
+    ],
+    [
+     395,
+     413
+    ],
+    [
+     413,
+     438
+    ],
+    [
+     438,
+     454
+    ],
+    [
+     454,
+     472
+    ],
+    [
+     472,
+     497
+    ],
+    [
+     497,
+     513
+    ],
+    [
+     513,
+     531
+    ],
+    [
+     531,
+     556
+    ],
+    [
+     556,
+     572
+    ],
+    [
+     572,
+     590
+    ],
+    [
+     590,
+     615
+    ],
+    [
+     615,
+     631
+    ],
+    [
+     631,
+     649
+    ],
+    [
+     649,
+     674
+    ],
+    [
+     674,
+     690
+    ],
+    [
+     690,
+     708
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 25,
+      "job": "code"
+     },
+     {
+      "start": 25,
+      "end": 41,
+      "job": "image"
+     },
+     {
+      "start": 41,
+      "end": 59,
+      "job": "write"
+     },
+     {
+      "start": 59,
+      "end": 84,
+      "job": "code"
+     },
+     {
+      "start": 84,
+      "end": 100,
+      "job": "image"
+     },
+     {
+      "start": 100,
+      "end": 118,
+      "job": "write"
+     },
+     {
+      "start": 118,
+      "end": 143,
+      "job": "code"
+     },
+     {
+      "start": 143,
+      "end": 159,
+      "job": "image"
+     },
+     {
+      "start": 159,
+      "end": 177,
+      "job": "write"
+     },
+     {
+      "start": 177,
+      "end": 202,
+      "job": "code"
+     },
+     {
+      "start": 202,
+      "end": 218,
+      "job": "image"
+     },
+     {
+      "start": 218,
+      "end": 236,
+      "job": "write"
+     },
+     {
+      "start": 236,
+      "end": 261,
+      "job": "code"
+     },
+     {
+      "start": 261,
+      "end": 277,
+      "job": "image"
+     },
+     {
+      "start": 277,
+      "end": 295,
+      "job": "write"
+     },
+     {
+      "start": 295,
+      "end": 320,
+      "job": "code"
+     },
+     {
+      "start": 320,
+      "end": 336,
+      "job": "image"
+     },
+     {
+      "start": 336,
+      "end": 354,
+      "job": "write"
+     },
+     {
+      "start": 354,
+      "end": 379,
+      "job": "code"
+     },
+     {
+      "start": 379,
+      "end": 395,
+      "job": "image"
+     },
+     {
+      "start": 395,
+      "end": 413,
+      "job": "write"
+     },
+     {
+      "start": 413,
+      "end": 438,
+      "job": "code"
+     },
+     {
+      "start": 438,
+      "end": 454,
+      "job": "image"
+     },
+     {
+      "start": 454,
+      "end": 472,
+      "job": "write"
+     },
+     {
+      "start": 472,
+      "end": 497,
+      "job": "code"
+     },
+     {
+      "start": 497,
+      "end": 513,
+      "job": "image"
+     },
+     {
+      "start": 513,
+      "end": 531,
+      "job": "write"
+     },
+     {
+      "start": 531,
+      "end": 556,
+      "job": "code"
+     },
+     {
+      "start": 556,
+      "end": 572,
+      "job": "image"
+     },
+     {
+      "start": 572,
+      "end": 590,
+      "job": "write"
+     },
+     {
+      "start": 590,
+      "end": 615,
+      "job": "code"
+     },
+     {
+      "start": 615,
+      "end": 631,
+      "job": "image"
+     },
+     {
+      "start": 631,
+      "end": 649,
+      "job": "write"
+     },
+     {
+      "start": 649,
+      "end": 674,
+      "job": "code"
+     },
+     {
+      "start": 674,
+      "end": 690,
+      "job": "image"
+     },
+     {
+      "start": 690,
+      "end": 708,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "code",
+     "image",
+     "write"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-2.png (paint a poster,)\nPicture file: picture-5.png (paint a poster,)\nPicture file: picture-8.png (paint a poster,)\nPicture file: picture-11.png (paint a poster,)\nPicture file: picture-14.png (paint a poster,)\nPicture file: picture-17.png (paint a poster,)\nPicture file: picture-20.png (paint a poster,)\nPicture file: picture-23.png (paint a poster,)\nPicture file: picture-26.png (paint a poster,)\nPicture file: picture-29.png (paint a poster,)\nPicture file: picture-32.png (paint a poster,)\nPicture file: picture-35.png (paint a poster,)",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Fix my countdown script",
+      "quote": "Fix my countdown script,",
+      "ask": "Fix my countdown script,",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Paint a poster",
+      "quote": "paint a poster,",
+      "ask": "paint a poster,",
+      "needs": [],
+      "file": "picture-2.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p3",
+      "job": "write",
+      "title": "Write the invite",
+      "quote": "write the invite.",
+      "ask": "write the invite.",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p4",
+      "job": "code",
+      "title": "Fix my countdown script",
+      "quote": "Fix my countdown script,",
+      "ask": "Fix my countdown script,",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p5",
+      "job": "image",
+      "title": "Paint a poster",
+      "quote": "paint a poster,",
+      "ask": "paint a poster,",
+      "needs": [],
+      "file": "picture-5.png",
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "draw a cat. draw a cat. draw a cat. draw a cat. draw a cat. draw a cat. draw a cat. draw a cat. draw a cat. ",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     12
+    ],
+    [
+     12,
+     24
+    ],
+    [
+     24,
+     36
+    ],
+    [
+     36,
+     48
+    ],
+    [
+     48,
+     60
+    ],
+    [
+     60,
+     72
+    ],
+    [
+     72,
+     84
+    ],
+    [
+     84,
+     96
+    ],
+    [
+     96,
+     108
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 108,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "draw a cat. draw a cat. draw a cat. draw a cat. draw a cat. draw a cat. draw a cat. draw a cat. draw a cat. ",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "make a logo, write a poem, fix my code, check the news, solve this, build a website, translate it",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     13
+    ],
+    [
+     13,
+     27
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     40,
+     56
+    ],
+    [
+     56,
+     68
+    ],
+    [
+     68,
+     85
+    ],
+    [
+     85,
+     97
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 13,
+      "job": "image"
+     },
+     {
+      "start": 13,
+      "end": 27,
+      "job": "write"
+     },
+     {
+      "start": 27,
+      "end": 40,
+      "job": "code"
+     },
+     {
+      "start": 40,
+      "end": 56,
+      "job": "research"
+     },
+     {
+      "start": 56,
+      "end": 68,
+      "job": "think"
+     },
+     {
+      "start": 68,
+      "end": 85,
+      "job": "web"
+     },
+     {
+      "start": 85,
+      "end": 97,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "image",
+     "write",
+     "code",
+     "research",
+     "think",
+     "web"
+    ],
+    "mixed": true
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "Picture file: picture-1.png (make a logo,)",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make a logo",
+      "quote": "make a logo,",
+      "ask": "make a logo,",
+      "needs": [],
+      "file": "picture-1.png",
+      "shape": "auto"
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write a poem",
+      "quote": "write a poem,",
+      "ask": "write a poem,",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p3",
+      "job": "code",
+      "title": "Fix my code",
+      "quote": "fix my code,",
+      "ask": "fix my code,",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p4",
+      "job": "research",
+      "title": "Check the news",
+      "quote": "check the news,",
+      "ask": "check the news,",
+      "needs": [],
+      "shape": "auto"
+     },
+     {
+      "id": "p5",
+      "job": "think",
+      "title": "Solve this",
+      "quote": "solve this,",
+      "ask": "solve this,",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "...",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     3
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 3,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Answer",
+      "quote": "",
+      "ask": "...",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "?!",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     2
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 2,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Answer",
+      "quote": "",
+      "ask": "?!",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "and then and then and then",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     9
+    ],
+    [
+     9,
+     18
+    ],
+    [
+     18,
+     26
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 26,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Then",
+      "quote": "",
+      "ask": "and then and then and then",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "a. b. c. d.",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 11,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "A. b. c. d",
+      "quote": "",
+      "ask": "a. b. c. d.",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "do the thing",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     12
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 12,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Do the thing",
+      "quote": "",
+      "ask": "do the thing",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "help",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     4
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 4,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Help",
+      "quote": "",
+      "ask": "help",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "make it better",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     14
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 14,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Make it better",
+      "quote": "",
+      "ask": "make it better",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "x",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     1
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 1,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "X",
+      "quote": "",
+      "ask": "x",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "and",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     3
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 3,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "And",
+      "quote": "",
+      "ask": "and",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "draw",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     4
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 4,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Draw",
+      "quote": "",
+      "ask": "draw",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "write",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     5
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 5,
+      "job": "write"
+     }
+    ],
+    "jobs": [
+     "write"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Write",
+      "quote": "",
+      "ask": "write",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "email",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     5
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 5,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Email",
+      "quote": "",
+      "ask": "email",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "photo",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     5
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 5,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Photo",
+      "quote": "",
+      "ask": "photo",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "on x",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     4
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 4,
+      "job": "social"
+     }
+    ],
+    "jobs": [
+     "social"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "social",
+      "title": "On x",
+      "quote": "",
+      "ask": "on x",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "with a picture",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     14
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 14,
+      "job": "chat"
+     }
+    ],
+    "jobs": [
+     "chat"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "With a picture",
+      "quote": "",
+      "ask": "with a picture",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "please make a picture with a poster with a logo",
+   "given": {},
+   "clauses": [
+    [
+     0,
+     22
+    ],
+    [
+     22,
+     36
+    ],
+    [
+     36,
+     47
+    ]
+   ],
+   "sketch": {
+    "segments": [
+     {
+      "start": 0,
+      "end": 47,
+      "job": "image"
+     }
+    ],
+    "jobs": [
+     "image"
+    ],
+    "mixed": false
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "please make a picture with a poster with a logo",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  }
+ ],
+ "planner": [
+  {
+   "text": "what is the capital of france",
+   "given": {},
+   "earlier": "",
+   "team": [
+    {
+     "job": "code",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "anthropic"
+    },
+    {
+     "job": "web",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "job": "think",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "anthropic"
+    },
+    {
+     "job": "write",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "job": "research",
+     "model": "Gemini 4 Neon",
+     "modelId": "gemini-4-neon",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "job": "social",
+     "model": "Grok 4.7",
+     "modelId": "grok-4.7",
+     "family": "grok",
+     "conn": "xai"
+    },
+    {
+     "job": "image",
+     "model": "GPT Image 2.6 Sunburst",
+     "modelId": "gpt-image-2.6-sunburst",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "job": "edit",
+     "model": "Nano Banana 3",
+     "modelId": "gemini-nano-banana-3",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "job": "media",
+     "model": "Gemini 4 Neon",
+     "modelId": "gemini-4-neon",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "job": "chat",
+     "model": "GPT-6.2 Sol",
+     "modelId": "gpt-6.2-sol",
+     "family": "gpt",
+     "conn": "openai"
+    }
+   ],
+   "prompt": "You plan work for a team of AI models. Decide whether ONE model should do the whole request, or whether to split it between several.\n\nJobs you can give out today:\n- code: change, fix, explain or write code and scripts. Goes to Claude Opus 5.6.\n- web: build a new web page, app screen, tool or game from nothing. Goes to GPT-6.3 Astra.\n- think: maths, logic, plans, analysis, comparing options, decisions. Goes to Claude Opus 5.6.\n- write: emails, stories, captions, scripts to read aloud, articles, translation. Goes to GPT-6.3 Astra.\n- research: facts, news, prices, anything that needs the live web. Goes to Gemini 4 Neon.\n- social: what is happening or being said on X (Twitter) right now. Goes to Grok 4.7.\n- image: make a new picture, logo, poster, photo or illustration. Goes to GPT Image 2.6 Sunburst.\n- edit: change or combine pictures the user already has. Goes to Nano Banana 3.\n- media: read a PDF, long document, recording, video or screenshot and report on it. Goes to Gemini 4 Neon.\n- chat: a short question or small talk. Goes to GPT-6.2 Sol.\n\nRules\n1. Prefer one model. Split only when the request clearly holds pieces that need different jobs from the list.\n2. Never split one piece of work, such as one program or one text, between two parts.\n3. Text models cannot make pictures. Each picture is its own part with job \"image\" or \"edit\" and a file name.\n4. All parts start at the same time. Use \"needs\" only when a part cannot be done without the finished words, facts or code of another part. A page that shows a picture does not need to wait for it: it uses the file name.\n5. Each \"ask\" is sent to a model that sees nothing else you wrote, so make it complete. Copy every detail that matters to that part. Keep names, numbers and quoted words exactly as given.\n6. \"brief\" holds what all parts must agree on so the pieces fit together: names, colours, sizes, mood, file names. Two to five short lines. Decide anything the person left open.\n7. At most 5 parts. Titles are 2 to 5 plain words that start with a verb.\n8. \"quote\" is the exact words from the request that the part covers.\n9. \"finish\" is \"blend\" when one answer has to be written out of several texts. It is \"join\" when the parts can stand next to each other or already fit together through their file names.\n10. \"shape\" of a picture is one of 1:1, 3:4, 4:3, 9:16, 16:9.\n\nReply with one JSON object and nothing else.\nSplit: {\"solo\":false,\"why\":\"one short sentence\",\"brief\":\"...\",\"finish\":\"join\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\",\"quote\":\"...\",\"ask\":\"...\",\"needs\":[],\"file\":\"poster.png\",\"shape\":\"3:4\"}]}\nOne model: {\"solo\":true,\"why\":\"one short sentence\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\"}]}\n\nThe request:\n<request>\nwhat is the capital of france\n</request>"
+  },
+  {
+   "text": "what is the capital of france",
+   "given": {
+    "names": [
+     "band.pdf",
+     "me.png"
+    ]
+   },
+   "earlier": "They asked: hi\nThey got: hello",
+   "team": [
+    {
+     "job": "code",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "claude-code"
+    },
+    {
+     "job": "web",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "think",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "claude-code"
+    },
+    {
+     "job": "write",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "research",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "claude-code"
+    },
+    {
+     "job": "image",
+     "model": "GPT Image 2.6 Sunburst",
+     "modelId": "gpt-image-2.6-sunburst",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "edit",
+     "model": "GPT Image 2.6 Sunburst",
+     "modelId": "gpt-image-2.6-sunburst",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "media",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "chat",
+     "model": "GPT-6.2 Sol",
+     "modelId": "gpt-6.2-sol",
+     "family": "gpt",
+     "conn": "codex"
+    }
+   ],
+   "prompt": "You plan work for a team of AI models. Decide whether ONE model should do the whole request, or whether to split it between several.\n\nJobs you can give out today:\n- code: change, fix, explain or write code and scripts. Goes to Claude Opus 5.6.\n- web: build a new web page, app screen, tool or game from nothing. Goes to GPT-6.3 Astra.\n- think: maths, logic, plans, analysis, comparing options, decisions. Goes to Claude Opus 5.6.\n- write: emails, stories, captions, scripts to read aloud, articles, translation. Goes to GPT-6.3 Astra.\n- research: facts, news, prices, anything that needs the live web. Goes to Claude Opus 5.6.\n- image: make a new picture, logo, poster, photo or illustration. Goes to GPT Image 2.6 Sunburst.\n- edit: change or combine pictures the user already has. Goes to GPT Image 2.6 Sunburst.\n- media: read a PDF, long document, recording, video or screenshot and report on it. Goes to GPT-6.3 Astra.\n- chat: a short question or small talk. Goes to GPT-6.2 Sol.\n\nRules\n1. Prefer one model. Split only when the request clearly holds pieces that need different jobs from the list.\n2. Never split one piece of work, such as one program or one text, between two parts.\n3. Text models cannot make pictures. Each picture is its own part with job \"image\" or \"edit\" and a file name.\n4. All parts start at the same time. Use \"needs\" only when a part cannot be done without the finished words, facts or code of another part. A page that shows a picture does not need to wait for it: it uses the file name.\n5. Each \"ask\" is sent to a model that sees nothing else you wrote, so make it complete. Copy every detail that matters to that part. Keep names, numbers and quoted words exactly as given.\n6. \"brief\" holds what all parts must agree on so the pieces fit together: names, colours, sizes, mood, file names. Two to five short lines. Decide anything the person left open.\n7. At most 5 parts. Titles are 2 to 5 plain words that start with a verb.\n8. \"quote\" is the exact words from the request that the part covers.\n9. \"finish\" is \"blend\" when one answer has to be written out of several texts. It is \"join\" when the parts can stand next to each other or already fit together through their file names.\n10. \"shape\" of a picture is one of 1:1, 3:4, 4:3, 9:16, 16:9.\n\nReply with one JSON object and nothing else.\nSplit: {\"solo\":false,\"why\":\"one short sentence\",\"brief\":\"...\",\"finish\":\"join\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\",\"quote\":\"...\",\"ask\":\"...\",\"needs\":[],\"file\":\"poster.png\",\"shape\":\"3:4\"}]}\nOne model: {\"solo\":true,\"why\":\"one short sentence\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\"}]}\n\nEarlier in this conversation:\nThey asked: hi\nThey got: hello\n\nThe request:\n<request>\nwhat is the capital of france\n</request>\nAttached files: band.pdf, me.png"
+  },
+  {
+   "text": "Fix my countdown script, paint a poster for it, and write the invite message. Put it all on one page.",
+   "given": {},
+   "earlier": "",
+   "team": [
+    {
+     "job": "code",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "anthropic"
+    },
+    {
+     "job": "web",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "job": "think",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "anthropic"
+    },
+    {
+     "job": "write",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "job": "research",
+     "model": "Gemini 4 Neon",
+     "modelId": "gemini-4-neon",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "job": "social",
+     "model": "Grok 4.7",
+     "modelId": "grok-4.7",
+     "family": "grok",
+     "conn": "xai"
+    },
+    {
+     "job": "image",
+     "model": "GPT Image 2.6 Sunburst",
+     "modelId": "gpt-image-2.6-sunburst",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "job": "edit",
+     "model": "Nano Banana 3",
+     "modelId": "gemini-nano-banana-3",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "job": "media",
+     "model": "Gemini 4 Neon",
+     "modelId": "gemini-4-neon",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "job": "chat",
+     "model": "GPT-6.2 Sol",
+     "modelId": "gpt-6.2-sol",
+     "family": "gpt",
+     "conn": "openai"
+    }
+   ],
+   "prompt": "You plan work for a team of AI models. Decide whether ONE model should do the whole request, or whether to split it between several.\n\nJobs you can give out today:\n- code: change, fix, explain or write code and scripts. Goes to Claude Opus 5.6.\n- web: build a new web page, app screen, tool or game from nothing. Goes to GPT-6.3 Astra.\n- think: maths, logic, plans, analysis, comparing options, decisions. Goes to Claude Opus 5.6.\n- write: emails, stories, captions, scripts to read aloud, articles, translation. Goes to GPT-6.3 Astra.\n- research: facts, news, prices, anything that needs the live web. Goes to Gemini 4 Neon.\n- social: what is happening or being said on X (Twitter) right now. Goes to Grok 4.7.\n- image: make a new picture, logo, poster, photo or illustration. Goes to GPT Image 2.6 Sunburst.\n- edit: change or combine pictures the user already has. Goes to Nano Banana 3.\n- media: read a PDF, long document, recording, video or screenshot and report on it. Goes to Gemini 4 Neon.\n- chat: a short question or small talk. Goes to GPT-6.2 Sol.\n\nRules\n1. Prefer one model. Split only when the request clearly holds pieces that need different jobs from the list.\n2. Never split one piece of work, such as one program or one text, between two parts.\n3. Text models cannot make pictures. Each picture is its own part with job \"image\" or \"edit\" and a file name.\n4. All parts start at the same time. Use \"needs\" only when a part cannot be done without the finished words, facts or code of another part. A page that shows a picture does not need to wait for it: it uses the file name.\n5. Each \"ask\" is sent to a model that sees nothing else you wrote, so make it complete. Copy every detail that matters to that part. Keep names, numbers and quoted words exactly as given.\n6. \"brief\" holds what all parts must agree on so the pieces fit together: names, colours, sizes, mood, file names. Two to five short lines. Decide anything the person left open.\n7. At most 5 parts. Titles are 2 to 5 plain words that start with a verb.\n8. \"quote\" is the exact words from the request that the part covers.\n9. \"finish\" is \"blend\" when one answer has to be written out of several texts. It is \"join\" when the parts can stand next to each other or already fit together through their file names.\n10. \"shape\" of a picture is one of 1:1, 3:4, 4:3, 9:16, 16:9.\n\nReply with one JSON object and nothing else.\nSplit: {\"solo\":false,\"why\":\"one short sentence\",\"brief\":\"...\",\"finish\":\"join\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\",\"quote\":\"...\",\"ask\":\"...\",\"needs\":[],\"file\":\"poster.png\",\"shape\":\"3:4\"}]}\nOne model: {\"solo\":true,\"why\":\"one short sentence\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\"}]}\n\nThe request:\n<request>\nFix my countdown script, paint a poster for it, and write the invite message. Put it all on one page.\n</request>"
+  },
+  {
+   "text": "Fix my countdown script, paint a poster for it, and write the invite message. Put it all on one page.",
+   "given": {
+    "names": [
+     "band.pdf",
+     "me.png"
+    ]
+   },
+   "earlier": "They asked: hi\nThey got: hello",
+   "team": [
+    {
+     "job": "code",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "claude-code"
+    },
+    {
+     "job": "web",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "think",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "claude-code"
+    },
+    {
+     "job": "write",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "research",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "claude-code"
+    },
+    {
+     "job": "image",
+     "model": "GPT Image 2.6 Sunburst",
+     "modelId": "gpt-image-2.6-sunburst",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "edit",
+     "model": "GPT Image 2.6 Sunburst",
+     "modelId": "gpt-image-2.6-sunburst",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "media",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "chat",
+     "model": "GPT-6.2 Sol",
+     "modelId": "gpt-6.2-sol",
+     "family": "gpt",
+     "conn": "codex"
+    }
+   ],
+   "prompt": "You plan work for a team of AI models. Decide whether ONE model should do the whole request, or whether to split it between several.\n\nJobs you can give out today:\n- code: change, fix, explain or write code and scripts. Goes to Claude Opus 5.6.\n- web: build a new web page, app screen, tool or game from nothing. Goes to GPT-6.3 Astra.\n- think: maths, logic, plans, analysis, comparing options, decisions. Goes to Claude Opus 5.6.\n- write: emails, stories, captions, scripts to read aloud, articles, translation. Goes to GPT-6.3 Astra.\n- research: facts, news, prices, anything that needs the live web. Goes to Claude Opus 5.6.\n- image: make a new picture, logo, poster, photo or illustration. Goes to GPT Image 2.6 Sunburst.\n- edit: change or combine pictures the user already has. Goes to GPT Image 2.6 Sunburst.\n- media: read a PDF, long document, recording, video or screenshot and report on it. Goes to GPT-6.3 Astra.\n- chat: a short question or small talk. Goes to GPT-6.2 Sol.\n\nRules\n1. Prefer one model. Split only when the request clearly holds pieces that need different jobs from the list.\n2. Never split one piece of work, such as one program or one text, between two parts.\n3. Text models cannot make pictures. Each picture is its own part with job \"image\" or \"edit\" and a file name.\n4. All parts start at the same time. Use \"needs\" only when a part cannot be done without the finished words, facts or code of another part. A page that shows a picture does not need to wait for it: it uses the file name.\n5. Each \"ask\" is sent to a model that sees nothing else you wrote, so make it complete. Copy every detail that matters to that part. Keep names, numbers and quoted words exactly as given.\n6. \"brief\" holds what all parts must agree on so the pieces fit together: names, colours, sizes, mood, file names. Two to five short lines. Decide anything the person left open.\n7. At most 5 parts. Titles are 2 to 5 plain words that start with a verb.\n8. \"quote\" is the exact words from the request that the part covers.\n9. \"finish\" is \"blend\" when one answer has to be written out of several texts. It is \"join\" when the parts can stand next to each other or already fit together through their file names.\n10. \"shape\" of a picture is one of 1:1, 3:4, 4:3, 9:16, 16:9.\n\nReply with one JSON object and nothing else.\nSplit: {\"solo\":false,\"why\":\"one short sentence\",\"brief\":\"...\",\"finish\":\"join\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\",\"quote\":\"...\",\"ask\":\"...\",\"needs\":[],\"file\":\"poster.png\",\"shape\":\"3:4\"}]}\nOne model: {\"solo\":true,\"why\":\"one short sentence\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\"}]}\n\nEarlier in this conversation:\nThey asked: hi\nThey got: hello\n\nThe request:\n<request>\nFix my countdown script, paint a poster for it, and write the invite message. Put it all on one page.\n</request>\nAttached files: band.pdf, me.png"
+  },
+  {
+   "text": "draw a 🐉 dragon and write a poem 🌧️ about it",
+   "given": {},
+   "earlier": "",
+   "team": [
+    {
+     "job": "code",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "anthropic"
+    },
+    {
+     "job": "web",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "job": "think",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "anthropic"
+    },
+    {
+     "job": "write",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "job": "research",
+     "model": "Gemini 4 Neon",
+     "modelId": "gemini-4-neon",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "job": "social",
+     "model": "Grok 4.7",
+     "modelId": "grok-4.7",
+     "family": "grok",
+     "conn": "xai"
+    },
+    {
+     "job": "image",
+     "model": "GPT Image 2.6 Sunburst",
+     "modelId": "gpt-image-2.6-sunburst",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "job": "edit",
+     "model": "Nano Banana 3",
+     "modelId": "gemini-nano-banana-3",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "job": "media",
+     "model": "Gemini 4 Neon",
+     "modelId": "gemini-4-neon",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "job": "chat",
+     "model": "GPT-6.2 Sol",
+     "modelId": "gpt-6.2-sol",
+     "family": "gpt",
+     "conn": "openai"
+    }
+   ],
+   "prompt": "You plan work for a team of AI models. Decide whether ONE model should do the whole request, or whether to split it between several.\n\nJobs you can give out today:\n- code: change, fix, explain or write code and scripts. Goes to Claude Opus 5.6.\n- web: build a new web page, app screen, tool or game from nothing. Goes to GPT-6.3 Astra.\n- think: maths, logic, plans, analysis, comparing options, decisions. Goes to Claude Opus 5.6.\n- write: emails, stories, captions, scripts to read aloud, articles, translation. Goes to GPT-6.3 Astra.\n- research: facts, news, prices, anything that needs the live web. Goes to Gemini 4 Neon.\n- social: what is happening or being said on X (Twitter) right now. Goes to Grok 4.7.\n- image: make a new picture, logo, poster, photo or illustration. Goes to GPT Image 2.6 Sunburst.\n- edit: change or combine pictures the user already has. Goes to Nano Banana 3.\n- media: read a PDF, long document, recording, video or screenshot and report on it. Goes to Gemini 4 Neon.\n- chat: a short question or small talk. Goes to GPT-6.2 Sol.\n\nRules\n1. Prefer one model. Split only when the request clearly holds pieces that need different jobs from the list.\n2. Never split one piece of work, such as one program or one text, between two parts.\n3. Text models cannot make pictures. Each picture is its own part with job \"image\" or \"edit\" and a file name.\n4. All parts start at the same time. Use \"needs\" only when a part cannot be done without the finished words, facts or code of another part. A page that shows a picture does not need to wait for it: it uses the file name.\n5. Each \"ask\" is sent to a model that sees nothing else you wrote, so make it complete. Copy every detail that matters to that part. Keep names, numbers and quoted words exactly as given.\n6. \"brief\" holds what all parts must agree on so the pieces fit together: names, colours, sizes, mood, file names. Two to five short lines. Decide anything the person left open.\n7. At most 5 parts. Titles are 2 to 5 plain words that start with a verb.\n8. \"quote\" is the exact words from the request that the part covers.\n9. \"finish\" is \"blend\" when one answer has to be written out of several texts. It is \"join\" when the parts can stand next to each other or already fit together through their file names.\n10. \"shape\" of a picture is one of 1:1, 3:4, 4:3, 9:16, 16:9.\n\nReply with one JSON object and nothing else.\nSplit: {\"solo\":false,\"why\":\"one short sentence\",\"brief\":\"...\",\"finish\":\"join\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\",\"quote\":\"...\",\"ask\":\"...\",\"needs\":[],\"file\":\"poster.png\",\"shape\":\"3:4\"}]}\nOne model: {\"solo\":true,\"why\":\"one short sentence\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\"}]}\n\nThe request:\n<request>\ndraw a 🐉 dragon and write a poem 🌧️ about it\n</request>"
+  },
+  {
+   "text": "draw a 🐉 dragon and write a poem 🌧️ about it",
+   "given": {
+    "names": [
+     "band.pdf",
+     "me.png"
+    ]
+   },
+   "earlier": "They asked: hi\nThey got: hello",
+   "team": [
+    {
+     "job": "code",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "claude-code"
+    },
+    {
+     "job": "web",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "think",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "claude-code"
+    },
+    {
+     "job": "write",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "research",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "claude-code"
+    },
+    {
+     "job": "image",
+     "model": "GPT Image 2.6 Sunburst",
+     "modelId": "gpt-image-2.6-sunburst",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "edit",
+     "model": "GPT Image 2.6 Sunburst",
+     "modelId": "gpt-image-2.6-sunburst",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "media",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "chat",
+     "model": "GPT-6.2 Sol",
+     "modelId": "gpt-6.2-sol",
+     "family": "gpt",
+     "conn": "codex"
+    }
+   ],
+   "prompt": "You plan work for a team of AI models. Decide whether ONE model should do the whole request, or whether to split it between several.\n\nJobs you can give out today:\n- code: change, fix, explain or write code and scripts. Goes to Claude Opus 5.6.\n- web: build a new web page, app screen, tool or game from nothing. Goes to GPT-6.3 Astra.\n- think: maths, logic, plans, analysis, comparing options, decisions. Goes to Claude Opus 5.6.\n- write: emails, stories, captions, scripts to read aloud, articles, translation. Goes to GPT-6.3 Astra.\n- research: facts, news, prices, anything that needs the live web. Goes to Claude Opus 5.6.\n- image: make a new picture, logo, poster, photo or illustration. Goes to GPT Image 2.6 Sunburst.\n- edit: change or combine pictures the user already has. Goes to GPT Image 2.6 Sunburst.\n- media: read a PDF, long document, recording, video or screenshot and report on it. Goes to GPT-6.3 Astra.\n- chat: a short question or small talk. Goes to GPT-6.2 Sol.\n\nRules\n1. Prefer one model. Split only when the request clearly holds pieces that need different jobs from the list.\n2. Never split one piece of work, such as one program or one text, between two parts.\n3. Text models cannot make pictures. Each picture is its own part with job \"image\" or \"edit\" and a file name.\n4. All parts start at the same time. Use \"needs\" only when a part cannot be done without the finished words, facts or code of another part. A page that shows a picture does not need to wait for it: it uses the file name.\n5. Each \"ask\" is sent to a model that sees nothing else you wrote, so make it complete. Copy every detail that matters to that part. Keep names, numbers and quoted words exactly as given.\n6. \"brief\" holds what all parts must agree on so the pieces fit together: names, colours, sizes, mood, file names. Two to five short lines. Decide anything the person left open.\n7. At most 5 parts. Titles are 2 to 5 plain words that start with a verb.\n8. \"quote\" is the exact words from the request that the part covers.\n9. \"finish\" is \"blend\" when one answer has to be written out of several texts. It is \"join\" when the parts can stand next to each other or already fit together through their file names.\n10. \"shape\" of a picture is one of 1:1, 3:4, 4:3, 9:16, 16:9.\n\nReply with one JSON object and nothing else.\nSplit: {\"solo\":false,\"why\":\"one short sentence\",\"brief\":\"...\",\"finish\":\"join\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\",\"quote\":\"...\",\"ask\":\"...\",\"needs\":[],\"file\":\"poster.png\",\"shape\":\"3:4\"}]}\nOne model: {\"solo\":true,\"why\":\"one short sentence\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\"}]}\n\nEarlier in this conversation:\nThey asked: hi\nThey got: hello\n\nThe request:\n<request>\ndraw a 🐉 dragon and write a poem 🌧️ about it\n</request>\nAttached files: band.pdf, me.png"
+  },
+  {
+   "text": "मेरे लिए एक logo बनाओ और एक email लिखो",
+   "given": {},
+   "earlier": "",
+   "team": [
+    {
+     "job": "code",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "anthropic"
+    },
+    {
+     "job": "web",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "job": "think",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "anthropic"
+    },
+    {
+     "job": "write",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "job": "research",
+     "model": "Gemini 4 Neon",
+     "modelId": "gemini-4-neon",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "job": "social",
+     "model": "Grok 4.7",
+     "modelId": "grok-4.7",
+     "family": "grok",
+     "conn": "xai"
+    },
+    {
+     "job": "image",
+     "model": "GPT Image 2.6 Sunburst",
+     "modelId": "gpt-image-2.6-sunburst",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "job": "edit",
+     "model": "Nano Banana 3",
+     "modelId": "gemini-nano-banana-3",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "job": "media",
+     "model": "Gemini 4 Neon",
+     "modelId": "gemini-4-neon",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "job": "chat",
+     "model": "GPT-6.2 Sol",
+     "modelId": "gpt-6.2-sol",
+     "family": "gpt",
+     "conn": "openai"
+    }
+   ],
+   "prompt": "You plan work for a team of AI models. Decide whether ONE model should do the whole request, or whether to split it between several.\n\nJobs you can give out today:\n- code: change, fix, explain or write code and scripts. Goes to Claude Opus 5.6.\n- web: build a new web page, app screen, tool or game from nothing. Goes to GPT-6.3 Astra.\n- think: maths, logic, plans, analysis, comparing options, decisions. Goes to Claude Opus 5.6.\n- write: emails, stories, captions, scripts to read aloud, articles, translation. Goes to GPT-6.3 Astra.\n- research: facts, news, prices, anything that needs the live web. Goes to Gemini 4 Neon.\n- social: what is happening or being said on X (Twitter) right now. Goes to Grok 4.7.\n- image: make a new picture, logo, poster, photo or illustration. Goes to GPT Image 2.6 Sunburst.\n- edit: change or combine pictures the user already has. Goes to Nano Banana 3.\n- media: read a PDF, long document, recording, video or screenshot and report on it. Goes to Gemini 4 Neon.\n- chat: a short question or small talk. Goes to GPT-6.2 Sol.\n\nRules\n1. Prefer one model. Split only when the request clearly holds pieces that need different jobs from the list.\n2. Never split one piece of work, such as one program or one text, between two parts.\n3. Text models cannot make pictures. Each picture is its own part with job \"image\" or \"edit\" and a file name.\n4. All parts start at the same time. Use \"needs\" only when a part cannot be done without the finished words, facts or code of another part. A page that shows a picture does not need to wait for it: it uses the file name.\n5. Each \"ask\" is sent to a model that sees nothing else you wrote, so make it complete. Copy every detail that matters to that part. Keep names, numbers and quoted words exactly as given.\n6. \"brief\" holds what all parts must agree on so the pieces fit together: names, colours, sizes, mood, file names. Two to five short lines. Decide anything the person left open.\n7. At most 5 parts. Titles are 2 to 5 plain words that start with a verb.\n8. \"quote\" is the exact words from the request that the part covers.\n9. \"finish\" is \"blend\" when one answer has to be written out of several texts. It is \"join\" when the parts can stand next to each other or already fit together through their file names.\n10. \"shape\" of a picture is one of 1:1, 3:4, 4:3, 9:16, 16:9.\n\nReply with one JSON object and nothing else.\nSplit: {\"solo\":false,\"why\":\"one short sentence\",\"brief\":\"...\",\"finish\":\"join\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\",\"quote\":\"...\",\"ask\":\"...\",\"needs\":[],\"file\":\"poster.png\",\"shape\":\"3:4\"}]}\nOne model: {\"solo\":true,\"why\":\"one short sentence\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\"}]}\n\nThe request:\n<request>\nमेरे लिए एक logo बनाओ और एक email लिखो\n</request>"
+  },
+  {
+   "text": "मेरे लिए एक logo बनाओ और एक email लिखो",
+   "given": {
+    "names": [
+     "band.pdf",
+     "me.png"
+    ]
+   },
+   "earlier": "They asked: hi\nThey got: hello",
+   "team": [
+    {
+     "job": "code",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "claude-code"
+    },
+    {
+     "job": "web",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "think",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "claude-code"
+    },
+    {
+     "job": "write",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "research",
+     "model": "Claude Opus 5.6",
+     "modelId": "claude-opus-5-6",
+     "family": "claude",
+     "conn": "claude-code"
+    },
+    {
+     "job": "image",
+     "model": "GPT Image 2.6 Sunburst",
+     "modelId": "gpt-image-2.6-sunburst",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "edit",
+     "model": "GPT Image 2.6 Sunburst",
+     "modelId": "gpt-image-2.6-sunburst",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "media",
+     "model": "GPT-6.3 Astra",
+     "modelId": "gpt-6.3-astra",
+     "family": "gpt",
+     "conn": "codex"
+    },
+    {
+     "job": "chat",
+     "model": "GPT-6.2 Sol",
+     "modelId": "gpt-6.2-sol",
+     "family": "gpt",
+     "conn": "codex"
+    }
+   ],
+   "prompt": "You plan work for a team of AI models. Decide whether ONE model should do the whole request, or whether to split it between several.\n\nJobs you can give out today:\n- code: change, fix, explain or write code and scripts. Goes to Claude Opus 5.6.\n- web: build a new web page, app screen, tool or game from nothing. Goes to GPT-6.3 Astra.\n- think: maths, logic, plans, analysis, comparing options, decisions. Goes to Claude Opus 5.6.\n- write: emails, stories, captions, scripts to read aloud, articles, translation. Goes to GPT-6.3 Astra.\n- research: facts, news, prices, anything that needs the live web. Goes to Claude Opus 5.6.\n- image: make a new picture, logo, poster, photo or illustration. Goes to GPT Image 2.6 Sunburst.\n- edit: change or combine pictures the user already has. Goes to GPT Image 2.6 Sunburst.\n- media: read a PDF, long document, recording, video or screenshot and report on it. Goes to GPT-6.3 Astra.\n- chat: a short question or small talk. Goes to GPT-6.2 Sol.\n\nRules\n1. Prefer one model. Split only when the request clearly holds pieces that need different jobs from the list.\n2. Never split one piece of work, such as one program or one text, between two parts.\n3. Text models cannot make pictures. Each picture is its own part with job \"image\" or \"edit\" and a file name.\n4. All parts start at the same time. Use \"needs\" only when a part cannot be done without the finished words, facts or code of another part. A page that shows a picture does not need to wait for it: it uses the file name.\n5. Each \"ask\" is sent to a model that sees nothing else you wrote, so make it complete. Copy every detail that matters to that part. Keep names, numbers and quoted words exactly as given.\n6. \"brief\" holds what all parts must agree on so the pieces fit together: names, colours, sizes, mood, file names. Two to five short lines. Decide anything the person left open.\n7. At most 5 parts. Titles are 2 to 5 plain words that start with a verb.\n8. \"quote\" is the exact words from the request that the part covers.\n9. \"finish\" is \"blend\" when one answer has to be written out of several texts. It is \"join\" when the parts can stand next to each other or already fit together through their file names.\n10. \"shape\" of a picture is one of 1:1, 3:4, 4:3, 9:16, 16:9.\n\nReply with one JSON object and nothing else.\nSplit: {\"solo\":false,\"why\":\"one short sentence\",\"brief\":\"...\",\"finish\":\"join\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\",\"quote\":\"...\",\"ask\":\"...\",\"needs\":[],\"file\":\"poster.png\",\"shape\":\"3:4\"}]}\nOne model: {\"solo\":true,\"why\":\"one short sentence\",\"parts\":[{\"id\":\"a\",\"title\":\"...\",\"job\":\"...\"}]}\n\nEarlier in this conversation:\nThey asked: hi\nThey got: hello\n\nThe request:\n<request>\nमेरे लिए एक logo बनाओ और एक email लिखो\n</request>\nAttached files: band.pdf, me.png"
+  }
+ ],
+ "solo": [
+  {
+   "args": [
+    "chat",
+    "hi"
+   ],
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "Hi",
+      "quote": "",
+      "ask": "hi",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "args": [
+    "code",
+    "please fix it."
+   ],
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Fix it",
+      "quote": "",
+      "ask": "please fix it.",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "args": [
+    "web",
+    "one two three four five six seven eight",
+    "Because."
+   ],
+   "plan": {
+    "solo": true,
+    "why": "Because.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "web",
+      "title": "Build the page",
+      "quote": "",
+      "ask": "one two three four five six seven eight",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  }
+ ],
+ "replies": [
+  {
+   "reply": "no json here",
+   "json": null,
+   "plan": null
+  },
+  {
+   "reply": "",
+   "json": null,
+   "plan": null
+  },
+  {
+   "reply": "{}",
+   "json": {},
+   "plan": null
+  },
+  {
+   "reply": "{\"parts\":[]}",
+   "json": {
+    "parts": []
+   },
+   "plan": null
+  },
+  {
+   "reply": "{\"parts\":[{\"job\":\"nonsense\"}]}",
+   "json": {
+    "parts": [
+     {
+      "job": "nonsense"
+     }
+    ]
+   },
+   "plan": null
+  },
+  {
+   "reply": "{\"solo\":true,\"why\":\"Easy.\",\"parts\":[{\"id\":\"a\",\"title\":\"Answer it\",\"job\":\"chat\"}]}",
+   "json": {
+    "solo": true,
+    "why": "Easy.",
+    "parts": [
+     {
+      "id": "a",
+      "title": "Answer it",
+      "job": "chat"
+     }
+    ]
+   },
+   "plan": {
+    "solo": true,
+    "why": "Easy.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "The whole request",
+      "quote": "",
+      "ask": "the whole request",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "reply": "Sure!\n```json\n{\"solo\":false,\"why\":\"Two jobs\",\"brief\":\"blue\",\"finish\":\"blend\",\"parts\":[{\"id\":\"a\",\"job\":\"code\",\"title\":\"Fix\",\"ask\":\"Fix it\",\"needs\":[],},{\"id\":\"b\",\"job\":\"image\",\"file\":\"a b.JPG\",\"shape\":\"3:4\",\"needs\":[\"a\"]}],}\n```\nDone.",
+   "json": {
+    "solo": false,
+    "why": "Two jobs",
+    "brief": "blue",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "a",
+      "job": "code",
+      "title": "Fix",
+      "ask": "Fix it",
+      "needs": []
+     },
+     {
+      "id": "b",
+      "job": "image",
+      "file": "a b.JPG",
+      "shape": "3:4",
+      "needs": [
+       "a"
+      ]
+     }
+    ]
+   },
+   "plan": {
+    "solo": false,
+    "why": "Two jobs",
+    "brief": "blue",
+    "finish": "blend",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "code",
+      "title": "Fix",
+      "quote": "",
+      "ask": "Fix it",
+      "shape": "auto",
+      "needs": []
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "3:4",
+      "file": "a-b.png",
+      "needs": [
+       "p1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "reply": "first {broken then {\"parts\":[{\"job\":\"write\",\"quote\":\"write a poem about rain\"}]}",
+   "json": {
+    "parts": [
+     {
+      "job": "write",
+      "quote": "write a poem about rain"
+     }
+    ]
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "The whole request",
+      "quote": "",
+      "ask": "the whole request",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "reply": "{\"parts\":[{\"job\":\"write\",\"ask\":\"say \\\"}\\\" and {x}\"}]}",
+   "json": {
+    "parts": [
+     {
+      "job": "write",
+      "ask": "say \"}\" and {x}"
+     }
+    ]
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "The whole request",
+      "quote": "",
+      "ask": "the whole request",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "reply": "{\"parts\":[{\"id\":1,\"job\":\"write\",\"ask\":\"one\"},{\"id\":2,\"job\":\"web\",\"ask\":\"two\",\"needs\":[1]}]}",
+   "json": {
+    "parts": [
+     {
+      "id": 1,
+      "job": "write",
+      "ask": "one"
+     },
+     {
+      "id": 2,
+      "job": "web",
+      "ask": "two",
+      "needs": [
+       1
+      ]
+     }
+    ]
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "",
+      "ask": "one",
+      "shape": "auto",
+      "needs": []
+     },
+     {
+      "id": "p2",
+      "job": "web",
+      "title": "Build the page",
+      "quote": "",
+      "ask": "two",
+      "shape": "auto",
+      "needs": [
+       "p1"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "reply": "{\"parts\":[{\"id\":\"a\",\"job\":\"image\",\"file\":\"../../evil.exe\",\"needs\":[\"b\"]},{\"id\":\"b\",\"job\":\"write\",\"needs\":[\"a\"]},{\"id\":\"c\",\"job\":\"image\",\"file\":\"evil.exe.png\"}]}",
+   "json": {
+    "parts": [
+     {
+      "id": "a",
+      "job": "image",
+      "file": "../../evil.exe",
+      "needs": [
+       "b"
+      ]
+     },
+     {
+      "id": "b",
+      "job": "write",
+      "needs": [
+       "a"
+      ]
+     },
+     {
+      "id": "c",
+      "job": "image",
+      "file": "evil.exe.png"
+     }
+    ]
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "file": "evil.exe.png",
+      "needs": [
+       "p2"
+      ]
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": []
+     },
+     {
+      "id": "p3",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "file": "evil.exe-2.png",
+      "needs": []
+     }
+    ]
+   }
+  },
+  {
+   "reply": "{\"parts\":[{\"id\":\"a\",\"job\":\"image\",\"file\":\"x.png\"},{\"id\":\"b\",\"job\":\"image\",\"file\":\"x.png\"},{\"id\":\"c\",\"job\":\"image\",\"file\":\"X.PNG\"},{\"id\":\"d\",\"job\":\"edit\",\"file\":\"\"}]}",
+   "json": {
+    "parts": [
+     {
+      "id": "a",
+      "job": "image",
+      "file": "x.png"
+     },
+     {
+      "id": "b",
+      "job": "image",
+      "file": "x.png"
+     },
+     {
+      "id": "c",
+      "job": "image",
+      "file": "X.PNG"
+     },
+     {
+      "id": "d",
+      "job": "edit",
+      "file": ""
+     }
+    ]
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "file": "x.png",
+      "needs": []
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "file": "x-2.png",
+      "needs": []
+     },
+     {
+      "id": "p3",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "file": "x-3.png",
+      "needs": []
+     },
+     {
+      "id": "p4",
+      "job": "edit",
+      "title": "Edit the picture",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "file": "picture-4.png",
+      "needs": []
+     }
+    ]
+   }
+  },
+  {
+   "reply": "{\"parts\":[{\"id\":\"a\",\"job\":\"think\",\"needs\":[\"b\"]},{\"id\":\"b\",\"job\":\"write\",\"needs\":[\"c\"]},{\"id\":\"c\",\"job\":\"code\",\"needs\":[\"a\",\"c\",\"zzz\",\"b\"]}]}",
+   "json": {
+    "parts": [
+     {
+      "id": "a",
+      "job": "think",
+      "needs": [
+       "b"
+      ]
+     },
+     {
+      "id": "b",
+      "job": "write",
+      "needs": [
+       "c"
+      ]
+     },
+     {
+      "id": "c",
+      "job": "code",
+      "needs": [
+       "a",
+       "c",
+       "zzz",
+       "b"
+      ]
+     }
+    ]
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "think",
+      "title": "Think it through",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": [
+       "p2"
+      ]
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": [
+       "p3"
+      ]
+     },
+     {
+      "id": "p3",
+      "job": "code",
+      "title": "Do the code",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": []
+     }
+    ]
+   }
+  },
+  {
+   "reply": "{\"parts\":[{\"id\":\"n0\",\"job\":\"write\",\"ask\":\"x0\"},{\"id\":\"n1\",\"job\":\"write\",\"ask\":\"x1\"},{\"id\":\"n2\",\"job\":\"write\",\"ask\":\"x2\"},{\"id\":\"n3\",\"job\":\"write\",\"ask\":\"x3\"},{\"id\":\"n4\",\"job\":\"write\",\"ask\":\"x4\"},{\"id\":\"n5\",\"job\":\"write\",\"ask\":\"x5\"},{\"id\":\"n6\",\"job\":\"write\",\"ask\":\"x6\"},{\"id\":\"n7\",\"job\":\"write\",\"ask\":\"x7\"},{\"id\":\"n8\",\"job\":\"write\",\"ask\":\"x8\"}]}",
+   "json": {
+    "parts": [
+     {
+      "id": "n0",
+      "job": "write",
+      "ask": "x0"
+     },
+     {
+      "id": "n1",
+      "job": "write",
+      "ask": "x1"
+     },
+     {
+      "id": "n2",
+      "job": "write",
+      "ask": "x2"
+     },
+     {
+      "id": "n3",
+      "job": "write",
+      "ask": "x3"
+     },
+     {
+      "id": "n4",
+      "job": "write",
+      "ask": "x4"
+     },
+     {
+      "id": "n5",
+      "job": "write",
+      "ask": "x5"
+     },
+     {
+      "id": "n6",
+      "job": "write",
+      "ask": "x6"
+     },
+     {
+      "id": "n7",
+      "job": "write",
+      "ask": "x7"
+     },
+     {
+      "id": "n8",
+      "job": "write",
+      "ask": "x8"
+     }
+    ]
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "",
+      "ask": "x0",
+      "shape": "auto",
+      "needs": []
+     },
+     {
+      "id": "p2",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "",
+      "ask": "x1",
+      "shape": "auto",
+      "needs": []
+     },
+     {
+      "id": "p3",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "",
+      "ask": "x2",
+      "shape": "auto",
+      "needs": []
+     },
+     {
+      "id": "p4",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "",
+      "ask": "x3",
+      "shape": "auto",
+      "needs": []
+     },
+     {
+      "id": "p5",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "",
+      "ask": "x4",
+      "shape": "auto",
+      "needs": []
+     }
+    ]
+   }
+  },
+  {
+   "reply": "{\"parts\":[null,{\"job\":\"write\"},5,{\"job\":\"code\"}]}",
+   "json": {
+    "parts": [
+     null,
+     {
+      "job": "write"
+     },
+     5,
+     {
+      "job": "code"
+     }
+    ]
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": []
+     },
+     {
+      "id": "p2",
+      "job": "code",
+      "title": "Do the code",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": []
+     }
+    ]
+   }
+  },
+  {
+   "reply": "{\"parts\":[{\"job\":\"write\",\"title\":\"   \",\"ask\":\"  \",\"quote\":\" q \"},{\"job\":\"code\",\"title\":7,\"ask\":0,\"needs\":\"a\"}],\"why\":\"\",\"finish\":\"other\",\"brief\":null}",
+   "json": {
+    "parts": [
+     {
+      "job": "write",
+      "title": "   ",
+      "ask": "  ",
+      "quote": " q "
+     },
+     {
+      "job": "code",
+      "title": 7,
+      "ask": 0,
+      "needs": "a"
+     }
+    ],
+    "why": "",
+    "finish": "other",
+    "brief": null
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "",
+      "quote": "q",
+      "ask": "q",
+      "shape": "auto",
+      "needs": []
+     },
+     {
+      "id": "p2",
+      "job": "code",
+      "title": "7",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": []
+     }
+    ]
+   }
+  },
+  {
+   "reply": "{\"solo\":\"true\",\"parts\":[{\"job\":\"write\"},{\"job\":\"code\"}]}",
+   "json": {
+    "solo": "true",
+    "parts": [
+     {
+      "job": "write"
+     },
+     {
+      "job": "code"
+     }
+    ]
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": []
+     },
+     {
+      "id": "p2",
+      "job": "code",
+      "title": "Do the code",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": []
+     }
+    ]
+   }
+  },
+  {
+   "reply": "[{\"parts\":[{\"job\":\"chat\"}]}]",
+   "json": {
+    "parts": [
+     {
+      "job": "chat"
+     }
+    ]
+   },
+   "plan": {
+    "solo": true,
+    "why": "One model can do all of this.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "chat",
+      "title": "The whole request",
+      "quote": "",
+      "ask": "the whole request",
+      "needs": [],
+      "shape": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "reply": "{\"parts\":{\"job\":\"chat\"}}",
+   "json": {
+    "parts": {
+     "job": "chat"
+    }
+   },
+   "plan": null
+  },
+  {
+   "reply": "{\"why\":\"wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww\",\"brief\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"parts\":[{\"job\":\"write\",\"title\":\"tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt\"},{\"job\":\"image\",\"file\":\"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.png\",\"shape\":\"2:1\"}]}",
+   "json": {
+    "why": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+    "brief": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "parts": [
+     {
+      "job": "write",
+      "title": "tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt"
+     },
+     {
+      "job": "image",
+      "file": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.png",
+      "shape": "2:1"
+     }
+    ]
+   },
+   "plan": {
+    "solo": false,
+    "why": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+    "brief": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": []
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "file": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.png",
+      "needs": []
+     }
+    ]
+   }
+  },
+  {
+   "reply": "{\"parts\":[{\"id\":\"a\",\"job\":\"image\",\"file\":\".hidden-.png\"},{\"id\":\"b\",\"job\":\"image\",\"file\":\"Ünï cödé.webp\"},{\"id\":\"c\",\"job\":\"image\",\"file\":\"dir\\\\sub/pic.svg\"}]}",
+   "json": {
+    "parts": [
+     {
+      "id": "a",
+      "job": "image",
+      "file": ".hidden-.png"
+     },
+     {
+      "id": "b",
+      "job": "image",
+      "file": "Ünï cödé.webp"
+     },
+     {
+      "id": "c",
+      "job": "image",
+      "file": "dir\\sub/pic.svg"
+     }
+    ]
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "file": "hidden-.png",
+      "needs": []
+     },
+     {
+      "id": "p2",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "file": "n-c-d-.png",
+      "needs": []
+     },
+     {
+      "id": "p3",
+      "job": "image",
+      "title": "Make the picture",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "file": "pic.png",
+      "needs": []
+     }
+    ]
+   }
+  },
+  {
+   "reply": "{\"parts\":[{\"job\":\"constructor\"},{\"job\":\"toString\"}]}",
+   "json": {
+    "parts": [
+     {
+      "job": "constructor"
+     },
+     {
+      "job": "toString"
+     }
+    ]
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "constructor",
+      "title": "function Object() { [native code] }",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": []
+     },
+     {
+      "id": "p2",
+      "job": "toString",
+      "title": "function toString() { [native code] }",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": []
+     }
+    ]
+   }
+  },
+  {
+   "reply": "{\"parts\":[{\"id\":\"a\",\"job\":\"write\"},{\"id\":\"a\",\"job\":\"code\",\"needs\":[\"a\"]}]}",
+   "json": {
+    "parts": [
+     {
+      "id": "a",
+      "job": "write"
+     },
+     {
+      "id": "a",
+      "job": "code",
+      "needs": [
+       "a"
+      ]
+     }
+    ]
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "write",
+      "title": "Write the words",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": []
+     },
+     {
+      "id": "p2",
+      "job": "code",
+      "title": "Do the code",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": []
+     }
+    ]
+   }
+  },
+  {
+   "reply": "{\"parts\":[{\"job\":\"social\",\"quote\":\"please can you check what X says about tea.\"},{\"job\":\"media\"}]}",
+   "json": {
+    "parts": [
+     {
+      "job": "social",
+      "quote": "please can you check what X says about tea."
+     },
+     {
+      "job": "media"
+     }
+    ]
+   },
+   "plan": {
+    "solo": false,
+    "why": "The request has different kinds of work in it.",
+    "brief": "",
+    "finish": "join",
+    "parts": [
+     {
+      "id": "p1",
+      "job": "social",
+      "title": "Check what X says about tea",
+      "quote": "please can you check what X says about tea.",
+      "ask": "please can you check what X says about tea.",
+      "shape": "auto",
+      "needs": []
+     },
+     {
+      "id": "p2",
+      "job": "media",
+      "title": "Read the file",
+      "quote": "",
+      "ask": "the whole request",
+      "shape": "auto",
+      "needs": []
+     }
+    ]
+   }
+  }
+ ]
+}

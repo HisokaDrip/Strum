@@ -1,0 +1,478 @@
+{
+ "http": [
+  {
+   "status": 401,
+   "body": "{\"error\":{\"message\":\"invalid x-api-key\"}}",
+   "kind": "auth",
+   "message": "Acme did not accept the key. invalid x-api-key"
+  },
+  {
+   "status": 403,
+   "body": "{\"error\":{\"message\":\"no permission\"}}",
+   "kind": "auth",
+   "message": "Acme did not accept the key. no permission"
+  },
+  {
+   "status": 403,
+   "body": "nope",
+   "kind": "other",
+   "message": "Acme answered with an error (403). nope"
+  },
+  {
+   "status": 400,
+   "body": "{\"error\":{\"message\":\"API key not valid. Please pass a valid API key.\"}}",
+   "kind": "auth",
+   "message": "Acme did not accept the key. API key not valid. Please pass a valid API key."
+  },
+  {
+   "status": 402,
+   "body": "{}",
+   "kind": "credit",
+   "message": "Acme says there is no credit or quota left. {}"
+  },
+  {
+   "status": 429,
+   "body": "{\"error\":{\"message\":\"You exceeded your current quota\"}}",
+   "kind": "credit",
+   "message": "Acme says there is no credit or quota left. You exceeded your current quota"
+  },
+  {
+   "status": 429,
+   "body": "{\"error\":{\"message\":\"Too many requests\"}}",
+   "kind": "limit",
+   "message": "Acme is asking for a pause (too many requests). Too many requests"
+  },
+  {
+   "status": 404,
+   "body": "<html><h1>Not  found</h1></html>",
+   "kind": "model",
+   "message": "Acme does not offer this model to you. Not found"
+  },
+  {
+   "status": 400,
+   "body": "{\"error\":{\"message\":\"The model gpt-9 does not exist\"}}",
+   "kind": "model",
+   "message": "Acme does not offer this model to you. The model gpt-9 does not exist"
+  },
+  {
+   "status": 400,
+   "body": "{\"error\":{\"message\":\"blocked by content_policy\"}}",
+   "kind": "refused",
+   "message": "Acme declined this request. blocked by content_policy"
+  },
+  {
+   "status": 500,
+   "body": "",
+   "kind": "busy",
+   "message": "Acme is having trouble right now (500). "
+  },
+  {
+   "status": 529,
+   "body": "{\"error\":{\"message\":\"overloaded\"}}",
+   "kind": "busy",
+   "message": "Acme is having trouble right now (529). overloaded"
+  },
+  {
+   "status": 418,
+   "body": "{\"message\":\"teapot\"}",
+   "kind": "other",
+   "message": "Acme answered with an error (418). teapot"
+  },
+  {
+   "status": 400,
+   "body": "{\"error\":\"plain text\"}",
+   "kind": "other",
+   "message": "Acme answered with an error (400). plain text"
+  },
+  {
+   "status": 400,
+   "body": "[{\"error\":{\"message\":\"in a list\"}}]",
+   "kind": "other",
+   "message": "Acme answered with an error (400). in a list"
+  },
+  {
+   "status": 400,
+   "body": "{\"error\":{\"metadata\":{\"raw\":\"from below\"}}}",
+   "kind": "other",
+   "message": "Acme answered with an error (400). from below"
+  },
+  {
+   "status": 400,
+   "body": "{\"error\":{\"code\":7}}",
+   "kind": "other",
+   "message": "Acme answered with an error (400). {\"code\":7}"
+  },
+  {
+   "status": 400,
+   "body": "null",
+   "kind": "other",
+   "message": "Acme answered with an error (400). null"
+  },
+  {
+   "status": 400,
+   "body": "\"just text\"",
+   "kind": "other",
+   "message": "Acme answered with an error (400). just text"
+  },
+  {
+   "status": 400,
+   "body": "{\"error\":{\"message\":\"mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm\"}}",
+   "kind": "other",
+   "message": "Acme answered with an error (400). mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm"
+  },
+  {
+   "status": 400,
+   "body": "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+   "kind": "other",
+   "message": "Acme answered with an error (400). hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+  },
+  {
+   "status": 400,
+   "body": "[]",
+   "kind": "other",
+   "message": "Acme answered with an error (400). undefined"
+  },
+  {
+   "status": 400,
+   "body": "{\"error\":null,\"message\":\"x\"}",
+   "kind": "other",
+   "message": "Acme answered with an error (400). x"
+  },
+  {
+   "status": 400,
+   "body": "5",
+   "kind": "other",
+   "message": "Acme answered with an error (400). 5"
+  }
+ ],
+ "cli": [
+  {
+   "text": "Not logged in",
+   "kind": "auth",
+   "message": "Tool is not signed in. Open a terminal and run: tool login"
+  },
+  {
+   "text": "\u001b[31mError: 401\u001b[0m",
+   "kind": "auth",
+   "message": "Tool is not signed in. Open a terminal and run: tool login"
+  },
+  {
+   "text": "Please run /login",
+   "kind": "auth",
+   "message": "Tool is not signed in. Open a terminal and run: tool login"
+  },
+  {
+   "text": "You've hit your usage limit",
+   "kind": "limit",
+   "message": "Tool says your plan's limit is used up for now. You've hit your usage limit"
+  },
+  {
+   "text": "HTTP 429",
+   "kind": "limit",
+   "message": "Tool says your plan's limit is used up for now. HTTP 429"
+  },
+  {
+   "text": "model claude-x not found",
+   "kind": "model",
+   "message": "Tool does not offer this model on your plan. model claude-x not found"
+  },
+  {
+   "text": "unknown model",
+   "kind": "model",
+   "message": "Tool does not offer this model on your plan. unknown model"
+  },
+  {
+   "text": "Overloaded",
+   "kind": "busy",
+   "message": "Tool is busy right now. Overloaded"
+  },
+  {
+   "text": "503",
+   "kind": "busy",
+   "message": "Tool is busy right now. 503"
+  },
+  {
+   "text": "getaddrinfo ENOTFOUND api",
+   "kind": "network",
+   "message": "Tool could not reach its server. getaddrinfo ENOTFOUND api"
+  },
+  {
+   "text": "fetch failed",
+   "kind": "network",
+   "message": "Tool could not reach its server. fetch failed"
+  },
+  {
+   "text": "",
+   "kind": "other",
+   "message": "Tool stopped with an error. It gave no reason."
+  },
+  {
+   "text": null,
+   "kind": "other",
+   "message": "Tool stopped with an error. It gave no reason."
+  },
+  {
+   "text": "line one\nline two\n\nline three\nline four",
+   "kind": "other",
+   "message": "Tool stopped with an error. line two line three line four"
+  },
+  {
+   "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "kind": "other",
+   "message": "Tool stopped with an error. xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+   "text": "exit code 3",
+   "kind": "other",
+   "message": "Tool stopped with an error. exit code 3"
+  },
+  {
+   "text": "invalid credentials",
+   "kind": "other",
+   "message": "Tool stopped with an error. invalid credentials"
+  },
+  {
+   "text": "no valid credential",
+   "kind": "auth",
+   "message": "Tool is not signed in. Open a terminal and run: tool login"
+  },
+  {
+   "text": "out of free credits",
+   "kind": "limit",
+   "message": "Tool says your plan's limit is used up for now. out of free credits"
+  },
+  {
+   "text": "The model may not be used",
+   "kind": "model",
+   "message": "Tool does not offer this model on your plan. The model may not be used"
+  },
+  {
+   "text": "unauthorised",
+   "kind": "auth",
+   "message": "Tool is not signed in. Open a terminal and run: tool login"
+  }
+ ],
+ "streams": [
+  {
+   "chunks": [
+    "data: {\"a\":1}\n\n"
+   ],
+   "out": [
+    {
+     "event": "",
+     "data": {
+      "a": 1
+     }
+    }
+   ]
+  },
+  {
+   "chunks": [
+    "event: x\nda",
+    "ta: {\"a\":1}\n",
+    "\ndata: [DONE]\n\n"
+   ],
+   "out": [
+    {
+     "event": "x",
+     "data": {
+      "a": 1
+     }
+    },
+    {
+     "event": "",
+     "data": "[DONE]",
+     "done": true
+    }
+   ]
+  },
+  {
+   "chunks": [
+    "data: one\ndata: two\n\n"
+   ],
+   "out": [
+    {
+     "event": "",
+     "data": "one\ntwo"
+    }
+   ]
+  },
+  {
+   "chunks": [
+    ": keep\n\ndata: {\"b\":2}\r\n\r\n"
+   ],
+   "out": [
+    {
+     "event": "",
+     "data": {
+      "b": 2
+     }
+    }
+   ]
+  },
+  {
+   "chunks": [
+    "data: {\"c\":3}"
+   ],
+   "out": [
+    {
+     "event": "",
+     "data": {
+      "c": 3
+     }
+    }
+   ]
+  },
+  {
+   "chunks": [
+    "data:{\"d\":4}\n"
+   ],
+   "out": [
+    {
+     "event": "",
+     "data": {
+      "d": 4
+     }
+    }
+   ]
+  },
+  {
+   "chunks": [
+    "event: ping\n\ndata: 1\n\n"
+   ],
+   "out": [
+    {
+     "event": "",
+     "data": 1
+    }
+   ]
+  },
+  {
+   "chunks": [
+    "data\n\n"
+   ],
+   "out": [
+    {
+     "event": "",
+     "data": ""
+    }
+   ]
+  },
+  {
+   "chunks": [
+    "id: 4\nretry: 5\ndata:  two spaces\n\n"
+   ],
+   "out": [
+    {
+     "event": "",
+     "data": " two spaces"
+    }
+   ]
+  },
+  {
+   "chunks": [
+    "data: {\"e\":\"é🎸\"}\r",
+    "\n\r\n"
+   ],
+   "out": [
+    {
+     "event": "",
+     "data": {
+      "e": "é🎸"
+     }
+    }
+   ]
+  },
+  {
+   "chunks": [
+    "\n\n\n"
+   ],
+   "out": []
+  },
+  {
+   "chunks": [
+    "event: a\ndata: {\"broken\"\n\n"
+   ],
+   "out": [
+    {
+     "event": "a",
+     "data": "{\"broken\""
+    }
+   ]
+  }
+ ],
+ "args": [
+  [
+   "plain",
+   "plain"
+  ],
+  [
+   "a b",
+   "\"a b\""
+  ],
+  [
+   "",
+   "\"\""
+  ],
+  [
+   "C:\\Program Files\\x",
+   "\"C:\\Program Files\\x\""
+  ],
+  [
+   "C:\\dir\\",
+   "C:\\dir\\"
+  ],
+  [
+   "say \"hi\"",
+   "\"say \\\"hi\\\"\""
+  ],
+  [
+   "back\\\"slash",
+   "\"back\\\\\\\"slash\""
+  ],
+  [
+   "end\\",
+   "end\\"
+  ],
+  [
+   "a&b|c",
+   "\"a&b|c\""
+  ],
+  [
+   "100%",
+   "\"100%\""
+  ],
+  [
+   "%PATH%",
+   "\"%PATH%\""
+  ],
+  [
+   "approval_policy=\"never\"",
+   "\"approval_policy=\\\"never\\\"\""
+  ],
+  [
+   "--model",
+   "--model"
+  ],
+  [
+   "gpt-6.3-astra",
+   "gpt-6.3-astra"
+  ],
+  [
+   "WebSearch,WebFetch",
+   "WebSearch,WebFetch"
+  ],
+  [
+   "é",
+   "\"é\""
+  ],
+  [
+   "a^b",
+   "\"a^b\""
+  ],
+  [
+   "tab\there",
+   "\"tab\there\""
+  ]
+ ]
+}

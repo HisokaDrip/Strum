@@ -1,0 +1,8031 @@
+{
+ "now": 1797940800000,
+ "tables": {
+  "seed": {
+   "input": {},
+   "table": {
+    "checked": "2026-12-22",
+    "live": false,
+    "models": [
+     {
+      "id": "claude-opus-5-6",
+      "family": "claude",
+      "name": "Claude Opus 5.6",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 4,
+       "out": 20
+      }
+     },
+     {
+      "id": "claude-fable-5-2",
+      "family": "claude",
+      "name": "Claude Fable 5.2",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 8,
+       "out": 40
+      }
+     },
+     {
+      "id": "claude-sonnet-5-6",
+      "family": "claude",
+      "name": "Claude Sonnet 5.6",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "claude-haiku-5-5",
+      "family": "claude",
+      "name": "Claude Haiku 5.5",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-6.3-astra",
+      "family": "gpt",
+      "name": "GPT-6.3 Astra",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": {
+       "in": 8,
+       "out": 40
+      }
+     },
+     {
+      "id": "gpt-6.2-sol",
+      "family": "gpt",
+      "name": "GPT-6.2 Sol",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 2,
+       "out": 10
+      }
+     },
+     {
+      "id": "gpt-6-luna",
+      "family": "gpt",
+      "name": "GPT-6 Luna",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2.6-sunburst",
+      "family": "gpt",
+      "name": "GPT Image 2.6 Sunburst",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2.6-flare",
+      "family": "gpt",
+      "name": "GPT Image 2.6 Flare",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2",
+      "family": "gpt",
+      "name": "GPT Image 2",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "only": [
+       "codex"
+      ]
+     },
+     {
+      "id": "gemini-4-neon",
+      "family": "gemini",
+      "name": "Gemini 4 Neon",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": {
+       "in": 3,
+       "out": 15
+      }
+     },
+     {
+      "id": "gemini-helium",
+      "family": "gemini",
+      "name": "Gemini Helium",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-3.8-flash",
+      "family": "gemini",
+      "name": "Gemini 3.8 Flash",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-nano-banana-3",
+      "family": "gemini",
+      "name": "Nano Banana 3",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-nano-banana-2.1",
+      "family": "gemini",
+      "name": "Nano Banana 2.1",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.7",
+      "family": "grok",
+      "name": "Grok 4.7",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.6",
+      "family": "grok",
+      "name": "Grok 4.6",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.5",
+      "family": "grok",
+      "name": "Grok 4.5",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": {
+       "in": 2,
+       "out": 6
+      }
+     },
+     {
+      "id": "grok-imagine-image-2.0",
+      "family": "grok",
+      "name": "Grok Imagine 2.0",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "not": [
+       "grok-cli"
+      ]
+     },
+     {
+      "id": "grok-imagine-image-quality",
+      "family": "grok",
+      "name": "Grok Imagine",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "only": [
+       "grok-cli"
+      ]
+     }
+    ],
+    "jobs": {
+     "code": {
+      "source": {
+       "name": "FrontierCode 2.0, published by Anthropic",
+       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      "unit": "% of its fixes ready to merge",
+      "lower": false,
+      "order": [
+       {
+        "id": "claude-opus-5-6",
+        "score": 57.6,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 52.1,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": 50.2,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 46.2,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 44.1,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": 43.8,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": 37,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "web": {
+      "source": {
+       "name": "Vals web app test, reported by Digital Applied",
+       "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+      },
+      "unit": "% of apps working",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.3-astra",
+        "score": 85.2,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "think": {
+      "source": {
+       "name": "Artificial Analysis Intelligence Index 5.1",
+       "url": "https://artificialanalysis.ai/"
+      },
+      "unit": "points",
+      "lower": false,
+      "order": [
+       {
+        "id": "claude-opus-5-6",
+        "score": 65,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": 62,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 61,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 59,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 59,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": 55,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "write": {
+      "source": {
+       "name": "Arena text votes, reported by Toolify",
+       "url": "https://www.toolify.ai/learn/best-ai-models"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.3-astra",
+        "score": 1550,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "research": {
+      "source": {
+       "name": "Artificial Analysis AA-Omniscience 1.1, reported by Digital Applied",
+       "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+      },
+      "unit": "% wrong answers, lower is better",
+      "lower": true,
+      "order": [
+       {
+        "id": "gemini-4-neon",
+        "score": 6,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": 7,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 22,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "social": {
+      "source": {
+       "name": "The only one with X search built in",
+       "url": "https://docs.x.ai/"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.5",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "image": {
+      "source": {
+       "name": "Artificial Analysis picture votes",
+       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-image-2.6-sunburst",
+        "score": 1266,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-flare",
+        "score": 1228,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-3",
+        "score": 1213,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-2.1",
+        "score": 1171,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-2.0",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-quality",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "edit": {
+      "source": {
+       "name": "Arena picture editing votes, reported by Neurohive",
+       "url": "https://neurohive.io/en/news/nano-banana-3-google-image-model/"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-nano-banana-3",
+        "score": 1498,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-sunburst",
+        "score": 1491,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-flare",
+        "score": 1443,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-2.1",
+        "score": 1416,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-2.0",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-quality",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "media": {
+      "source": {
+       "name": "Reads PDF, audio and video, up to 1 million tokens",
+       "url": "https://ai.google.dev/gemini-api/docs/models"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "chat": {
+      "source": {
+       "name": "Quick and low cost for its score",
+       "url": "https://theairankings.com/best-ai-models/"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-haiku-5-5",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-3.8-flash",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6-luna",
+        "score": null,
+        "guess": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  "live": {
+   "input": {
+    "feed": {
+     "data": [
+      {
+       "id": "anthropic/claude-opus-5.6",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.00002"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 65,
+         "coding_agent_index": 71,
+         "coding_index": null
+        },
+        "design_arena": [
+         {
+          "arena": "models",
+          "category": "website",
+          "elo": 1400,
+          "rank": 1,
+          "win_rate": 60
+         }
+        ]
+       }
+      },
+      {
+       "id": "anthropic/claude-sonnet-5.6",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000003",
+        "completion": "0.000015"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 59,
+         "coding_agent_index": 66,
+         "coding_index": null
+        },
+        "design_arena": [
+         {
+          "arena": "models",
+          "category": "website",
+          "elo": 1370,
+          "rank": 1,
+          "win_rate": 60
+         }
+        ]
+       }
+      },
+      {
+       "id": "openai/gpt-6.3-astra",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000008",
+        "completion": "0.00004"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 61,
+         "coding_agent_index": 64,
+         "coding_index": null
+        },
+        "design_arena": [
+         {
+          "arena": "models",
+          "category": "website",
+          "elo": 1430,
+          "rank": 1,
+          "win_rate": 60
+         }
+        ]
+       }
+      },
+      {
+       "id": "openai/gpt-6.2-sol",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 57,
+         "coding_agent_index": 60,
+         "coding_index": null
+        },
+        "design_arena": [
+         {
+          "arena": "models",
+          "category": "website",
+          "elo": 1350,
+          "rank": 1,
+          "win_rate": 60
+         }
+        ]
+       }
+      },
+      {
+       "id": "google/gemini-4-neon",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000003",
+        "completion": "0.000015"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 59,
+         "coding_agent_index": 61,
+         "coding_index": null
+        },
+        "design_arena": [
+         {
+          "arena": "models",
+          "category": "website",
+          "elo": 1390,
+          "rank": 1,
+          "win_rate": 60
+         }
+        ]
+       }
+      },
+      {
+       "id": "openai/gpt-6.4-astra",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000008",
+        "completion": "0.00004"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 68,
+         "coding_agent_index": null,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      },
+      {
+       "id": "openai/gpt-6.4-astra:batch",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 68,
+         "coding_agent_index": null,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      },
+      {
+       "id": "google/gemini-nano-banana-4",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text",
+         "image"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.0000016000000000000001",
+        "completion": "0.000008"
+       }
+      },
+      {
+       "id": "openai/gpt-realtime-9",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 70,
+         "coding_agent_index": null,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      },
+      {
+       "id": "openai/gpt-oss-300b",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 66,
+         "coding_agent_index": null,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      },
+      {
+       "id": "mistralai/mistral-9",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 90,
+         "coding_agent_index": null,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      },
+      {
+       "id": "x-ai/grok-4.7",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.0000012",
+        "completion": "0.000006"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 54,
+         "coding_agent_index": 50,
+         "coding_index": null
+        },
+        "design_arena": [
+         {
+          "arena": "models",
+          "category": "website",
+          "elo": 1300,
+          "rank": 1,
+          "win_rate": 60
+         }
+        ]
+       }
+      },
+      {
+       "id": "google/gemini-5-xenon",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.0000036000000000000003",
+        "completion": "0.000018"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 63,
+         "coding_agent_index": null,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      },
+      {
+       "id": "google/gemini-1.5-old",
+       "created": 1727940800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 20,
+         "coding_agent_index": null,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      }
+     ]
+    }
+   },
+   "table": {
+    "checked": "2026-12-22T12:00:00.000Z",
+    "live": true,
+    "models": [
+     {
+      "id": "claude-opus-5-6",
+      "family": "claude",
+      "name": "Claude Opus 5.6",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 4,
+       "out": 20
+      },
+      "created": 1797040800
+     },
+     {
+      "id": "claude-fable-5-2",
+      "family": "claude",
+      "name": "Claude Fable 5.2",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 8,
+       "out": 40
+      }
+     },
+     {
+      "id": "claude-sonnet-5-6",
+      "family": "claude",
+      "name": "Claude Sonnet 5.6",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 3,
+       "out": 15
+      },
+      "created": 1797040800
+     },
+     {
+      "id": "claude-haiku-5-5",
+      "family": "claude",
+      "name": "Claude Haiku 5.5",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-6.3-astra",
+      "family": "gpt",
+      "name": "GPT-6.3 Astra",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": {
+       "in": 8,
+       "out": 40
+      },
+      "created": 1797040800
+     },
+     {
+      "id": "gpt-6.2-sol",
+      "family": "gpt",
+      "name": "GPT-6.2 Sol",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 2,
+       "out": 10
+      },
+      "created": 1797040800
+     },
+     {
+      "id": "gpt-6-luna",
+      "family": "gpt",
+      "name": "GPT-6 Luna",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2.6-sunburst",
+      "family": "gpt",
+      "name": "GPT Image 2.6 Sunburst",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2.6-flare",
+      "family": "gpt",
+      "name": "GPT Image 2.6 Flare",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2",
+      "family": "gpt",
+      "name": "GPT Image 2",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "only": [
+       "codex"
+      ]
+     },
+     {
+      "id": "gemini-4-neon",
+      "family": "gemini",
+      "name": "Gemini 4 Neon",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": {
+       "in": 3,
+       "out": 15
+      },
+      "created": 1797040800
+     },
+     {
+      "id": "gemini-helium",
+      "family": "gemini",
+      "name": "Gemini Helium",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-3.8-flash",
+      "family": "gemini",
+      "name": "Gemini 3.8 Flash",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-nano-banana-3",
+      "family": "gemini",
+      "name": "Nano Banana 3",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-nano-banana-2.1",
+      "family": "gemini",
+      "name": "Nano Banana 2.1",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.7",
+      "family": "grok",
+      "name": "Grok 4.7",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": {
+       "in": 1.2,
+       "out": 6
+      },
+      "created": 1797040800
+     },
+     {
+      "id": "grok-4.6",
+      "family": "grok",
+      "name": "Grok 4.6",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.5",
+      "family": "grok",
+      "name": "Grok 4.5",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": {
+       "in": 2,
+       "out": 6
+      }
+     },
+     {
+      "id": "grok-imagine-image-2.0",
+      "family": "grok",
+      "name": "Grok Imagine 2.0",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "not": [
+       "grok-cli"
+      ]
+     },
+     {
+      "id": "grok-imagine-image-quality",
+      "family": "grok",
+      "name": "Grok Imagine",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "only": [
+       "grok-cli"
+      ]
+     },
+     {
+      "id": "gpt-6.4-astra",
+      "family": "gpt",
+      "name": "GPT-6.4 Astra",
+      "kind": "text",
+      "price": {
+       "in": 8,
+       "out": 40
+      },
+      "created": 1797040800,
+      "isNew": true,
+      "size": "large",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "follows": "gpt-6.3-astra"
+     },
+     {
+      "id": "gemini-nano-banana-4",
+      "family": "gemini",
+      "name": "Nano Banana 4",
+      "kind": "image",
+      "price": {
+       "in": 1.6,
+       "out": 8
+      },
+      "created": 1797040800,
+      "isNew": true,
+      "size": "large",
+      "sees": [
+       "image"
+      ],
+      "follows": "gemini-nano-banana-3"
+     },
+     {
+      "id": "gemini-5-xenon",
+      "family": "gemini",
+      "name": "Gemini 5 Xenon",
+      "kind": "text",
+      "price": {
+       "in": 3.6,
+       "out": 18
+      },
+      "created": 1797040800,
+      "isNew": true,
+      "size": "large",
+      "sees": [
+       "image"
+      ]
+     }
+    ],
+    "jobs": {
+     "code": {
+      "source": {
+       "name": "Artificial Analysis Coding Agent Index, live",
+       "url": "https://artificialanalysis.ai/"
+      },
+      "unit": "points",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.4-astra",
+        "score": 77.7,
+        "guess": true
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": 71,
+        "guess": false
+       },
+       {
+        "id": "gemini-5-xenon",
+        "score": 68.8,
+        "guess": true
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 66,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 64,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 61,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": 60,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": 50,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": true
+       }
+      ]
+     },
+     "web": {
+      "source": {
+       "name": "Design Arena website votes, live",
+       "url": "https://www.designarena.ai/"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.4-astra",
+        "score": 1461.5,
+        "guess": true
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 1430,
+        "guess": false
+       },
+       {
+        "id": "gemini-5-xenon",
+        "score": 1411.6,
+        "guess": true
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": 1400,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 1390,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 1370,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": 1350,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": 1300,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": true
+       }
+      ]
+     },
+     "think": {
+      "source": {
+       "name": "Artificial Analysis Intelligence Index, live",
+       "url": "https://artificialanalysis.ai/"
+      },
+      "unit": "points",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.4-astra",
+        "score": 68,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": 65,
+        "guess": false
+       },
+       {
+        "id": "gemini-5-xenon",
+        "score": 63,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 61,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 59,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 59,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": 57,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": 54,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": true
+       }
+      ]
+     },
+     "write": {
+      "source": {
+       "name": "Arena text votes, reported by Toolify",
+       "url": "https://www.toolify.ai/learn/best-ai-models"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.4-astra",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 1550,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "research": {
+      "source": {
+       "name": "Artificial Analysis AA-Omniscience 1.1, reported by Digital Applied",
+       "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+      },
+      "unit": "% wrong answers, lower is better",
+      "lower": true,
+      "order": [
+       {
+        "id": "gemini-4-neon",
+        "score": 6,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": 7,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.4-astra",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 22,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "social": {
+      "source": {
+       "name": "The only one with X search built in",
+       "url": "https://docs.x.ai/"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.5",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "image": {
+      "source": {
+       "name": "Artificial Analysis picture votes",
+       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-image-2.6-sunburst",
+        "score": 1266,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-flare",
+        "score": 1228,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-4",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gemini-nano-banana-3",
+        "score": 1213,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-2.1",
+        "score": 1171,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-2.0",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-quality",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "edit": {
+      "source": {
+       "name": "Arena picture editing votes, reported by Neurohive",
+       "url": "https://neurohive.io/en/news/nano-banana-3-google-image-model/"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-nano-banana-4",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gemini-nano-banana-3",
+        "score": 1498,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-sunburst",
+        "score": 1491,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-flare",
+        "score": 1443,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-2.1",
+        "score": 1416,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-2.0",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-quality",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "media": {
+      "source": {
+       "name": "Reads PDF, audio and video, up to 1 million tokens",
+       "url": "https://ai.google.dev/gemini-api/docs/models"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.4-astra",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "chat": {
+      "source": {
+       "name": "Quick and low cost for its score",
+       "url": "https://theairankings.com/best-ai-models/"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-haiku-5-5",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-3.8-flash",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6-luna",
+        "score": null,
+        "guess": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  "odd": {
+   "input": {
+    "feed": {
+     "data": [
+      null,
+      {},
+      {
+       "id": 5
+      },
+      {
+       "id": "openai/gpt-7-nova"
+      },
+      {
+       "id": "openai/gpt-7-terra",
+       "created": "1790000000",
+       "pricing": {
+        "prompt": "-1",
+        "completion": "0"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": "55.5"
+        }
+       }
+      },
+      {
+       "id": "spacexai/grok-5",
+       "created": 1797940800,
+       "pricing": {
+        "prompt": "0.000000333",
+        "completion": "0.0000012345"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 51
+        },
+        "design_arena": 0
+       }
+      },
+      {
+       "id": "anthropic/claude-opus-5.7",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "4.0000000000000003e-7",
+        "completion": "0.000002"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 66.04,
+         "coding_agent_index": 72.25,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      }
+     ]
+    }
+   },
+   "table": {
+    "checked": "2026-12-22T12:00:00.000Z",
+    "live": true,
+    "models": [
+     {
+      "id": "claude-opus-5-6",
+      "family": "claude",
+      "name": "Claude Opus 5.6",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 4,
+       "out": 20
+      }
+     },
+     {
+      "id": "claude-fable-5-2",
+      "family": "claude",
+      "name": "Claude Fable 5.2",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 8,
+       "out": 40
+      }
+     },
+     {
+      "id": "claude-sonnet-5-6",
+      "family": "claude",
+      "name": "Claude Sonnet 5.6",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "claude-haiku-5-5",
+      "family": "claude",
+      "name": "Claude Haiku 5.5",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-6.3-astra",
+      "family": "gpt",
+      "name": "GPT-6.3 Astra",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": {
+       "in": 8,
+       "out": 40
+      }
+     },
+     {
+      "id": "gpt-6.2-sol",
+      "family": "gpt",
+      "name": "GPT-6.2 Sol",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 2,
+       "out": 10
+      }
+     },
+     {
+      "id": "gpt-6-luna",
+      "family": "gpt",
+      "name": "GPT-6 Luna",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2.6-sunburst",
+      "family": "gpt",
+      "name": "GPT Image 2.6 Sunburst",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2.6-flare",
+      "family": "gpt",
+      "name": "GPT Image 2.6 Flare",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2",
+      "family": "gpt",
+      "name": "GPT Image 2",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "only": [
+       "codex"
+      ]
+     },
+     {
+      "id": "gemini-4-neon",
+      "family": "gemini",
+      "name": "Gemini 4 Neon",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": {
+       "in": 3,
+       "out": 15
+      }
+     },
+     {
+      "id": "gemini-helium",
+      "family": "gemini",
+      "name": "Gemini Helium",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-3.8-flash",
+      "family": "gemini",
+      "name": "Gemini 3.8 Flash",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-nano-banana-3",
+      "family": "gemini",
+      "name": "Nano Banana 3",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-nano-banana-2.1",
+      "family": "gemini",
+      "name": "Nano Banana 2.1",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.7",
+      "family": "grok",
+      "name": "Grok 4.7",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.6",
+      "family": "grok",
+      "name": "Grok 4.6",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.5",
+      "family": "grok",
+      "name": "Grok 4.5",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": {
+       "in": 2,
+       "out": 6
+      }
+     },
+     {
+      "id": "grok-imagine-image-2.0",
+      "family": "grok",
+      "name": "Grok Imagine 2.0",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "not": [
+       "grok-cli"
+      ]
+     },
+     {
+      "id": "grok-imagine-image-quality",
+      "family": "grok",
+      "name": "Grok Imagine",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "only": [
+       "grok-cli"
+      ]
+     },
+     {
+      "id": "gpt-7-terra",
+      "family": "gpt",
+      "name": "GPT-7 Terra",
+      "kind": "text",
+      "price": null,
+      "created": 1790000000,
+      "isNew": true,
+      "size": "medium",
+      "sees": [
+       "image"
+      ]
+     },
+     {
+      "id": "grok-5",
+      "family": "grok",
+      "name": "Grok 5",
+      "kind": "text",
+      "price": {
+       "in": 0.333,
+       "out": 1.2345
+      },
+      "created": 1797940800,
+      "isNew": true,
+      "size": "large",
+      "sees": [
+       "image"
+      ],
+      "follows": "grok-4.7"
+     },
+     {
+      "id": "claude-opus-5-7",
+      "family": "claude",
+      "name": "Claude Opus 5.7",
+      "kind": "text",
+      "price": {
+       "in": 0.4,
+       "out": 2
+      },
+      "created": 1797040800,
+      "isNew": true,
+      "size": "large",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "follows": "claude-opus-5-6"
+     }
+    ],
+    "jobs": {
+     "code": {
+      "source": {
+       "name": "FrontierCode 2.0, published by Anthropic",
+       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      "unit": "% of its fixes ready to merge",
+      "lower": false,
+      "order": [
+       {
+        "id": "claude-opus-5-7",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": 57.6,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 52.1,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": 50.2,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 46.2,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 44.1,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": 43.8,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": 37,
+        "guess": false
+       },
+       {
+        "id": "grok-5",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "web": {
+      "source": {
+       "name": "Vals web app test, reported by Digital Applied",
+       "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+      },
+      "unit": "% of apps working",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.3-astra",
+        "score": 85.2,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-7",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-5",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "think": {
+      "source": {
+       "name": "Artificial Analysis Intelligence Index, live",
+       "url": "https://artificialanalysis.ai/"
+      },
+      "unit": "points",
+      "lower": false,
+      "order": [
+       {
+        "id": "claude-opus-5-7",
+        "score": 66.04,
+        "guess": false
+       },
+       {
+        "id": "gpt-7-terra",
+        "score": 55.5,
+        "guess": false
+       },
+       {
+        "id": "grok-5",
+        "score": 51,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": true
+       }
+      ]
+     },
+     "write": {
+      "source": {
+       "name": "Arena text votes, reported by Toolify",
+       "url": "https://www.toolify.ai/learn/best-ai-models"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.3-astra",
+        "score": 1550,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-7",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-5",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "research": {
+      "source": {
+       "name": "Artificial Analysis AA-Omniscience 1.1, reported by Digital Applied",
+       "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+      },
+      "unit": "% wrong answers, lower is better",
+      "lower": true,
+      "order": [
+       {
+        "id": "gemini-4-neon",
+        "score": 6,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-7",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": 7,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 22,
+        "guess": false
+       },
+       {
+        "id": "grok-5",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "social": {
+      "source": {
+       "name": "The only one with X search built in",
+       "url": "https://docs.x.ai/"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "grok-5",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.5",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "image": {
+      "source": {
+       "name": "Artificial Analysis picture votes",
+       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-image-2.6-sunburst",
+        "score": 1266,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-flare",
+        "score": 1228,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-3",
+        "score": 1213,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-2.1",
+        "score": 1171,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-2.0",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-quality",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "edit": {
+      "source": {
+       "name": "Arena picture editing votes, reported by Neurohive",
+       "url": "https://neurohive.io/en/news/nano-banana-3-google-image-model/"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-nano-banana-3",
+        "score": 1498,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-sunburst",
+        "score": 1491,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-flare",
+        "score": 1443,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-2.1",
+        "score": 1416,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-2.0",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-quality",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "media": {
+      "source": {
+       "name": "Reads PDF, audio and video, up to 1 million tokens",
+       "url": "https://ai.google.dev/gemini-api/docs/models"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-7",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-5",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "chat": {
+      "source": {
+       "name": "Quick and low cost for its score",
+       "url": "https://theairankings.com/best-ai-models/"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-5",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-haiku-5-5",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-3.8-flash",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6-luna",
+        "score": null,
+        "guess": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  "empty": {
+   "input": {
+    "feed": {
+     "data": []
+    }
+   },
+   "table": {
+    "checked": "2026-12-22",
+    "live": false,
+    "models": [
+     {
+      "id": "claude-opus-5-6",
+      "family": "claude",
+      "name": "Claude Opus 5.6",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 4,
+       "out": 20
+      }
+     },
+     {
+      "id": "claude-fable-5-2",
+      "family": "claude",
+      "name": "Claude Fable 5.2",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 8,
+       "out": 40
+      }
+     },
+     {
+      "id": "claude-sonnet-5-6",
+      "family": "claude",
+      "name": "Claude Sonnet 5.6",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "claude-haiku-5-5",
+      "family": "claude",
+      "name": "Claude Haiku 5.5",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-6.3-astra",
+      "family": "gpt",
+      "name": "GPT-6.3 Astra",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": {
+       "in": 8,
+       "out": 40
+      }
+     },
+     {
+      "id": "gpt-6.2-sol",
+      "family": "gpt",
+      "name": "GPT-6.2 Sol",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 2,
+       "out": 10
+      }
+     },
+     {
+      "id": "gpt-6-luna",
+      "family": "gpt",
+      "name": "GPT-6 Luna",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2.6-sunburst",
+      "family": "gpt",
+      "name": "GPT Image 2.6 Sunburst",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2.6-flare",
+      "family": "gpt",
+      "name": "GPT Image 2.6 Flare",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2",
+      "family": "gpt",
+      "name": "GPT Image 2",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "only": [
+       "codex"
+      ]
+     },
+     {
+      "id": "gemini-4-neon",
+      "family": "gemini",
+      "name": "Gemini 4 Neon",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": {
+       "in": 3,
+       "out": 15
+      }
+     },
+     {
+      "id": "gemini-helium",
+      "family": "gemini",
+      "name": "Gemini Helium",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-3.8-flash",
+      "family": "gemini",
+      "name": "Gemini 3.8 Flash",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-nano-banana-3",
+      "family": "gemini",
+      "name": "Nano Banana 3",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-nano-banana-2.1",
+      "family": "gemini",
+      "name": "Nano Banana 2.1",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.7",
+      "family": "grok",
+      "name": "Grok 4.7",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.6",
+      "family": "grok",
+      "name": "Grok 4.6",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.5",
+      "family": "grok",
+      "name": "Grok 4.5",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": {
+       "in": 2,
+       "out": 6
+      }
+     },
+     {
+      "id": "grok-imagine-image-2.0",
+      "family": "grok",
+      "name": "Grok Imagine 2.0",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "not": [
+       "grok-cli"
+      ]
+     },
+     {
+      "id": "grok-imagine-image-quality",
+      "family": "grok",
+      "name": "Grok Imagine",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "only": [
+       "grok-cli"
+      ]
+     }
+    ],
+    "jobs": {
+     "code": {
+      "source": {
+       "name": "FrontierCode 2.0, published by Anthropic",
+       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      "unit": "% of its fixes ready to merge",
+      "lower": false,
+      "order": [
+       {
+        "id": "claude-opus-5-6",
+        "score": 57.6,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 52.1,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": 50.2,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 46.2,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 44.1,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": 43.8,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": 37,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "web": {
+      "source": {
+       "name": "Vals web app test, reported by Digital Applied",
+       "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+      },
+      "unit": "% of apps working",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.3-astra",
+        "score": 85.2,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "think": {
+      "source": {
+       "name": "Artificial Analysis Intelligence Index 5.1",
+       "url": "https://artificialanalysis.ai/"
+      },
+      "unit": "points",
+      "lower": false,
+      "order": [
+       {
+        "id": "claude-opus-5-6",
+        "score": 65,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": 62,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 61,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 59,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 59,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": 55,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "write": {
+      "source": {
+       "name": "Arena text votes, reported by Toolify",
+       "url": "https://www.toolify.ai/learn/best-ai-models"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.3-astra",
+        "score": 1550,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "research": {
+      "source": {
+       "name": "Artificial Analysis AA-Omniscience 1.1, reported by Digital Applied",
+       "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+      },
+      "unit": "% wrong answers, lower is better",
+      "lower": true,
+      "order": [
+       {
+        "id": "gemini-4-neon",
+        "score": 6,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": 7,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 22,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "social": {
+      "source": {
+       "name": "The only one with X search built in",
+       "url": "https://docs.x.ai/"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.5",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "image": {
+      "source": {
+       "name": "Artificial Analysis picture votes",
+       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-image-2.6-sunburst",
+        "score": 1266,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-flare",
+        "score": 1228,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-3",
+        "score": 1213,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-2.1",
+        "score": 1171,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-2.0",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-quality",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "edit": {
+      "source": {
+       "name": "Arena picture editing votes, reported by Neurohive",
+       "url": "https://neurohive.io/en/news/nano-banana-3-google-image-model/"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-nano-banana-3",
+        "score": 1498,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-sunburst",
+        "score": 1491,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-flare",
+        "score": 1443,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-2.1",
+        "score": 1416,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-2.0",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-quality",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "media": {
+      "source": {
+       "name": "Reads PDF, audio and video, up to 1 million tokens",
+       "url": "https://ai.google.dev/gemini-api/docs/models"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "chat": {
+      "source": {
+       "name": "Quick and low cost for its score",
+       "url": "https://theairankings.com/best-ai-models/"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-haiku-5-5",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-3.8-flash",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6-luna",
+        "score": null,
+        "guess": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  "votes": {
+   "input": {
+    "feed": {
+     "data": [
+      {
+       "id": "anthropic/claude-opus-5.6",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.00002"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 65,
+         "coding_agent_index": 71,
+         "coding_index": null
+        },
+        "design_arena": [
+         {
+          "arena": "models",
+          "category": "website",
+          "elo": 1400,
+          "rank": 1,
+          "win_rate": 60
+         }
+        ]
+       }
+      },
+      {
+       "id": "anthropic/claude-sonnet-5.6",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000003",
+        "completion": "0.000015"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 59,
+         "coding_agent_index": 66,
+         "coding_index": null
+        },
+        "design_arena": [
+         {
+          "arena": "models",
+          "category": "website",
+          "elo": 1370,
+          "rank": 1,
+          "win_rate": 60
+         }
+        ]
+       }
+      },
+      {
+       "id": "openai/gpt-6.3-astra",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000008",
+        "completion": "0.00004"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 61,
+         "coding_agent_index": 64,
+         "coding_index": null
+        },
+        "design_arena": [
+         {
+          "arena": "models",
+          "category": "website",
+          "elo": 1430,
+          "rank": 1,
+          "win_rate": 60
+         }
+        ]
+       }
+      },
+      {
+       "id": "openai/gpt-6.2-sol",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 57,
+         "coding_agent_index": 60,
+         "coding_index": null
+        },
+        "design_arena": [
+         {
+          "arena": "models",
+          "category": "website",
+          "elo": 1350,
+          "rank": 1,
+          "win_rate": 60
+         }
+        ]
+       }
+      },
+      {
+       "id": "google/gemini-4-neon",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000003",
+        "completion": "0.000015"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 59,
+         "coding_agent_index": 61,
+         "coding_index": null
+        },
+        "design_arena": [
+         {
+          "arena": "models",
+          "category": "website",
+          "elo": 1390,
+          "rank": 1,
+          "win_rate": 60
+         }
+        ]
+       }
+      },
+      {
+       "id": "openai/gpt-6.4-astra",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000008",
+        "completion": "0.00004"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 68,
+         "coding_agent_index": null,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      },
+      {
+       "id": "openai/gpt-6.4-astra:batch",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 68,
+         "coding_agent_index": null,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      },
+      {
+       "id": "google/gemini-nano-banana-4",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text",
+         "image"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.0000016000000000000001",
+        "completion": "0.000008"
+       }
+      },
+      {
+       "id": "openai/gpt-realtime-9",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 70,
+         "coding_agent_index": null,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      },
+      {
+       "id": "openai/gpt-oss-300b",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 66,
+         "coding_agent_index": null,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      },
+      {
+       "id": "mistralai/mistral-9",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 90,
+         "coding_agent_index": null,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      },
+      {
+       "id": "x-ai/grok-4.7",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.0000012",
+        "completion": "0.000006"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 54,
+         "coding_agent_index": 50,
+         "coding_index": null
+        },
+        "design_arena": [
+         {
+          "arena": "models",
+          "category": "website",
+          "elo": 1300,
+          "rank": 1,
+          "win_rate": 60
+         }
+        ]
+       }
+      },
+      {
+       "id": "google/gemini-5-xenon",
+       "created": 1797040800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.0000036000000000000003",
+        "completion": "0.000018"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 63,
+         "coding_agent_index": null,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      },
+      {
+       "id": "google/gemini-1.5-old",
+       "created": 1727940800,
+       "architecture": {
+        "output_modalities": [
+         "text"
+        ]
+       },
+       "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001"
+       },
+       "benchmarks": {
+        "artificial_analysis": {
+         "intelligence_index": 20,
+         "coding_agent_index": null,
+         "coding_index": null
+        },
+        "design_arena": []
+       }
+      }
+     ]
+    },
+    "aaImage": {
+     "data": [
+      {
+       "name": "Nano Banana 3",
+       "slug": "nano-banana-3",
+       "elo": 1301.4
+      },
+      {
+       "name": "GPT Image 2.6 Sunburst (max)",
+       "slug": "gpt-image-2-6-sunburst-max",
+       "elo": 1266
+      },
+      {
+       "name": "GPT Image 2.6 Sunburst (low)",
+       "slug": "x",
+       "elo": 1200
+      },
+      {
+       "name": "FLUX 9",
+       "slug": "flux-9",
+       "elo": 1400
+      }
+     ]
+    }
+   },
+   "table": {
+    "checked": "2026-12-22T12:00:00.000Z",
+    "live": true,
+    "models": [
+     {
+      "id": "claude-opus-5-6",
+      "family": "claude",
+      "name": "Claude Opus 5.6",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 4,
+       "out": 20
+      },
+      "created": 1797040800
+     },
+     {
+      "id": "claude-fable-5-2",
+      "family": "claude",
+      "name": "Claude Fable 5.2",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 8,
+       "out": 40
+      }
+     },
+     {
+      "id": "claude-sonnet-5-6",
+      "family": "claude",
+      "name": "Claude Sonnet 5.6",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 3,
+       "out": 15
+      },
+      "created": 1797040800
+     },
+     {
+      "id": "claude-haiku-5-5",
+      "family": "claude",
+      "name": "Claude Haiku 5.5",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-6.3-astra",
+      "family": "gpt",
+      "name": "GPT-6.3 Astra",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": {
+       "in": 8,
+       "out": 40
+      },
+      "created": 1797040800
+     },
+     {
+      "id": "gpt-6.2-sol",
+      "family": "gpt",
+      "name": "GPT-6.2 Sol",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 2,
+       "out": 10
+      },
+      "created": 1797040800
+     },
+     {
+      "id": "gpt-6-luna",
+      "family": "gpt",
+      "name": "GPT-6 Luna",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2.6-sunburst",
+      "family": "gpt",
+      "name": "GPT Image 2.6 Sunburst",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2.6-flare",
+      "family": "gpt",
+      "name": "GPT Image 2.6 Flare",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2",
+      "family": "gpt",
+      "name": "GPT Image 2",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "only": [
+       "codex"
+      ]
+     },
+     {
+      "id": "gemini-4-neon",
+      "family": "gemini",
+      "name": "Gemini 4 Neon",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": {
+       "in": 3,
+       "out": 15
+      },
+      "created": 1797040800
+     },
+     {
+      "id": "gemini-helium",
+      "family": "gemini",
+      "name": "Gemini Helium",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-3.8-flash",
+      "family": "gemini",
+      "name": "Gemini 3.8 Flash",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-nano-banana-3",
+      "family": "gemini",
+      "name": "Nano Banana 3",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-nano-banana-2.1",
+      "family": "gemini",
+      "name": "Nano Banana 2.1",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.7",
+      "family": "grok",
+      "name": "Grok 4.7",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": {
+       "in": 1.2,
+       "out": 6
+      },
+      "created": 1797040800
+     },
+     {
+      "id": "grok-4.6",
+      "family": "grok",
+      "name": "Grok 4.6",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.5",
+      "family": "grok",
+      "name": "Grok 4.5",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": {
+       "in": 2,
+       "out": 6
+      }
+     },
+     {
+      "id": "grok-imagine-image-2.0",
+      "family": "grok",
+      "name": "Grok Imagine 2.0",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "not": [
+       "grok-cli"
+      ]
+     },
+     {
+      "id": "grok-imagine-image-quality",
+      "family": "grok",
+      "name": "Grok Imagine",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "only": [
+       "grok-cli"
+      ]
+     },
+     {
+      "id": "gpt-6.4-astra",
+      "family": "gpt",
+      "name": "GPT-6.4 Astra",
+      "kind": "text",
+      "price": {
+       "in": 8,
+       "out": 40
+      },
+      "created": 1797040800,
+      "isNew": true,
+      "size": "large",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "follows": "gpt-6.3-astra"
+     },
+     {
+      "id": "gemini-nano-banana-4",
+      "family": "gemini",
+      "name": "Nano Banana 4",
+      "kind": "image",
+      "price": {
+       "in": 1.6,
+       "out": 8
+      },
+      "created": 1797040800,
+      "isNew": true,
+      "size": "large",
+      "sees": [
+       "image"
+      ],
+      "follows": "gemini-nano-banana-3"
+     },
+     {
+      "id": "gemini-5-xenon",
+      "family": "gemini",
+      "name": "Gemini 5 Xenon",
+      "kind": "text",
+      "price": {
+       "in": 3.6,
+       "out": 18
+      },
+      "created": 1797040800,
+      "isNew": true,
+      "size": "large",
+      "sees": [
+       "image"
+      ]
+     }
+    ],
+    "jobs": {
+     "code": {
+      "source": {
+       "name": "Artificial Analysis Coding Agent Index, live",
+       "url": "https://artificialanalysis.ai/"
+      },
+      "unit": "points",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.4-astra",
+        "score": 77.7,
+        "guess": true
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": 71,
+        "guess": false
+       },
+       {
+        "id": "gemini-5-xenon",
+        "score": 68.8,
+        "guess": true
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 66,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 64,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 61,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": 60,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": 50,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": true
+       }
+      ]
+     },
+     "web": {
+      "source": {
+       "name": "Design Arena website votes, live",
+       "url": "https://www.designarena.ai/"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.4-astra",
+        "score": 1461.5,
+        "guess": true
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 1430,
+        "guess": false
+       },
+       {
+        "id": "gemini-5-xenon",
+        "score": 1411.6,
+        "guess": true
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": 1400,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 1390,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 1370,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": 1350,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": 1300,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": true
+       }
+      ]
+     },
+     "think": {
+      "source": {
+       "name": "Artificial Analysis Intelligence Index, live",
+       "url": "https://artificialanalysis.ai/"
+      },
+      "unit": "points",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.4-astra",
+        "score": 68,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": 65,
+        "guess": false
+       },
+       {
+        "id": "gemini-5-xenon",
+        "score": 63,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 61,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 59,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 59,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": 57,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": 54,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": true
+       }
+      ]
+     },
+     "write": {
+      "source": {
+       "name": "Arena text votes, reported by Toolify",
+       "url": "https://www.toolify.ai/learn/best-ai-models"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.4-astra",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 1550,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "research": {
+      "source": {
+       "name": "Artificial Analysis AA-Omniscience 1.1, reported by Digital Applied",
+       "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+      },
+      "unit": "% wrong answers, lower is better",
+      "lower": true,
+      "order": [
+       {
+        "id": "gemini-4-neon",
+        "score": 6,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": 7,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.4-astra",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 22,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "social": {
+      "source": {
+       "name": "The only one with X search built in",
+       "url": "https://docs.x.ai/"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.5",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "image": {
+      "source": {
+       "name": "Artificial Analysis picture votes, live",
+       "url": "https://artificialanalysis.ai/"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-nano-banana-3",
+        "score": 1301,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-sunburst",
+        "score": 1266,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-flare",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gemini-nano-banana-4",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gemini-nano-banana-2.1",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gpt-image-2",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-imagine-image-2.0",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-imagine-image-quality",
+        "score": null,
+        "guess": true
+       }
+      ]
+     },
+     "edit": {
+      "source": {
+       "name": "Arena picture editing votes, reported by Neurohive",
+       "url": "https://neurohive.io/en/news/nano-banana-3-google-image-model/"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-nano-banana-4",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gemini-nano-banana-3",
+        "score": 1498,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-sunburst",
+        "score": 1491,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-flare",
+        "score": 1443,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-2.1",
+        "score": 1416,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-2.0",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-quality",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "media": {
+      "source": {
+       "name": "Reads PDF, audio and video, up to 1 million tokens",
+       "url": "https://ai.google.dev/gemini-api/docs/models"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.4-astra",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "chat": {
+      "source": {
+       "name": "Quick and low cost for its score",
+       "url": "https://theairankings.com/best-ai-models/"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-haiku-5-5",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-3.8-flash",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6-luna",
+        "score": null,
+        "guess": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  "bothVotes": {
+   "input": {
+    "aaImage": {
+     "data": [
+      {
+       "name": "Nano Banana 3",
+       "slug": "nano-banana-3",
+       "elo": 1301.4
+      },
+      {
+       "name": "GPT Image 2.6 Sunburst (max)",
+       "slug": "gpt-image-2-6-sunburst-max",
+       "elo": 1266
+      },
+      {
+       "name": "GPT Image 2.6 Sunburst (low)",
+       "slug": "x",
+       "elo": 1200
+      },
+      {
+       "name": "FLUX 9",
+       "slug": "flux-9",
+       "elo": 1400
+      }
+     ]
+    },
+    "aaEdit": {
+     "data": [
+      {
+       "name": "Nano Banana 3",
+       "slug": "nano-banana-3",
+       "elo": 1301.4
+      },
+      {
+       "name": "GPT Image 2.6 Sunburst (max)",
+       "slug": "gpt-image-2-6-sunburst-max",
+       "elo": 1266
+      },
+      {
+       "name": "GPT Image 2.6 Sunburst (low)",
+       "slug": "x",
+       "elo": 1200
+      },
+      {
+       "name": "FLUX 9",
+       "slug": "flux-9",
+       "elo": 1400
+      }
+     ]
+    }
+   },
+   "table": {
+    "checked": "2026-12-22",
+    "live": false,
+    "models": [
+     {
+      "id": "claude-opus-5-6",
+      "family": "claude",
+      "name": "Claude Opus 5.6",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 4,
+       "out": 20
+      }
+     },
+     {
+      "id": "claude-fable-5-2",
+      "family": "claude",
+      "name": "Claude Fable 5.2",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 8,
+       "out": 40
+      }
+     },
+     {
+      "id": "claude-sonnet-5-6",
+      "family": "claude",
+      "name": "Claude Sonnet 5.6",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "claude-haiku-5-5",
+      "family": "claude",
+      "name": "Claude Haiku 5.5",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-6.3-astra",
+      "family": "gpt",
+      "name": "GPT-6.3 Astra",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": {
+       "in": 8,
+       "out": 40
+      }
+     },
+     {
+      "id": "gpt-6.2-sol",
+      "family": "gpt",
+      "name": "GPT-6.2 Sol",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 2,
+       "out": 10
+      }
+     },
+     {
+      "id": "gpt-6-luna",
+      "family": "gpt",
+      "name": "GPT-6 Luna",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2.6-sunburst",
+      "family": "gpt",
+      "name": "GPT Image 2.6 Sunburst",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2.6-flare",
+      "family": "gpt",
+      "name": "GPT Image 2.6 Flare",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2",
+      "family": "gpt",
+      "name": "GPT Image 2",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "only": [
+       "codex"
+      ]
+     },
+     {
+      "id": "gemini-4-neon",
+      "family": "gemini",
+      "name": "Gemini 4 Neon",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": {
+       "in": 3,
+       "out": 15
+      }
+     },
+     {
+      "id": "gemini-helium",
+      "family": "gemini",
+      "name": "Gemini Helium",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-3.8-flash",
+      "family": "gemini",
+      "name": "Gemini 3.8 Flash",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-nano-banana-3",
+      "family": "gemini",
+      "name": "Nano Banana 3",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-nano-banana-2.1",
+      "family": "gemini",
+      "name": "Nano Banana 2.1",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.7",
+      "family": "grok",
+      "name": "Grok 4.7",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.6",
+      "family": "grok",
+      "name": "Grok 4.6",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.5",
+      "family": "grok",
+      "name": "Grok 4.5",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": {
+       "in": 2,
+       "out": 6
+      }
+     },
+     {
+      "id": "grok-imagine-image-2.0",
+      "family": "grok",
+      "name": "Grok Imagine 2.0",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "not": [
+       "grok-cli"
+      ]
+     },
+     {
+      "id": "grok-imagine-image-quality",
+      "family": "grok",
+      "name": "Grok Imagine",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "only": [
+       "grok-cli"
+      ]
+     }
+    ],
+    "jobs": {
+     "code": {
+      "source": {
+       "name": "FrontierCode 2.0, published by Anthropic",
+       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      "unit": "% of its fixes ready to merge",
+      "lower": false,
+      "order": [
+       {
+        "id": "claude-opus-5-6",
+        "score": 57.6,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 52.1,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": 50.2,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 46.2,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 44.1,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": 43.8,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": 37,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "web": {
+      "source": {
+       "name": "Vals web app test, reported by Digital Applied",
+       "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+      },
+      "unit": "% of apps working",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.3-astra",
+        "score": 85.2,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "think": {
+      "source": {
+       "name": "Artificial Analysis Intelligence Index 5.1",
+       "url": "https://artificialanalysis.ai/"
+      },
+      "unit": "points",
+      "lower": false,
+      "order": [
+       {
+        "id": "claude-opus-5-6",
+        "score": 65,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": 62,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 61,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 59,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 59,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": 55,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "write": {
+      "source": {
+       "name": "Arena text votes, reported by Toolify",
+       "url": "https://www.toolify.ai/learn/best-ai-models"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.3-astra",
+        "score": 1550,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "research": {
+      "source": {
+       "name": "Artificial Analysis AA-Omniscience 1.1, reported by Digital Applied",
+       "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+      },
+      "unit": "% wrong answers, lower is better",
+      "lower": true,
+      "order": [
+       {
+        "id": "gemini-4-neon",
+        "score": 6,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": 7,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 22,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "social": {
+      "source": {
+       "name": "The only one with X search built in",
+       "url": "https://docs.x.ai/"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.5",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "image": {
+      "source": {
+       "name": "Artificial Analysis picture votes, live",
+       "url": "https://artificialanalysis.ai/"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-nano-banana-3",
+        "score": 1301,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-sunburst",
+        "score": 1266,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-flare",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gemini-nano-banana-2.1",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gpt-image-2",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-imagine-image-2.0",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-imagine-image-quality",
+        "score": null,
+        "guess": true
+       }
+      ]
+     },
+     "edit": {
+      "source": {
+       "name": "Artificial Analysis picture editing votes, live",
+       "url": "https://artificialanalysis.ai/"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-nano-banana-3",
+        "score": 1301,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-sunburst",
+        "score": 1266,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-flare",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gemini-nano-banana-2.1",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "gpt-image-2",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-imagine-image-2.0",
+        "score": null,
+        "guess": true
+       },
+       {
+        "id": "grok-imagine-image-quality",
+        "score": null,
+        "guess": true
+       }
+      ]
+     },
+     "media": {
+      "source": {
+       "name": "Reads PDF, audio and video, up to 1 million tokens",
+       "url": "https://ai.google.dev/gemini-api/docs/models"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "chat": {
+      "source": {
+       "name": "Quick and low cost for its score",
+       "url": "https://theairankings.com/best-ai-models/"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-haiku-5-5",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-3.8-flash",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6-luna",
+        "score": null,
+        "guess": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  "fewVotes": {
+   "input": {
+    "aaImage": {
+     "data": [
+      {
+       "name": "Nano Banana 3",
+       "slug": "nano-banana-3",
+       "elo": 1301.4
+      }
+     ]
+    }
+   },
+   "table": {
+    "checked": "2026-12-22",
+    "live": false,
+    "models": [
+     {
+      "id": "claude-opus-5-6",
+      "family": "claude",
+      "name": "Claude Opus 5.6",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 4,
+       "out": 20
+      }
+     },
+     {
+      "id": "claude-fable-5-2",
+      "family": "claude",
+      "name": "Claude Fable 5.2",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 8,
+       "out": 40
+      }
+     },
+     {
+      "id": "claude-sonnet-5-6",
+      "family": "claude",
+      "name": "Claude Sonnet 5.6",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "claude-haiku-5-5",
+      "family": "claude",
+      "name": "Claude Haiku 5.5",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-6.3-astra",
+      "family": "gpt",
+      "name": "GPT-6.3 Astra",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": {
+       "in": 8,
+       "out": 40
+      }
+     },
+     {
+      "id": "gpt-6.2-sol",
+      "family": "gpt",
+      "name": "GPT-6.2 Sol",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": {
+       "in": 2,
+       "out": 10
+      }
+     },
+     {
+      "id": "gpt-6-luna",
+      "family": "gpt",
+      "name": "GPT-6 Luna",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2.6-sunburst",
+      "family": "gpt",
+      "name": "GPT Image 2.6 Sunburst",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2.6-flare",
+      "family": "gpt",
+      "name": "GPT Image 2.6 Flare",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gpt-image-2",
+      "family": "gpt",
+      "name": "GPT Image 2",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "only": [
+       "codex"
+      ]
+     },
+     {
+      "id": "gemini-4-neon",
+      "family": "gemini",
+      "name": "Gemini 4 Neon",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": {
+       "in": 3,
+       "out": 15
+      }
+     },
+     {
+      "id": "gemini-helium",
+      "family": "gemini",
+      "name": "Gemini Helium",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-3.8-flash",
+      "family": "gemini",
+      "name": "Gemini 3.8 Flash",
+      "size": "small",
+      "kind": "text",
+      "sees": [
+       "image",
+       "pdf",
+       "audio",
+       "video"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-nano-banana-3",
+      "family": "gemini",
+      "name": "Nano Banana 3",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "gemini-nano-banana-2.1",
+      "family": "gemini",
+      "name": "Nano Banana 2.1",
+      "size": "medium",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.7",
+      "family": "grok",
+      "name": "Grok 4.7",
+      "size": "large",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.6",
+      "family": "grok",
+      "name": "Grok 4.6",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": null
+     },
+     {
+      "id": "grok-4.5",
+      "family": "grok",
+      "name": "Grok 4.5",
+      "size": "medium",
+      "kind": "text",
+      "sees": [
+       "image"
+      ],
+      "price": {
+       "in": 2,
+       "out": 6
+      }
+     },
+     {
+      "id": "grok-imagine-image-2.0",
+      "family": "grok",
+      "name": "Grok Imagine 2.0",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "not": [
+       "grok-cli"
+      ]
+     },
+     {
+      "id": "grok-imagine-image-quality",
+      "family": "grok",
+      "name": "Grok Imagine",
+      "size": "large",
+      "kind": "image",
+      "sees": [
+       "image"
+      ],
+      "price": null,
+      "only": [
+       "grok-cli"
+      ]
+     }
+    ],
+    "jobs": {
+     "code": {
+      "source": {
+       "name": "FrontierCode 2.0, published by Anthropic",
+       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      "unit": "% of its fixes ready to merge",
+      "lower": false,
+      "order": [
+       {
+        "id": "claude-opus-5-6",
+        "score": 57.6,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 52.1,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": 50.2,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 46.2,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 44.1,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": 43.8,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": 37,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "web": {
+      "source": {
+       "name": "Vals web app test, reported by Digital Applied",
+       "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+      },
+      "unit": "% of apps working",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.3-astra",
+        "score": 85.2,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "think": {
+      "source": {
+       "name": "Artificial Analysis Intelligence Index 5.1",
+       "url": "https://artificialanalysis.ai/"
+      },
+      "unit": "points",
+      "lower": false,
+      "order": [
+       {
+        "id": "claude-opus-5-6",
+        "score": 65,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": 62,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 61,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": 59,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": 59,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": 55,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "write": {
+      "source": {
+       "name": "Arena text votes, reported by Toolify",
+       "url": "https://www.toolify.ai/learn/best-ai-models"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.3-astra",
+        "score": 1550,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-fable-5-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "research": {
+      "source": {
+       "name": "Artificial Analysis AA-Omniscience 1.1, reported by Digital Applied",
+       "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+      },
+      "unit": "% wrong answers, lower is better",
+      "lower": true,
+      "order": [
+       {
+        "id": "gemini-4-neon",
+        "score": 6,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": 7,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": 22,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "social": {
+      "source": {
+       "name": "The only one with X search built in",
+       "url": "https://docs.x.ai/"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.5",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "image": {
+      "source": {
+       "name": "Artificial Analysis picture votes",
+       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-image-2.6-sunburst",
+        "score": 1266,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-flare",
+        "score": 1228,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-3",
+        "score": 1213,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-2.1",
+        "score": 1171,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-2.0",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-quality",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "edit": {
+      "source": {
+       "name": "Arena picture editing votes, reported by Neurohive",
+       "url": "https://neurohive.io/en/news/nano-banana-3-google-image-model/"
+      },
+      "unit": "points in blind votes",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-nano-banana-3",
+        "score": 1498,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-sunburst",
+        "score": 1491,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2.6-flare",
+        "score": 1443,
+        "guess": false
+       },
+       {
+        "id": "gemini-nano-banana-2.1",
+        "score": 1416,
+        "guess": false
+       },
+       {
+        "id": "gpt-image-2",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-2.0",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-imagine-image-quality",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "media": {
+      "source": {
+       "name": "Reads PDF, audio and video, up to 1 million tokens",
+       "url": "https://ai.google.dev/gemini-api/docs/models"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "gemini-4-neon",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.3-astra",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-opus-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       }
+      ]
+     },
+     "chat": {
+      "source": {
+       "name": "Quick and low cost for its score",
+       "url": "https://theairankings.com/best-ai-models/"
+      },
+      "unit": "",
+      "lower": false,
+      "order": [
+       {
+        "id": "gpt-6.2-sol",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-sonnet-5-6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-helium",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.7",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "grok-4.6",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "claude-haiku-5-5",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gemini-3.8-flash",
+        "score": null,
+        "guess": false
+       },
+       {
+        "id": "gpt-6-luna",
+        "score": null,
+        "guess": false
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ "names": [
+  {
+   "id": "claude-opus-5-6",
+   "family": "claude",
+   "feed": "anthropic/claude-opus-5.6",
+   "back": "claude-opus-5-6",
+   "lineage": "claude-opus-#",
+   "version": [
+    5,
+    6
+   ],
+   "pretty": "Claude Opus 5.6"
+  },
+  {
+   "id": "claude-fable-5-2",
+   "family": "claude",
+   "feed": "anthropic/claude-fable-5.2",
+   "back": "claude-fable-5-2",
+   "lineage": "claude-fable-#",
+   "version": [
+    5,
+    2
+   ],
+   "pretty": "Claude Fable 5.2"
+  },
+  {
+   "id": "claude-sonnet-5-6",
+   "family": "claude",
+   "feed": "anthropic/claude-sonnet-5.6",
+   "back": "claude-sonnet-5-6",
+   "lineage": "claude-sonnet-#",
+   "version": [
+    5,
+    6
+   ],
+   "pretty": "Claude Sonnet 5.6"
+  },
+  {
+   "id": "claude-haiku-5-5",
+   "family": "claude",
+   "feed": "anthropic/claude-haiku-5.5",
+   "back": "claude-haiku-5-5",
+   "lineage": "claude-haiku-#",
+   "version": [
+    5,
+    5
+   ],
+   "pretty": "Claude Haiku 5.5"
+  },
+  {
+   "id": "gpt-6.3-astra",
+   "family": "gpt",
+   "feed": "openai/gpt-6.3-astra",
+   "back": "gpt-6.3-astra",
+   "lineage": "gpt-#-astra",
+   "version": [
+    6,
+    3
+   ],
+   "pretty": "GPT-6.3 Astra"
+  },
+  {
+   "id": "gpt-6.2-sol",
+   "family": "gpt",
+   "feed": "openai/gpt-6.2-sol",
+   "back": "gpt-6.2-sol",
+   "lineage": "gpt-#-sol",
+   "version": [
+    6,
+    2
+   ],
+   "pretty": "GPT-6.2 Sol"
+  },
+  {
+   "id": "gpt-6-luna",
+   "family": "gpt",
+   "feed": "openai/gpt-6-luna",
+   "back": "gpt-6-luna",
+   "lineage": "gpt-#-luna",
+   "version": [
+    6
+   ],
+   "pretty": "GPT-6 Luna"
+  },
+  {
+   "id": "gpt-image-2.6-sunburst",
+   "family": "gpt",
+   "feed": "openai/gpt-image-2.6-sunburst",
+   "back": "gpt-image-2.6-sunburst",
+   "lineage": "gpt-image-#-sunburst",
+   "version": [
+    2,
+    6
+   ],
+   "pretty": "GPT Image 2.6 Sunburst"
+  },
+  {
+   "id": "gpt-image-2.6-flare",
+   "family": "gpt",
+   "feed": "openai/gpt-image-2.6-flare",
+   "back": "gpt-image-2.6-flare",
+   "lineage": "gpt-image-#-flare",
+   "version": [
+    2,
+    6
+   ],
+   "pretty": "GPT Image 2.6 Flare"
+  },
+  {
+   "id": "gpt-image-2",
+   "family": "gpt",
+   "feed": "openai/gpt-image-2",
+   "back": "gpt-image-2",
+   "lineage": "gpt-image-#",
+   "version": [
+    2
+   ],
+   "pretty": "GPT Image 2"
+  },
+  {
+   "id": "gemini-4-neon",
+   "family": "gemini",
+   "feed": "google/gemini-4-neon",
+   "back": "gemini-4-neon",
+   "lineage": "gemini-#-neon",
+   "version": [
+    4
+   ],
+   "pretty": "Gemini 4 Neon"
+  },
+  {
+   "id": "gemini-helium",
+   "family": "gemini",
+   "feed": "google/gemini-helium",
+   "back": "gemini-helium",
+   "lineage": "gemini-helium",
+   "version": [],
+   "pretty": "Gemini Helium"
+  },
+  {
+   "id": "gemini-3.8-flash",
+   "family": "gemini",
+   "feed": "google/gemini-3.8-flash",
+   "back": "gemini-3.8-flash",
+   "lineage": "gemini-#-flash",
+   "version": [
+    3,
+    8
+   ],
+   "pretty": "Gemini 3.8 Flash"
+  },
+  {
+   "id": "gemini-nano-banana-3",
+   "family": "gemini",
+   "feed": "google/gemini-nano-banana-3",
+   "back": "gemini-nano-banana-3",
+   "lineage": "gemini-nano-banana-#",
+   "version": [
+    3
+   ],
+   "pretty": "Nano Banana 3"
+  },
+  {
+   "id": "gemini-nano-banana-2.1",
+   "family": "gemini",
+   "feed": "google/gemini-nano-banana-2.1",
+   "back": "gemini-nano-banana-2.1",
+   "lineage": "gemini-nano-banana-#",
+   "version": [
+    2,
+    1
+   ],
+   "pretty": "Nano Banana 2.1"
+  },
+  {
+   "id": "grok-4.7",
+   "family": "grok",
+   "feed": "x-ai/grok-4.7",
+   "back": "grok-4.7",
+   "lineage": "grok-#",
+   "version": [
+    4,
+    7
+   ],
+   "pretty": "Grok 4.7"
+  },
+  {
+   "id": "grok-4.6",
+   "family": "grok",
+   "feed": "x-ai/grok-4.6",
+   "back": "grok-4.6",
+   "lineage": "grok-#",
+   "version": [
+    4,
+    6
+   ],
+   "pretty": "Grok 4.6"
+  },
+  {
+   "id": "grok-4.5",
+   "family": "grok",
+   "feed": "x-ai/grok-4.5",
+   "back": "grok-4.5",
+   "lineage": "grok-#",
+   "version": [
+    4,
+    5
+   ],
+   "pretty": "Grok 4.5"
+  },
+  {
+   "id": "grok-imagine-image-2.0",
+   "family": "grok",
+   "feed": "x-ai/grok-imagine-image-2.0",
+   "back": "grok-imagine-image-2.0",
+   "lineage": "grok-imagine-image-#",
+   "version": [
+    2,
+    0
+   ],
+   "pretty": "Grok Imagine Image 2.0"
+  },
+  {
+   "id": "grok-imagine-image-quality",
+   "family": "grok",
+   "feed": "x-ai/grok-imagine-image-quality",
+   "back": "grok-imagine-image-quality",
+   "lineage": "grok-imagine-image-quality",
+   "version": [],
+   "pretty": "Grok Imagine Image Quality"
+  },
+  {
+   "id": "claude-opus-6",
+   "family": "claude",
+   "feed": "anthropic/claude-opus-6",
+   "back": "claude-opus-6",
+   "lineage": "claude-opus-#",
+   "version": [
+    6
+   ],
+   "pretty": "Claude Opus 6"
+  },
+  {
+   "id": "claude-opus-5-5",
+   "family": "claude",
+   "feed": "anthropic/claude-opus-5.5",
+   "back": "claude-opus-5-5",
+   "lineage": "claude-opus-#",
+   "version": [
+    5,
+    5
+   ],
+   "pretty": "Claude Opus 5.5"
+  },
+  {
+   "id": "gpt-6.4-astra",
+   "family": "gpt",
+   "feed": "openai/gpt-6.4-astra",
+   "back": "gpt-6.4-astra",
+   "lineage": "gpt-#-astra",
+   "version": [
+    6,
+    4
+   ],
+   "pretty": "GPT-6.4 Astra"
+  },
+  {
+   "id": "gpt-7",
+   "family": "gpt",
+   "feed": "openai/gpt-7",
+   "back": "gpt-7",
+   "lineage": "gpt-#",
+   "version": [
+    7
+   ],
+   "pretty": "GPT-7"
+  },
+  {
+   "id": "gemini-nano-banana-4",
+   "family": "gemini",
+   "feed": "google/gemini-nano-banana-4",
+   "back": "gemini-nano-banana-4",
+   "lineage": "gemini-nano-banana-#",
+   "version": [
+    4
+   ],
+   "pretty": "Nano Banana 4"
+  },
+  {
+   "id": "grok-5",
+   "family": "grok",
+   "feed": "x-ai/grok-5",
+   "back": "grok-5",
+   "lineage": "grok-#",
+   "version": [
+    5
+   ],
+   "pretty": "Grok 5"
+  },
+  {
+   "id": "nano-banana-9",
+   "family": "gemini",
+   "feed": "google/nano-banana-9",
+   "back": "nano-banana-9",
+   "lineage": "nano-banana-#",
+   "version": [
+    9
+   ],
+   "pretty": "Nano Banana 9"
+  },
+  {
+   "id": "o9-mini",
+   "family": "gpt",
+   "feed": "openai/o9-mini",
+   "back": "o9-mini",
+   "lineage": "o#-mini",
+   "version": [
+    9
+   ],
+   "pretty": "O9 Mini"
+  },
+  {
+   "id": "claude-3-5-haiku-20241022",
+   "family": "claude",
+   "feed": "anthropic/claude-3-5-haiku-20241022",
+   "back": "claude-3-5-haiku-20241022",
+   "lineage": "claude-#-haiku-#",
+   "version": [
+    3,
+    5,
+    20241022
+   ],
+   "pretty": "Claude 3 5.haiku.20241022"
+  },
+  {
+   "id": "gpt-image-3-flare-max",
+   "family": "gpt",
+   "feed": "openai/gpt-image-3-flare-max",
+   "back": "gpt-image-3-flare-max",
+   "lineage": "gpt-image-#-flare-max",
+   "version": [
+    3
+   ],
+   "pretty": "GPT Image 3 Flare Max"
+  }
+ ],
+ "newer": [
+  [
+   "claude-opus-5-6",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "claude-opus-5-6",
+   "claude-fable-5-2",
+   true
+  ],
+  [
+   "claude-opus-5-6",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "claude-opus-5-6",
+   "claude-haiku-5-5",
+   true
+  ],
+  [
+   "claude-opus-5-6",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "claude-opus-5-6",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "claude-opus-5-6",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "claude-opus-5-6",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "claude-fable-5-2",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "claude-fable-5-2",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "claude-fable-5-2",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "claude-fable-5-2",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "claude-fable-5-2",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "claude-fable-5-2",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "claude-fable-5-2",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "claude-fable-5-2",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "claude-sonnet-5-6",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "claude-sonnet-5-6",
+   "claude-fable-5-2",
+   true
+  ],
+  [
+   "claude-sonnet-5-6",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "claude-sonnet-5-6",
+   "claude-haiku-5-5",
+   true
+  ],
+  [
+   "claude-sonnet-5-6",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "claude-sonnet-5-6",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "claude-sonnet-5-6",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "claude-sonnet-5-6",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "claude-haiku-5-5",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "claude-haiku-5-5",
+   "claude-fable-5-2",
+   true
+  ],
+  [
+   "claude-haiku-5-5",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "claude-haiku-5-5",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "claude-haiku-5-5",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "claude-haiku-5-5",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "claude-haiku-5-5",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "claude-haiku-5-5",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "gpt-6.3-astra",
+   "claude-opus-5-6",
+   true
+  ],
+  [
+   "gpt-6.3-astra",
+   "claude-fable-5-2",
+   true
+  ],
+  [
+   "gpt-6.3-astra",
+   "claude-sonnet-5-6",
+   true
+  ],
+  [
+   "gpt-6.3-astra",
+   "claude-haiku-5-5",
+   true
+  ],
+  [
+   "gpt-6.3-astra",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "gpt-6.3-astra",
+   "gpt-6.2-sol",
+   true
+  ],
+  [
+   "gpt-6.3-astra",
+   "gpt-6-luna",
+   true
+  ],
+  [
+   "gpt-6.3-astra",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "gpt-6.2-sol",
+   "claude-opus-5-6",
+   true
+  ],
+  [
+   "gpt-6.2-sol",
+   "claude-fable-5-2",
+   true
+  ],
+  [
+   "gpt-6.2-sol",
+   "claude-sonnet-5-6",
+   true
+  ],
+  [
+   "gpt-6.2-sol",
+   "claude-haiku-5-5",
+   true
+  ],
+  [
+   "gpt-6.2-sol",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "gpt-6.2-sol",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "gpt-6.2-sol",
+   "gpt-6-luna",
+   true
+  ],
+  [
+   "gpt-6.2-sol",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "gpt-6-luna",
+   "claude-opus-5-6",
+   true
+  ],
+  [
+   "gpt-6-luna",
+   "claude-fable-5-2",
+   true
+  ],
+  [
+   "gpt-6-luna",
+   "claude-sonnet-5-6",
+   true
+  ],
+  [
+   "gpt-6-luna",
+   "claude-haiku-5-5",
+   true
+  ],
+  [
+   "gpt-6-luna",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "gpt-6-luna",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "gpt-6-luna",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "gpt-6-luna",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "gpt-image-2.6-sunburst",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "gpt-image-2.6-sunburst",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "gpt-image-2.6-sunburst",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "gpt-image-2.6-sunburst",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "gpt-image-2.6-sunburst",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "gpt-image-2.6-sunburst",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "gpt-image-2.6-sunburst",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "gpt-image-2.6-sunburst",
+   "gpt-image-2.6-sunburst",
+   false
+  ],
+  [
+   "gpt-image-2.6-flare",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "gpt-image-2.6-flare",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "gpt-image-2.6-flare",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "gpt-image-2.6-flare",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "gpt-image-2.6-flare",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "gpt-image-2.6-flare",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "gpt-image-2.6-flare",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "gpt-image-2.6-flare",
+   "gpt-image-2.6-sunburst",
+   false
+  ],
+  [
+   "gpt-image-2",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "gpt-image-2",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "gpt-image-2",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "gpt-image-2",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "gpt-image-2",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "gpt-image-2",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "gpt-image-2",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "gpt-image-2",
+   "gpt-image-2.6-sunburst",
+   false
+  ],
+  [
+   "gemini-4-neon",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "gemini-4-neon",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "gemini-4-neon",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "gemini-4-neon",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "gemini-4-neon",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "gemini-4-neon",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "gemini-4-neon",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "gemini-4-neon",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "gemini-helium",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "gemini-helium",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "gemini-helium",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "gemini-helium",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "gemini-helium",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "gemini-helium",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "gemini-helium",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "gemini-helium",
+   "gpt-image-2.6-sunburst",
+   false
+  ],
+  [
+   "gemini-3.8-flash",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "gemini-3.8-flash",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "gemini-3.8-flash",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "gemini-3.8-flash",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "gemini-3.8-flash",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "gemini-3.8-flash",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "gemini-3.8-flash",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "gemini-3.8-flash",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "gemini-nano-banana-3",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "gemini-nano-banana-3",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "gemini-nano-banana-3",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "gemini-nano-banana-3",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "gemini-nano-banana-3",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "gemini-nano-banana-3",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "gemini-nano-banana-3",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "gemini-nano-banana-3",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "gemini-nano-banana-2.1",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "gemini-nano-banana-2.1",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "gemini-nano-banana-2.1",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "gemini-nano-banana-2.1",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "gemini-nano-banana-2.1",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "gemini-nano-banana-2.1",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "gemini-nano-banana-2.1",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "gemini-nano-banana-2.1",
+   "gpt-image-2.6-sunburst",
+   false
+  ],
+  [
+   "grok-4.7",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "grok-4.7",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "grok-4.7",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "grok-4.7",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "grok-4.7",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "grok-4.7",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "grok-4.7",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "grok-4.7",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "grok-4.6",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "grok-4.6",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "grok-4.6",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "grok-4.6",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "grok-4.6",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "grok-4.6",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "grok-4.6",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "grok-4.6",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "grok-4.5",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "grok-4.5",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "grok-4.5",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "grok-4.5",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "grok-4.5",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "grok-4.5",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "grok-4.5",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "grok-4.5",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "grok-imagine-image-2.0",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "grok-imagine-image-2.0",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "grok-imagine-image-2.0",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "grok-imagine-image-2.0",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "grok-imagine-image-2.0",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "grok-imagine-image-2.0",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "grok-imagine-image-2.0",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "grok-imagine-image-2.0",
+   "gpt-image-2.6-sunburst",
+   false
+  ],
+  [
+   "grok-imagine-image-quality",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "grok-imagine-image-quality",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "grok-imagine-image-quality",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "grok-imagine-image-quality",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "grok-imagine-image-quality",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "grok-imagine-image-quality",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "grok-imagine-image-quality",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "grok-imagine-image-quality",
+   "gpt-image-2.6-sunburst",
+   false
+  ],
+  [
+   "claude-opus-6",
+   "claude-opus-5-6",
+   true
+  ],
+  [
+   "claude-opus-6",
+   "claude-fable-5-2",
+   true
+  ],
+  [
+   "claude-opus-6",
+   "claude-sonnet-5-6",
+   true
+  ],
+  [
+   "claude-opus-6",
+   "claude-haiku-5-5",
+   true
+  ],
+  [
+   "claude-opus-6",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "claude-opus-6",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "claude-opus-6",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "claude-opus-6",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "claude-opus-5-5",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "claude-opus-5-5",
+   "claude-fable-5-2",
+   true
+  ],
+  [
+   "claude-opus-5-5",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "claude-opus-5-5",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "claude-opus-5-5",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "claude-opus-5-5",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "claude-opus-5-5",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "claude-opus-5-5",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "gpt-6.4-astra",
+   "claude-opus-5-6",
+   true
+  ],
+  [
+   "gpt-6.4-astra",
+   "claude-fable-5-2",
+   true
+  ],
+  [
+   "gpt-6.4-astra",
+   "claude-sonnet-5-6",
+   true
+  ],
+  [
+   "gpt-6.4-astra",
+   "claude-haiku-5-5",
+   true
+  ],
+  [
+   "gpt-6.4-astra",
+   "gpt-6.3-astra",
+   true
+  ],
+  [
+   "gpt-6.4-astra",
+   "gpt-6.2-sol",
+   true
+  ],
+  [
+   "gpt-6.4-astra",
+   "gpt-6-luna",
+   true
+  ],
+  [
+   "gpt-6.4-astra",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "gpt-7",
+   "claude-opus-5-6",
+   true
+  ],
+  [
+   "gpt-7",
+   "claude-fable-5-2",
+   true
+  ],
+  [
+   "gpt-7",
+   "claude-sonnet-5-6",
+   true
+  ],
+  [
+   "gpt-7",
+   "claude-haiku-5-5",
+   true
+  ],
+  [
+   "gpt-7",
+   "gpt-6.3-astra",
+   true
+  ],
+  [
+   "gpt-7",
+   "gpt-6.2-sol",
+   true
+  ],
+  [
+   "gpt-7",
+   "gpt-6-luna",
+   true
+  ],
+  [
+   "gpt-7",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "gemini-nano-banana-4",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "gemini-nano-banana-4",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "gemini-nano-banana-4",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "gemini-nano-banana-4",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "gemini-nano-banana-4",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "gemini-nano-banana-4",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "gemini-nano-banana-4",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "gemini-nano-banana-4",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "grok-5",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "grok-5",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "grok-5",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "grok-5",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "grok-5",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "grok-5",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "grok-5",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "grok-5",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "nano-banana-9",
+   "claude-opus-5-6",
+   true
+  ],
+  [
+   "nano-banana-9",
+   "claude-fable-5-2",
+   true
+  ],
+  [
+   "nano-banana-9",
+   "claude-sonnet-5-6",
+   true
+  ],
+  [
+   "nano-banana-9",
+   "claude-haiku-5-5",
+   true
+  ],
+  [
+   "nano-banana-9",
+   "gpt-6.3-astra",
+   true
+  ],
+  [
+   "nano-banana-9",
+   "gpt-6.2-sol",
+   true
+  ],
+  [
+   "nano-banana-9",
+   "gpt-6-luna",
+   true
+  ],
+  [
+   "nano-banana-9",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "o9-mini",
+   "claude-opus-5-6",
+   true
+  ],
+  [
+   "o9-mini",
+   "claude-fable-5-2",
+   true
+  ],
+  [
+   "o9-mini",
+   "claude-sonnet-5-6",
+   true
+  ],
+  [
+   "o9-mini",
+   "claude-haiku-5-5",
+   true
+  ],
+  [
+   "o9-mini",
+   "gpt-6.3-astra",
+   true
+  ],
+  [
+   "o9-mini",
+   "gpt-6.2-sol",
+   true
+  ],
+  [
+   "o9-mini",
+   "gpt-6-luna",
+   true
+  ],
+  [
+   "o9-mini",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "claude-3-5-haiku-20241022",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "claude-3-5-haiku-20241022",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "claude-3-5-haiku-20241022",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "claude-3-5-haiku-20241022",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "claude-3-5-haiku-20241022",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "claude-3-5-haiku-20241022",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "claude-3-5-haiku-20241022",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "claude-3-5-haiku-20241022",
+   "gpt-image-2.6-sunburst",
+   true
+  ],
+  [
+   "gpt-image-3-flare-max",
+   "claude-opus-5-6",
+   false
+  ],
+  [
+   "gpt-image-3-flare-max",
+   "claude-fable-5-2",
+   false
+  ],
+  [
+   "gpt-image-3-flare-max",
+   "claude-sonnet-5-6",
+   false
+  ],
+  [
+   "gpt-image-3-flare-max",
+   "claude-haiku-5-5",
+   false
+  ],
+  [
+   "gpt-image-3-flare-max",
+   "gpt-6.3-astra",
+   false
+  ],
+  [
+   "gpt-image-3-flare-max",
+   "gpt-6.2-sol",
+   false
+  ],
+  [
+   "gpt-image-3-flare-max",
+   "gpt-6-luna",
+   false
+  ],
+  [
+   "gpt-image-3-flare-max",
+   "gpt-image-2.6-sunburst",
+   true
+  ]
+ ],
+ "pictures": [
+  [
+   "GPT Image 2.6 Sunburst (max)",
+   "gpt-image-2.6-sunburst"
+  ],
+  [
+   "nano banana 3",
+   "gemini-nano-banana-3"
+  ],
+  [
+   "Grok Imagine 2.0",
+   "grok-imagine-image-2.0"
+  ],
+  [
+   "gpt-image-2",
+   null
+  ],
+  [
+   "FLUX 9",
+   null
+  ],
+  [
+   "Gemini Nano Banana 2.1 fast",
+   "gemini-nano-banana-2.1"
+  ],
+  [
+   "",
+   null
+  ]
+ ]
+}

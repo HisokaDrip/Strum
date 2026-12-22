@@ -1,0 +1,8 @@
+/target/
+/dist/
+*.exe
+*.log
+*.tmp
+node_modules/
+# An older copy of the app that sits in this folder
+/Strum/

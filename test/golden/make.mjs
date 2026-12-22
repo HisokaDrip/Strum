@@ -1,7 +1,7 @@
 // Records what the JavaScript engine answers today, so that the Rust version can be held to the same results.
 // Run: node test/golden/make.mjs     It only calls pure functions: no network, no programs, no saved data.
 
-import { writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -150,6 +150,13 @@ const ARGS = ['plain', 'a b', '', 'C:\\Program Files\\x', 'C:\\dir\\', 'say "hi"
 save('wire', {
   http: HTTP.map(([status, body]) => { const e = httpError(status, body, 'Acme'); return { status, body, kind: e.kind, message: e.message }; }), cli: CLI.map((text) => { const e = cliError('Tool', text, 'tool login'); return { text, kind: e.kind, message: e.message }; }), streams, args: ARGS.map((a) => [a, quoteForCmd(a)]),
 });
+
+/* ---------- The planner patterns themselves ---------- */
+
+const source = readFileSync(path.join(HERE, "../../app/engine/plan.js"), "utf8");
+const rules = new Function(`${source.slice(source.indexOf("const PIC"), source.indexOf("const KIND"))}; return rules;`)();
+const cut = new Function(`return ${source.match(/const re = (\/.+\/gi);/)[1]}`)();
+save("rules", { rules: rules.map(([job, weight, re]) => [job, weight, re.source, re.flags]), cut: cut.source });
 
 const unique = new Set(PROMPTS.map((p) => p[0])).size;
 console.log(`${PROMPTS.length} requests (${unique} different), ${Object.keys(WORLDS).length * WAYS.length * 2} router tables, ${DOCS.length * 2} replies with files, ${REPLIES.length} planner replies saved.`);

@@ -1,0 +1,2 @@
+# Keep every file exactly as it is. The tests compare the files byte by byte.
+* -text

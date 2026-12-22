@@ -14,5 +14,7 @@ pub mod providers;
 pub mod rankings;
 pub mod router;
 pub mod runstate;
+pub mod server;
 pub mod settings;
 pub mod web;
+pub mod window;

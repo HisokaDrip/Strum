@@ -9,7 +9,7 @@ use std::process::{Command, Stdio};
 use std::sync::Arc;
 use std::time::{Duration, Instant};
 
-use common::{Mock, TempDir};
+use common::{Mock, TempDir, compare, is_a_tie, plain};
 use futures_util::StreamExt;
 use serde_json::{Map, Value, json};
 use strum::engine::{Engine, Line, Place, Redo, Request, Upload};
@@ -108,41 +108,11 @@ fn sorted(v: &Value) -> Value {
         other => other.clone(),
     }
 }
-/// Times and random names cannot be the same, so both sides get plain ones.
-fn plain(v: &Value, ids: &[Place], today: bool) -> Value {
-    const TIMES: [&str; 5] = ["startedAt", "endedAt", "createdAt", "updatedAt", "at"];
-    match v {
-        Value::Object(o) => Value::Object(o.iter().map(|(k, v)| (k.clone(), if TIMES.contains(&k.as_str()) && v.is_number() { json!(1) } else { plain(v, ids, today) })).collect()),
-        Value::Array(a) => Value::Array(a.iter().map(|v| plain(v, ids, today)).collect()),
-        Value::String(s) => {
-            let mut s = s.clone();
-            for (i, at) in ids.iter().enumerate() {
-                s = s.replace(&at.session_id, &format!("SESSION{i}")).replace(&at.run_id, &format!("RUN{i}"));
-            }
-            json!(if today { re!(r"Today is [^.]*\.").replace_all(&s, "Today is DATE.") } else { s })
-        }
-        other => other.clone(),
-    }
+/// Random names cannot be the same, so both sides get plain ones.
+fn unnamed(s: &str, ids: &[Place]) -> String {
+    let named = |s: String, (i, at): (usize, &Place)| s.replace(&at.session_id, &format!("SESSION{i}")).replace(&at.run_id, &format!("RUN{i}"));
+    ids.iter().enumerate().fold(s.to_string(), named)
 }
-/// Every place where two results differ.
-fn compare(path: &str, js: &Value, rust: &Value, out: &mut Vec<String>) {
-    match (js, rust) {
-        (Value::Object(a), Value::Object(b)) => {
-            for k in a.keys().chain(b.keys().filter(|k| !a.contains_key(*k))) {
-                compare(&format!("{path}/{k}"), a.get(k).unwrap_or(&Value::Null), b.get(k).unwrap_or(&Value::Null), out);
-            }
-        }
-        (Value::Array(a), Value::Array(b)) if a.len() == b.len() => a.iter().zip(b).enumerate().for_each(|(i, (a, b))| compare(&format!("{path}/{i}"), a, b, out)),
-        _ if js == rust => {}
-        _ => out.push(format!("{path}\n   js:   {js}\n   rust: {rust}")),
-    }
-}
-/// When two parts save the same file at the same moment, either may be the last one. Both versions do that.
-fn is_a_tie(difference: &str, run: &Value) -> bool {
-    let Some(file) = re!(r"/session/files/(.+)/(by|family|size)\n").group(difference, 1) else { return false };
-    run["parts"].as_array().unwrap().iter().filter(|p| p["files"].as_array().unwrap().contains(&json!(file))).count() > 1
-}
-
 async fn replay(scene: &Value) -> Vec<String> {
     let vars: Vec<(&str, &str)> = scene["vars"].as_object().unwrap().iter().map(|(k, v)| (k.as_str(), v.as_str().unwrap())).collect();
     let mut t = setup_with(&vars, scene["settings"].clone(), 0).await;
@@ -172,7 +142,7 @@ async fn replay(scene: &Value) -> Vec<String> {
             .filter(|(_, f)| re!(r"^text|javascript|svg").test(f["mime"].as_str().unwrap()))
             .map(|(name, _)| (name.clone(), json!(t.engine.host.read_text(&s.id, name).unwrap())))
             .collect();
-        let known = |c: &Value| plain(&json!({ "who": c["who"], "path": c["path"], "model": c["model"], "body": c["body"] }), &[], true);
+        let known = |c: &Value| plain(&json!({ "who": c["who"], "path": c["path"], "model": c["model"], "body": c["body"] }), &|s| re!(r"Today is [^.]*\.").replace_all(s, "Today is DATE."));
         let sort = |calls: Vec<Value>| {
             let mut all: Vec<Value> = calls.iter().map(sorted).collect();
             all.sort_by_key(Value::to_string);
@@ -182,7 +152,7 @@ async fn replay(scene: &Value) -> Vec<String> {
         let folder = std::fs::read_dir(t.engine.host.folder_for(&s.id, &s.title, s.created_at, "")).into_iter().flatten();
         let mut folder: Vec<String> = folder.map(|f| f.unwrap().file_name().into_string().unwrap()).collect();
         folder.sort();
-        let got = json!({ "session": plain(&json!(s), &ids, false), "texts": texts, "calls": calls, "folder": folder });
+        let got = json!({ "session": plain(&json!(s), &|s| unnamed(s, &ids)), "texts": texts, "calls": calls, "folder": folder });
         let mut want = want.clone();
         want["calls"] = sort(want["calls"].as_array().unwrap().clone());
         let mut found = vec![];

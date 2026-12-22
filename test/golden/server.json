@@ -1,0 +1,5404 @@
+{
+ "start": {
+  "prompt": "Fix my countdown script, paint a poster for it, and write the invite message. Put it all on one page.",
+  "attachments": [
+   {
+    "name": "drawing.svg",
+    "mime": "image/svg+xml",
+    "base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciLz4="
+   },
+   {
+    "name": "two words.csv",
+    "mime": "text/csv",
+    "base64": "YSxiCg=="
+   },
+   {
+    "name": "paper.pdf",
+    "mime": "application/pdf",
+    "base64": "JVBERg=="
+   }
+  ]
+ },
+ "answers": [
+  {
+   "request": {
+    "method": "GET",
+    "path": "/",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 62,
+   "sha256": "0914d4e0f12993c69f57d1fe07786a62d682c698e6f6fab3dd595ecc6d9cb321"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/?t=wrong",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 48,
+   "sha256": "d8f96dea21741819ea21a9f586ac9f74c1c36b934ab7073818fbd0029736bb2d"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/?t=",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 48,
+   "sha256": "d8f96dea21741819ea21a9f586ac9f74c1c36b934ab7073818fbd0029736bb2d"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/?t=TOKEN",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 302,
+   "headers": {
+    "location": "/",
+    "set-cookie": "strum_PORT=TOKEN; HttpOnly; SameSite=Strict; Path=/"
+   },
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/?t=TOKEN&x=1",
+    "headers": {}
+   },
+   "status": 302,
+   "headers": {
+    "location": "/",
+    "set-cookie": "strum_PORT=TOKEN; HttpOnly; SameSite=Strict; Path=/"
+   },
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/api/state",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 62,
+   "sha256": "0914d4e0f12993c69f57d1fe07786a62d682c698e6f6fab3dd595ecc6d9cb321"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/ui/app.js",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 62,
+   "sha256": "0914d4e0f12993c69f57d1fe07786a62d682c698e6f6fab3dd595ecc6d9cb321"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/",
+    "headers": {
+     "cookie": "strum_PORT=wrong"
+    },
+    "cookie": false
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 62,
+   "sha256": "0914d4e0f12993c69f57d1fe07786a62d682c698e6f6fab3dd595ecc6d9cb321"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/",
+    "headers": {
+     "cookie": "a=b; strum_PORT=TOKEN; c=d"
+    },
+    "cookie": false
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 1913,
+   "sha256": "41f043d2e2d18bb6803ba9354a8a09c9e85476fd9888caaf17e73a09e564d40a"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/",
+    "headers": {
+     "cookie": "strum_1=TOKEN"
+    },
+    "cookie": false
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 62,
+   "sha256": "0914d4e0f12993c69f57d1fe07786a62d682c698e6f6fab3dd595ecc6d9cb321"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/",
+    "headers": {
+     "host": "evil.example"
+    }
+   },
+   "status": 421,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 14,
+   "sha256": "3bb6f2853610b65a9f6f817ca6b4c9638deaf0f67436762c033f972e84b2e083"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/",
+    "headers": {
+     "host": "127.0.0.1"
+    }
+   },
+   "status": 421,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 14,
+   "sha256": "3bb6f2853610b65a9f6f817ca6b4c9638deaf0f67436762c033f972e84b2e083"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/",
+    "headers": {
+     "host": "localhost:PORT"
+    }
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 1913,
+   "sha256": "41f043d2e2d18bb6803ba9354a8a09c9e85476fd9888caaf17e73a09e564d40a"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/api/state",
+    "headers": {
+     "origin": "https://evil.example"
+    }
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 14,
+   "sha256": "2fbb7b31be51d41f241bff75fb3c652db92ef5f690a58bb3eb09ac14299744b7"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/icon.svg",
+    "headers": {
+     "origin": "http://HOST"
+    }
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "image/svg+xml",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 532,
+   "sha256": "910391eb08493e40ec1118a631a91944e1a091d580f249cff0c2ec2298936fc4"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/icon.svg",
+    "headers": {
+     "origin": "null"
+    }
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 14,
+   "sha256": "2fbb7b31be51d41f241bff75fb3c652db92ef5f690a58bb3eb09ac14299744b7"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/icon.svg",
+    "headers": {
+     "origin": "https://HOST"
+    }
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 14,
+   "sha256": "2fbb7b31be51d41f241bff75fb3c652db92ef5f690a58bb3eb09ac14299744b7"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/icon.svg",
+    "headers": {
+     "sec-fetch-site": "cross-site"
+    }
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 14,
+   "sha256": "2fbb7b31be51d41f241bff75fb3c652db92ef5f690a58bb3eb09ac14299744b7"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/icon.svg",
+    "headers": {
+     "sec-fetch-site": "same-site"
+    }
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 14,
+   "sha256": "2fbb7b31be51d41f241bff75fb3c652db92ef5f690a58bb3eb09ac14299744b7"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/icon.svg",
+    "headers": {
+     "sec-fetch-site": "same-origin"
+    }
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "image/svg+xml",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 532,
+   "sha256": "910391eb08493e40ec1118a631a91944e1a091d580f249cff0c2ec2298936fc4"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/icon.svg",
+    "headers": {
+     "sec-fetch-site": "none"
+    }
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "image/svg+xml",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 532,
+   "sha256": "910391eb08493e40ec1118a631a91944e1a091d580f249cff0c2ec2298936fc4"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/?t=TOKEN",
+    "headers": {
+     "host": "evil.example"
+    }
+   },
+   "status": 421,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 14,
+   "sha256": "3bb6f2853610b65a9f6f817ca6b4c9638deaf0f67436762c033f972e84b2e083"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PASS/ID/index.html",
+    "headers": {
+     "host": "evil.example"
+    },
+    "cookie": false
+   },
+   "status": 421,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 14,
+   "sha256": "3bb6f2853610b65a9f6f817ca6b4c9638deaf0f67436762c033f972e84b2e083"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 1913,
+   "sha256": "41f043d2e2d18bb6803ba9354a8a09c9e85476fd9888caaf17e73a09e564d40a"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/index.html",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 1913,
+   "sha256": "41f043d2e2d18bb6803ba9354a8a09c9e85476fd9888caaf17e73a09e564d40a"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/ui/app.js",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/javascript; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 6801,
+   "sha256": "47fab50db968040c68b405147f1b93d0100b240c2921ab3ee7dcfb0128dea993"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/css/app.css",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/css; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 31485,
+   "sha256": "96d49c7554b2909f0a5419b4cb24978f113d60e1c43d37496eb782e4f6b173cb"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/engine/catalog.js",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/javascript; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 2442,
+   "sha256": "c97b79e6452ed7b0eb27c9eba16e8a03b7e2caaa7e2284bb90a07e8f357a26aa"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/engine/catalog.json",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 10610,
+   "sha256": "3dca7b03e040810ccf0d5c9fc4e2ecd5ff59ecc11d3387f981590b10b1ab4014"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/engine/plan.js",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/javascript; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 15630,
+   "sha256": "28990c95f72b970d3fd2cc62d0950e55057725e1150f7a5653a52f2dfadd8c21"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/hosts/remote.js",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/javascript; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 2108,
+   "sha256": "a2ed0d880b24f3f8ea12aed3d9c5979f7868998a33183ddbbe8b2d03ed07dae0"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/fonts/next.woff2",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "font/woff2",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "max-age=31536000"
+   },
+   "size": 33996,
+   "sha256": "18b2a1a39a2fa298b0ba5390aca68462669826c90925656f1c1f6796e0e1bbaf"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/fonts/LICENSE.txt",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/octet-stream",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 4599,
+   "sha256": "474a034e99845062f661855caaa505880d0e9009deddc2727a92795eab374955"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/icon.svg",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "image/svg+xml",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 532,
+   "sha256": "910391eb08493e40ec1118a631a91944e1a091d580f249cff0c2ec2298936fc4"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/app.webmanifest",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/manifest+json; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 219,
+   "sha256": "2cf4058cb96a491078cd9afe689deb496aef8de5c0d5c3d65637b942af9d8fb5"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/sample/play.js",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/javascript; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 4778,
+   "sha256": "0b92347088fe1a91e043a0354c3cc71f04a57ef571f6b0f8a6f8fe6a0b137dad"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/vendor/ui.js",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/javascript; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 23867,
+   "sha256": "2733a72d0c6461196866e3b10e6621463f674114398b716237773339e7f3b43f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/nothere",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/ui",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/ui/",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/index.html/",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 1913,
+   "sha256": "41f043d2e2d18bb6803ba9354a8a09c9e85476fd9888caaf17e73a09e564d40a"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/INDEX.HTML.x",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/%69ndex.html",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 1913,
+   "sha256": "41f043d2e2d18bb6803ba9354a8a09c9e85476fd9888caaf17e73a09e564d40a"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/index.html?x=1",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 1913,
+   "sha256": "41f043d2e2d18bb6803ba9354a8a09c9e85476fd9888caaf17e73a09e564d40a"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/icon.svg%00",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/..%5c..%5cpackage.json",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/../package.json",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/%2e%2e/package.json",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/..%2f..%2fetc/passwd",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/engine/../../server/server.mjs",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/C:/Windows/win.ini",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "//evil.example/x",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "HEAD",
+    "path": "/",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; frame-src 'self'; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "cache-control": "no-cache"
+   },
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "request": {
+    "method": "PUT",
+    "path": "/",
+    "headers": {}
+   },
+   "status": 405,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 3,
+   "sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f"
+  },
+  {
+   "request": {
+    "method": "DELETE",
+    "path": "/api/state",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "No such command."
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/sample/result/index.html",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "sandbox allow-scripts allow-forms allow-modals allow-popups",
+    "cache-control": "no-cache",
+    "access-control-allow-origin": "*"
+   },
+   "size": 3227,
+   "sha256": "8c950038b69d1e4ba7a656ca6541e5f232ac9b05115403f2b8c285bed0850021"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/sample/result/countdown.js",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/javascript; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "sandbox allow-scripts allow-forms allow-modals allow-popups",
+    "cache-control": "no-cache",
+    "access-control-allow-origin": "*"
+   },
+   "size": 746,
+   "sha256": "1235fb93aec303ea1d83694084db6a025b82ec25de959f0a5dfdeb3498860cf1"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/sample/result/poster.webp",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "image/webp",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "sandbox allow-scripts allow-forms allow-modals allow-popups",
+    "cache-control": "no-cache",
+    "access-control-allow-origin": "*"
+   },
+   "size": 128318,
+   "sha256": "b0d40eb1edd286f27040aa225b3c064d2785102f9ad80d6e2b9dfd634c48d9e8"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/sample/result/nothere",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/sample/result/",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/sample/result/..%2fplay.js",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/sample/result/../script.js",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 62,
+   "sha256": "0914d4e0f12993c69f57d1fe07786a62d682c698e6f6fab3dd595ecc6d9cb321"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PASS/ID/index.html",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "sandbox allow-scripts allow-forms allow-modals allow-popups allow-pointer-lock",
+    "cache-control": "no-store",
+    "access-control-allow-origin": "*"
+   },
+   "size": 164,
+   "sha256": "71327ef156e0a4ee478655a5ba69610b83acd0f004f96f84d0d3a14d22de8170"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PASS/ID/",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "sandbox allow-scripts allow-forms allow-modals allow-popups allow-pointer-lock",
+    "cache-control": "no-store",
+    "access-control-allow-origin": "*"
+   },
+   "size": 164,
+   "sha256": "71327ef156e0a4ee478655a5ba69610b83acd0f004f96f84d0d3a14d22de8170"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PASS/ID",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "sandbox allow-scripts allow-forms allow-modals allow-popups allow-pointer-lock",
+    "cache-control": "no-store",
+    "access-control-allow-origin": "*"
+   },
+   "size": 164,
+   "sha256": "71327ef156e0a4ee478655a5ba69610b83acd0f004f96f84d0d3a14d22de8170"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PASS/ID/countdown.js",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/javascript; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "sandbox allow-scripts allow-forms allow-modals allow-popups allow-pointer-lock",
+    "cache-control": "no-store",
+    "access-control-allow-origin": "*"
+   },
+   "size": 44,
+   "sha256": "138fd63aeb5c63d2225c9afa9c3779390376e4f905970e270b887b5fed030afb"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PASS/ID/poster.png",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "image/png",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "sandbox allow-scripts allow-forms allow-modals allow-popups allow-pointer-lock",
+    "cache-control": "no-store",
+    "access-control-allow-origin": "*"
+   },
+   "size": 239,
+   "sha256": "36bda7c0a4255742a6e16e9d5955270cf19977d057c6af31f59e91b2398b5aa4"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PASS/ID/poster.png?v=5",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "image/png",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "sandbox allow-scripts allow-forms allow-modals allow-popups allow-pointer-lock",
+    "cache-control": "no-store",
+    "access-control-allow-origin": "*"
+   },
+   "size": 239,
+   "sha256": "36bda7c0a4255742a6e16e9d5955270cf19977d057c6af31f59e91b2398b5aa4"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PASS/ID/drawing.svg",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "image/svg+xml",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "sandbox allow-scripts allow-forms allow-modals allow-popups allow-pointer-lock",
+    "cache-control": "no-store",
+    "access-control-allow-origin": "*"
+   },
+   "size": 41,
+   "sha256": "900fbe934249ad120004bd24adf66aad8817d89586273c0cc50e187bddebb601"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PASS/ID/nothere.html",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PASS/ID/..%2f..%2f..%2fkeys.json",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PASS/ID/%2e%2e/index.html",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PASS/nothere/index.html",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/ID/index.html",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PAS/ID/index.html",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 62,
+   "sha256": "0914d4e0f12993c69f57d1fe07786a62d682c698e6f6fab3dd595ecc6d9cb321"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PASS/ID/two%20words.csv",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/csv; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "sandbox allow-scripts allow-forms allow-modals allow-popups allow-pointer-lock",
+    "cache-control": "no-store",
+    "access-control-allow-origin": "*"
+   },
+   "size": 4,
+   "sha256": "5be08c9684a1d25efcee09318204824278b08bbfb4aef973ffefd0b9d7478313"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/files/ID/index.html",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox",
+    "cache-control": "no-cache"
+   },
+   "size": 164,
+   "sha256": "71327ef156e0a4ee478655a5ba69610b83acd0f004f96f84d0d3a14d22de8170"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/files/ID/countdown.js",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox",
+    "cache-control": "no-cache"
+   },
+   "size": 44,
+   "sha256": "138fd63aeb5c63d2225c9afa9c3779390376e4f905970e270b887b5fed030afb"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/files/ID/poster.png",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "image/png",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox",
+    "cache-control": "no-cache"
+   },
+   "size": 239,
+   "sha256": "36bda7c0a4255742a6e16e9d5955270cf19977d057c6af31f59e91b2398b5aa4"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/files/ID/drawing.svg",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "image/svg+xml",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox",
+    "cache-control": "no-cache"
+   },
+   "size": 41,
+   "sha256": "900fbe934249ad120004bd24adf66aad8817d89586273c0cc50e187bddebb601"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/files/ID/drawing.svg?save",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "image/svg+xml",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox",
+    "cache-control": "no-cache",
+    "content-disposition": "attachment; filename*=UTF-8''drawing.svg"
+   },
+   "size": 41,
+   "sha256": "900fbe934249ad120004bd24adf66aad8817d89586273c0cc50e187bddebb601"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/files/ID/paper.pdf",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/pdf",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox",
+    "cache-control": "no-cache"
+   },
+   "size": 4,
+   "sha256": "315d429b7714cedb6ad04ac31240145257692630457f3c88253c5beceac76027"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/files/ID/two%20words.csv",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox",
+    "cache-control": "no-cache"
+   },
+   "size": 4,
+   "sha256": "5be08c9684a1d25efcee09318204824278b08bbfb4aef973ffefd0b9d7478313"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/files/ID/two%20words.csv?save=1",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox",
+    "cache-control": "no-cache",
+    "content-disposition": "attachment; filename*=UTF-8''two%20words.csv"
+   },
+   "size": 4,
+   "sha256": "5be08c9684a1d25efcee09318204824278b08bbfb4aef973ffefd0b9d7478313"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/files/ID/nothere",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/files/ID/",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/files/ID/..%2f..%2fkeys.json",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/files/nothere/index.html",
+    "headers": {}
+   },
+   "status": 500,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 26,
+   "sha256": "0388d567f106501da8236d23df0fc4759db33ddd197180e0e08165898e17ce3a"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/files/",
+    "headers": {}
+   },
+   "status": 500,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 26,
+   "sha256": "0388d567f106501da8236d23df0fc4759db33ddd197180e0e08165898e17ce3a"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/files/ID/index.html",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 403,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 62,
+   "sha256": "0914d4e0f12993c69f57d1fe07786a62d682c698e6f6fab3dd595ecc6d9cb321"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/api/state",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {
+    "settings": {
+     "prefer": "plan",
+     "mode": "auto",
+     "priority": "best",
+     "pins": {},
+     "off": [],
+     "describe": false,
+     "check": false,
+     "sound": true,
+     "speak": false,
+     "look": "dark",
+     "autoRank": false,
+     "saveTo": ""
+    },
+    "connections": [
+     {
+      "id": "claude-code",
+      "status": "missing",
+      "detail": "Not installed",
+      "installed": false,
+      "models": null
+     },
+     {
+      "id": "codex",
+      "status": "missing",
+      "detail": "Not installed",
+      "installed": false,
+      "models": null
+     },
+     {
+      "id": "grok-cli",
+      "status": "missing",
+      "detail": "Not installed",
+      "installed": false,
+      "models": null
+     },
+     {
+      "id": "antigravity",
+      "status": "missing",
+      "detail": "Not installed",
+      "installed": false,
+      "models": null
+     },
+     {
+      "id": "anthropic",
+      "status": "ready",
+      "source": "env",
+      "hint": "good",
+      "models": [
+       "claude-opus-5-6",
+       "claude-sonnet-5-6",
+       "claude-fable-5-2",
+       "claude-haiku-5-5"
+      ],
+      "detail": "The key works"
+     },
+     {
+      "id": "openai",
+      "status": "ready",
+      "source": "env",
+      "hint": "good",
+      "models": [
+       "gpt-6.3-astra",
+       "gpt-6.2-sol",
+       "gpt-6-luna",
+       "gpt-image-2.6-sunburst",
+       "gpt-image-2.6-flare"
+      ],
+      "detail": "The key works"
+     },
+     {
+      "id": "gemini",
+      "status": "ready",
+      "source": "env",
+      "hint": "good",
+      "models": [
+       "gemini-4-neon",
+       "gemini-helium",
+       "gemini-3.8-flash",
+       "gemini-nano-banana-3",
+       "gemini-nano-banana-2.1"
+      ],
+      "detail": "The key works"
+     },
+     {
+      "id": "xai",
+      "status": "ready",
+      "source": "env",
+      "hint": "good",
+      "models": [
+       "grok-4.7",
+       "grok-4.6",
+       "grok-imagine-image-2.0"
+      ],
+      "detail": "The key works"
+     },
+     {
+      "id": "openrouter",
+      "status": "missing"
+     }
+    ],
+    "rankings": {
+     "checked": "2026-12-22",
+     "live": false,
+     "models": [
+      {
+       "id": "claude-opus-5-6",
+       "family": "claude",
+       "name": "Claude Opus 5.6",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": {
+        "in": 4,
+        "out": 20
+       }
+      },
+      {
+       "id": "claude-fable-5-2",
+       "family": "claude",
+       "name": "Claude Fable 5.2",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": {
+        "in": 8,
+        "out": 40
+       }
+      },
+      {
+       "id": "claude-sonnet-5-6",
+       "family": "claude",
+       "name": "Claude Sonnet 5.6",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": null
+      },
+      {
+       "id": "claude-haiku-5-5",
+       "family": "claude",
+       "name": "Claude Haiku 5.5",
+       "size": "small",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": null
+      },
+      {
+       "id": "gpt-6.3-astra",
+       "family": "gpt",
+       "name": "GPT-6.3 Astra",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf",
+        "audio",
+        "video"
+       ],
+       "price": {
+        "in": 8,
+        "out": 40
+       }
+      },
+      {
+       "id": "gpt-6.2-sol",
+       "family": "gpt",
+       "name": "GPT-6.2 Sol",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": {
+        "in": 2,
+        "out": 10
+       }
+      },
+      {
+       "id": "gpt-6-luna",
+       "family": "gpt",
+       "name": "GPT-6 Luna",
+       "size": "small",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": null
+      },
+      {
+       "id": "gpt-image-2.6-sunburst",
+       "family": "gpt",
+       "name": "GPT Image 2.6 Sunburst",
+       "size": "large",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "gpt-image-2.6-flare",
+       "family": "gpt",
+       "name": "GPT Image 2.6 Flare",
+       "size": "medium",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "gpt-image-2",
+       "family": "gpt",
+       "name": "GPT Image 2",
+       "size": "medium",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null,
+       "only": [
+        "codex"
+       ]
+      },
+      {
+       "id": "gemini-4-neon",
+       "family": "gemini",
+       "name": "Gemini 4 Neon",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf",
+        "audio",
+        "video"
+       ],
+       "price": {
+        "in": 3,
+        "out": 15
+       }
+      },
+      {
+       "id": "gemini-helium",
+       "family": "gemini",
+       "name": "Gemini Helium",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf",
+        "audio",
+        "video"
+       ],
+       "price": null
+      },
+      {
+       "id": "gemini-3.8-flash",
+       "family": "gemini",
+       "name": "Gemini 3.8 Flash",
+       "size": "small",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf",
+        "audio",
+        "video"
+       ],
+       "price": null
+      },
+      {
+       "id": "gemini-nano-banana-3",
+       "family": "gemini",
+       "name": "Nano Banana 3",
+       "size": "large",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "gemini-nano-banana-2.1",
+       "family": "gemini",
+       "name": "Nano Banana 2.1",
+       "size": "medium",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "grok-4.7",
+       "family": "grok",
+       "name": "Grok 4.7",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "grok-4.6",
+       "family": "grok",
+       "name": "Grok 4.6",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "grok-4.5",
+       "family": "grok",
+       "name": "Grok 4.5",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image"
+       ],
+       "price": {
+        "in": 2,
+        "out": 6
+       }
+      },
+      {
+       "id": "grok-imagine-image-2.0",
+       "family": "grok",
+       "name": "Grok Imagine 2.0",
+       "size": "large",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null,
+       "not": [
+        "grok-cli"
+       ]
+      },
+      {
+       "id": "grok-imagine-image-quality",
+       "family": "grok",
+       "name": "Grok Imagine",
+       "size": "large",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null,
+       "only": [
+        "grok-cli"
+       ]
+      }
+     ],
+     "jobs": {
+      "code": {
+       "source": {
+        "name": "FrontierCode 2.0, published by Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+       },
+       "unit": "% of its fixes ready to merge",
+       "lower": false,
+       "order": [
+        {
+         "id": "claude-opus-5-6",
+         "score": 57.6,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": 52.1,
+         "guess": false
+        },
+        {
+         "id": "claude-fable-5-2",
+         "score": 50.2,
+         "guess": false
+        },
+        {
+         "id": "gemini-4-neon",
+         "score": 46.2,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.3-astra",
+         "score": 44.1,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": 43.8,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": 37,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "web": {
+       "source": {
+        "name": "Vals web app test, reported by Digital Applied",
+        "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+       },
+       "unit": "% of apps working",
+       "lower": false,
+       "order": [
+        {
+         "id": "gpt-6.3-astra",
+         "score": 85.2,
+         "guess": false
+        },
+        {
+         "id": "claude-opus-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-4-neon",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-fable-5-2",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "think": {
+       "source": {
+        "name": "Artificial Analysis Intelligence Index 5.1",
+        "url": "https://artificialanalysis.ai/"
+       },
+       "unit": "points",
+       "lower": false,
+       "order": [
+        {
+         "id": "claude-opus-5-6",
+         "score": 65,
+         "guess": false
+        },
+        {
+         "id": "claude-fable-5-2",
+         "score": 62,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.3-astra",
+         "score": 61,
+         "guess": false
+        },
+        {
+         "id": "gemini-4-neon",
+         "score": 59,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": 59,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": 55,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "write": {
+       "source": {
+        "name": "Arena text votes, reported by Toolify",
+        "url": "https://www.toolify.ai/learn/best-ai-models"
+       },
+       "unit": "points in blind votes",
+       "lower": false,
+       "order": [
+        {
+         "id": "gpt-6.3-astra",
+         "score": 1550,
+         "guess": false
+        },
+        {
+         "id": "claude-opus-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-fable-5-2",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-4-neon",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "research": {
+       "source": {
+        "name": "Artificial Analysis AA-Omniscience 1.1, reported by Digital Applied",
+        "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+       },
+       "unit": "% wrong answers, lower is better",
+       "lower": true,
+       "order": [
+        {
+         "id": "gemini-4-neon",
+         "score": 6,
+         "guess": false
+        },
+        {
+         "id": "claude-opus-5-6",
+         "score": 7,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.3-astra",
+         "score": 22,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "social": {
+       "source": {
+        "name": "The only one with X search built in",
+        "url": "https://docs.x.ai/"
+       },
+       "unit": "",
+       "lower": false,
+       "order": [
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.5",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "image": {
+       "source": {
+        "name": "Artificial Analysis picture votes",
+        "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+       },
+       "unit": "points in blind votes",
+       "lower": false,
+       "order": [
+        {
+         "id": "gpt-image-2.6-sunburst",
+         "score": 1266,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2.6-flare",
+         "score": 1228,
+         "guess": false
+        },
+        {
+         "id": "gemini-nano-banana-3",
+         "score": 1213,
+         "guess": false
+        },
+        {
+         "id": "gemini-nano-banana-2.1",
+         "score": 1171,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-imagine-image-2.0",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-imagine-image-quality",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "edit": {
+       "source": {
+        "name": "Arena picture editing votes, reported by Neurohive",
+        "url": "https://neurohive.io/en/news/nano-banana-3-google-image-model/"
+       },
+       "unit": "points in blind votes",
+       "lower": false,
+       "order": [
+        {
+         "id": "gemini-nano-banana-3",
+         "score": 1498,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2.6-sunburst",
+         "score": 1491,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2.6-flare",
+         "score": 1443,
+         "guess": false
+        },
+        {
+         "id": "gemini-nano-banana-2.1",
+         "score": 1416,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-imagine-image-2.0",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-imagine-image-quality",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "media": {
+       "source": {
+        "name": "Reads PDF, audio and video, up to 1 million tokens",
+        "url": "https://ai.google.dev/gemini-api/docs/models"
+       },
+       "unit": "",
+       "lower": false,
+       "order": [
+        {
+         "id": "gemini-4-neon",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.3-astra",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-opus-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "chat": {
+       "source": {
+        "name": "Quick and low cost for its score",
+        "url": "https://theairankings.com/best-ai-models/"
+       },
+       "unit": "",
+       "lower": false,
+       "order": [
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-haiku-5-5",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-3.8-flash",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6-luna",
+         "score": null,
+         "guess": false
+        }
+       ]
+      }
+     }
+    },
+    "team": [
+     {
+      "job": "code",
+      "model": "Claude Opus 5.6",
+      "modelId": "claude-opus-5-6",
+      "family": "claude",
+      "conn": "anthropic"
+     },
+     {
+      "job": "web",
+      "model": "GPT-6.3 Astra",
+      "modelId": "gpt-6.3-astra",
+      "family": "gpt",
+      "conn": "openai"
+     },
+     {
+      "job": "think",
+      "model": "Claude Opus 5.6",
+      "modelId": "claude-opus-5-6",
+      "family": "claude",
+      "conn": "anthropic"
+     },
+     {
+      "job": "write",
+      "model": "GPT-6.3 Astra",
+      "modelId": "gpt-6.3-astra",
+      "family": "gpt",
+      "conn": "openai"
+     },
+     {
+      "job": "research",
+      "model": "Gemini 4 Neon",
+      "modelId": "gemini-4-neon",
+      "family": "gemini",
+      "conn": "gemini"
+     },
+     {
+      "job": "social",
+      "model": "Grok 4.7",
+      "modelId": "grok-4.7",
+      "family": "grok",
+      "conn": "xai"
+     },
+     {
+      "job": "image",
+      "model": "GPT Image 2.6 Sunburst",
+      "modelId": "gpt-image-2.6-sunburst",
+      "family": "gpt",
+      "conn": "openai"
+     },
+     {
+      "job": "edit",
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "family": "gemini",
+      "conn": "gemini"
+     },
+     {
+      "job": "media",
+      "model": "Gemini 4 Neon",
+      "modelId": "gemini-4-neon",
+      "family": "gemini",
+      "conn": "gemini"
+     },
+     {
+      "job": "chat",
+      "model": "GPT-6.2 Sol",
+      "modelId": "gpt-6.2-sol",
+      "family": "gpt",
+      "conn": "openai"
+     }
+    ],
+    "sessions": [
+     {
+      "id": "ID",
+      "title": "Fix my countdown script, paint a poster for it, and write the invite m",
+      "updatedAt": 1797910672166,
+      "runs": 1,
+      "files": 6,
+      "families": [
+       "claude",
+       "gpt"
+      ]
+     }
+    ],
+    "folder": "OUT",
+    "aaKey": false
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/api/session?id=ID",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {
+    "id": "ID",
+    "title": "Fix my countdown script, paint a poster for it, and write the invite m",
+    "createdAt": 1797910672093,
+    "updatedAt": 1797910672166,
+    "runs": [
+     {
+      "id": "RUN",
+      "prompt": "Fix my countdown script, paint a poster for it, and write the invite message. Put it all on one page.",
+      "attachments": [
+       "drawing.svg",
+       "two words.csv",
+       "paper.pdf"
+      ],
+      "mode": "auto",
+      "priority": "best",
+      "startedAt": 1797910672093,
+      "endedAt": 1797910672162,
+      "status": "done",
+      "plan": {
+       "solo": false,
+       "why": "Code, a picture and writing are different jobs.",
+       "brief": "Show name: Rooftop Friday\nColours: deep blue and amber\nPicture file: poster.png, 3:4",
+       "finish": "join",
+       "by": "GPT-6.2 Sol"
+      },
+      "parts": [
+       {
+        "id": "p1",
+        "role": "work",
+        "job": "code",
+        "title": "Fix the countdown",
+        "quote": "Fix my countdown script",
+        "ask": "Fix the countdown script so it never shows negative numbers.",
+        "needs": [],
+        "shape": "auto",
+        "model": "claude-opus-5-6",
+        "modelName": "Claude Opus 5.6",
+        "family": "claude",
+        "via": "anthropic",
+        "paidBy": "key",
+        "status": "done",
+        "startedAt": 1797910672111,
+        "endedAt": 1797910672157,
+        "text": "The timer went below zero because nothing stopped it. Now it stops at 0.\n\n```js file=countdown.js\nconst left = Math.max(0, end - Date.now());\n```",
+        "files": [
+         "countdown.js"
+        ],
+        "sources": [],
+        "found": [],
+        "usage": {
+         "in": 100,
+         "out": 50
+        },
+        "cost": 0.0014,
+        "notes": [],
+        "error": null,
+        "thinking": false,
+        "drawn": false
+       },
+       {
+        "id": "p2",
+        "role": "work",
+        "job": "image",
+        "title": "Paint the poster",
+        "quote": "paint a poster",
+        "ask": "A rooftop gig poster at dusk.",
+        "needs": [],
+        "file": "poster.png",
+        "shape": "3:4",
+        "model": "gpt-image-2.6-sunburst",
+        "modelName": "GPT Image 2.6 Sunburst",
+        "family": "gpt",
+        "via": "openai",
+        "paidBy": "key",
+        "status": "done",
+        "startedAt": 1797910672150,
+        "endedAt": 1797910672156,
+        "text": "",
+        "files": [
+         "poster.png"
+        ],
+        "sources": [],
+        "found": [],
+        "usage": {
+         "in": 20,
+         "out": 1000
+        },
+        "cost": null,
+        "notes": [],
+        "error": null,
+        "thinking": false,
+        "drawn": false
+       },
+       {
+        "id": "p3",
+        "role": "work",
+        "job": "write",
+        "title": "Write the invite",
+        "quote": "write the invite",
+        "ask": "A short invite message.",
+        "needs": [],
+        "shape": "auto",
+        "model": "gpt-6.3-astra",
+        "modelName": "GPT-6.3 Astra",
+        "family": "gpt",
+        "via": "openai",
+        "paidBy": "key",
+        "status": "done",
+        "startedAt": 1797910672150,
+        "endedAt": 1797910672157,
+        "text": "The timer went below zero because nothing stopped it. Now it stops at 0.\n\n```js file=countdown.js\nconst left = Math.max(0, end - Date.now());\n```",
+        "files": [
+         "countdown.js"
+        ],
+        "sources": [],
+        "found": [],
+        "usage": {
+         "in": 200,
+         "out": 80
+        },
+        "cost": 0.0048,
+        "notes": [],
+        "error": null,
+        "thinking": false,
+        "drawn": false
+       },
+       {
+        "id": "p4",
+        "role": "work",
+        "job": "web",
+        "title": "Build the page",
+        "quote": "Put it all on one page",
+        "ask": "One page with the poster, countdown and invite.",
+        "needs": [
+         "p1",
+         "p3"
+        ],
+        "shape": "auto",
+        "model": "gpt-6.3-astra",
+        "modelName": "GPT-6.3 Astra",
+        "family": "gpt",
+        "via": "openai",
+        "paidBy": "key",
+        "status": "done",
+        "startedAt": 1797910672157,
+        "endedAt": 1797910672160,
+        "text": "The page is ready.\n\n```html file=index.html\n<!doctype html><html lang=\"en\"><title>Rooftop Friday</title><img src=\"poster.png\" alt=\"Poster\"><p>Come up on Friday.</p><script src=\"countdown.js\"></script></html>\n```",
+        "files": [
+         "index.html"
+        ],
+        "sources": [],
+        "found": [],
+        "usage": {
+         "in": 200,
+         "out": 80
+        },
+        "cost": 0.0048,
+        "notes": [],
+        "error": null,
+        "thinking": false,
+        "drawn": false
+       }
+      ],
+      "result": {
+       "text": "The page is ready.\n\n{{file:index.html}}\n\n{{file:countdown.js}}",
+       "files": [
+        "countdown.js",
+        "poster.png",
+        "index.html"
+       ]
+      },
+      "error": null,
+      "sample": false
+     }
+    ],
+    "files": {
+     "drawing.svg": {
+      "mime": "image/svg+xml",
+      "size": 41,
+      "at": 1797910672095,
+      "given": true
+     },
+     "two words.csv": {
+      "mime": "text/csv",
+      "size": 4,
+      "at": 1797910672095,
+      "given": true
+     },
+     "paper.pdf": {
+      "mime": "application/pdf",
+      "size": 4,
+      "at": 1797910672096,
+      "given": true
+     },
+     "poster.png": {
+      "mime": "image/png",
+      "size": 239,
+      "at": 1797910672156,
+      "by": "GPT Image 2.6 Sunburst",
+      "family": "gpt",
+      "ask": "A rooftop gig poster at dusk.",
+      "alt": "Paint the poster"
+     },
+     "countdown.js": {
+      "mime": "text/javascript",
+      "size": 44,
+      "at": 1797910672157,
+      "by": "GPT-6.3 Astra",
+      "family": "gpt"
+     },
+     "index.html": {
+      "mime": "text/html",
+      "size": 164,
+      "at": 1797910672160,
+      "by": "GPT-6.3 Astra",
+      "family": "gpt"
+     }
+    },
+    "preview": "/preview/PASS/ID/",
+    "folder": "OUT\\2026-12-22 Fix my countdown script paint a poster for it an r8v"
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/api/session?id=nothere",
+    "headers": {}
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "That conversation is gone."
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/api/session",
+    "headers": {}
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "That conversation is gone."
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/api/others?job=code",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": [
+    {
+     "id": "claude-opus-5-6",
+     "name": "Claude Opus 5.6",
+     "family": "claude",
+     "conn": "anthropic"
+    },
+    {
+     "id": "claude-sonnet-5-6",
+     "name": "Claude Sonnet 5.6",
+     "family": "claude",
+     "conn": "anthropic"
+    },
+    {
+     "id": "claude-fable-5-2",
+     "name": "Claude Fable 5.2",
+     "family": "claude",
+     "conn": "anthropic"
+    },
+    {
+     "id": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "id": "gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "id": "gpt-6.2-sol",
+     "name": "GPT-6.2 Sol",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "id": "gemini-helium",
+     "name": "Gemini Helium",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "id": "grok-4.7",
+     "name": "Grok 4.7",
+     "family": "grok",
+     "conn": "xai"
+    },
+    {
+     "id": "grok-4.6",
+     "name": "Grok 4.6",
+     "family": "grok",
+     "conn": "xai"
+    }
+   ]
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/api/others?job=image",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": [
+    {
+     "id": "gpt-image-2.6-sunburst",
+     "name": "GPT Image 2.6 Sunburst",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "id": "gpt-image-2.6-flare",
+     "name": "GPT Image 2.6 Flare",
+     "family": "gpt",
+     "conn": "openai"
+    },
+    {
+     "id": "gemini-nano-banana-3",
+     "name": "Nano Banana 3",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "id": "gemini-nano-banana-2.1",
+     "name": "Nano Banana 2.1",
+     "family": "gemini",
+     "conn": "gemini"
+    },
+    {
+     "id": "grok-imagine-image-2.0",
+     "name": "Grok Imagine 2.0",
+     "family": "grok",
+     "conn": "xai"
+    }
+   ]
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/api/nothere",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "No such command."
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/api/run",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "No such command."
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/api/",
+    "headers": {}
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "No such command."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/state",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{}"
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "No such command."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/run",
+    "headers": {
+     "content-type": "text/plain"
+    },
+    "body": "{}"
+   },
+   "status": 415,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "JSON only."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/run",
+    "headers": {},
+    "body": "{}"
+   },
+   "status": 415,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "JSON only."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/run",
+    "headers": {
+     "content-type": "application/x-www-form-urlencoded"
+    },
+    "body": "{}"
+   },
+   "status": 415,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "JSON only."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/run",
+    "headers": {
+     "content-type": "application/json; charset=utf-8"
+    },
+    "body": "{\"prompt\":\"  \"}"
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "Type what you want first."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/run",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"sessionId\":\"nothere\",\"prompt\":\"hi\"}"
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "That conversation is gone."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/stop",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"runId\":\"nothere\"}"
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {}
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/stop",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": ""
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {}
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/redo",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"sessionId\":\"nothere\"}"
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "That conversation is gone."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/redo",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"sessionId\":\"ID\",\"runId\":\"nothere\",\"partId\":\"p1\"}"
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "Wait until this has finished."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/rename",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"nothere\",\"title\":\"x\"}"
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "That conversation is gone."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/rename",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"ID\",\"title\":\"A new name\"}"
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {}
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/key",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"nothere\",\"key\":\"x\"}"
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "Unknown connection."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/key",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"codex\",\"key\":\"x\"}"
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "Unknown connection."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/key",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"openrouter\",\"key\":\"good\"}"
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {
+    "status": "ready"
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/key",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"openrouter\",\"key\":\"bad\"}"
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {
+    "status": "problem"
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/key",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"openrouter\",\"key\":\"\"}"
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {
+    "status": "missing"
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/check",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"nothere\"}"
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "Cannot set properties of undefined (setting 'status')"
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/check",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"openai\"}"
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {
+    "status": "ready"
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/check",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"codex\"}"
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {
+    "status": "missing"
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/setup",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"codex\",\"step\":\"rm\"}"
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "Unknown step."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/setup",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"openai\",\"step\":\"login\"}"
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "Unknown step."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/setup",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{}"
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "Unknown step."
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/settings",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"priority\":\"quick\",\"unknown\":1}"
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {}
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/reveal",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"nothere\"}"
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "That conversation is gone."
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/api/state",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {
+    "settings": {
+     "prefer": "plan",
+     "mode": "auto",
+     "priority": "quick",
+     "pins": {},
+     "off": [],
+     "describe": false,
+     "check": false,
+     "sound": true,
+     "speak": false,
+     "look": "dark",
+     "autoRank": false,
+     "saveTo": ""
+    },
+    "connections": [
+     {
+      "id": "claude-code",
+      "status": "missing",
+      "detail": "Not installed",
+      "installed": false,
+      "models": null
+     },
+     {
+      "id": "codex",
+      "status": "missing",
+      "detail": "Not installed",
+      "installed": false,
+      "models": null
+     },
+     {
+      "id": "grok-cli",
+      "status": "missing",
+      "detail": "Not installed",
+      "installed": false,
+      "models": null
+     },
+     {
+      "id": "antigravity",
+      "status": "missing",
+      "detail": "Not installed",
+      "installed": false,
+      "models": null
+     },
+     {
+      "id": "anthropic",
+      "status": "ready",
+      "source": "env",
+      "hint": "good",
+      "models": [
+       "claude-opus-5-6",
+       "claude-sonnet-5-6",
+       "claude-fable-5-2",
+       "claude-haiku-5-5"
+      ],
+      "detail": "The key works"
+     },
+     {
+      "id": "openai",
+      "status": "ready",
+      "source": "env",
+      "hint": "good",
+      "models": [
+       "gpt-6.3-astra",
+       "gpt-6.2-sol",
+       "gpt-6-luna",
+       "gpt-image-2.6-sunburst",
+       "gpt-image-2.6-flare"
+      ],
+      "detail": "The key works"
+     },
+     {
+      "id": "gemini",
+      "status": "ready",
+      "source": "env",
+      "hint": "good",
+      "models": [
+       "gemini-4-neon",
+       "gemini-helium",
+       "gemini-3.8-flash",
+       "gemini-nano-banana-3",
+       "gemini-nano-banana-2.1"
+      ],
+      "detail": "The key works"
+     },
+     {
+      "id": "xai",
+      "status": "ready",
+      "source": "env",
+      "hint": "good",
+      "models": [
+       "grok-4.7",
+       "grok-4.6",
+       "grok-imagine-image-2.0"
+      ],
+      "detail": "The key works"
+     },
+     {
+      "id": "openrouter",
+      "status": "missing"
+     }
+    ],
+    "rankings": {
+     "checked": "2026-12-22",
+     "live": false,
+     "models": [
+      {
+       "id": "claude-opus-5-6",
+       "family": "claude",
+       "name": "Claude Opus 5.6",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": {
+        "in": 4,
+        "out": 20
+       }
+      },
+      {
+       "id": "claude-fable-5-2",
+       "family": "claude",
+       "name": "Claude Fable 5.2",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": {
+        "in": 8,
+        "out": 40
+       }
+      },
+      {
+       "id": "claude-sonnet-5-6",
+       "family": "claude",
+       "name": "Claude Sonnet 5.6",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": null
+      },
+      {
+       "id": "claude-haiku-5-5",
+       "family": "claude",
+       "name": "Claude Haiku 5.5",
+       "size": "small",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": null
+      },
+      {
+       "id": "gpt-6.3-astra",
+       "family": "gpt",
+       "name": "GPT-6.3 Astra",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf",
+        "audio",
+        "video"
+       ],
+       "price": {
+        "in": 8,
+        "out": 40
+       }
+      },
+      {
+       "id": "gpt-6.2-sol",
+       "family": "gpt",
+       "name": "GPT-6.2 Sol",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": {
+        "in": 2,
+        "out": 10
+       }
+      },
+      {
+       "id": "gpt-6-luna",
+       "family": "gpt",
+       "name": "GPT-6 Luna",
+       "size": "small",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": null
+      },
+      {
+       "id": "gpt-image-2.6-sunburst",
+       "family": "gpt",
+       "name": "GPT Image 2.6 Sunburst",
+       "size": "large",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "gpt-image-2.6-flare",
+       "family": "gpt",
+       "name": "GPT Image 2.6 Flare",
+       "size": "medium",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "gpt-image-2",
+       "family": "gpt",
+       "name": "GPT Image 2",
+       "size": "medium",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null,
+       "only": [
+        "codex"
+       ]
+      },
+      {
+       "id": "gemini-4-neon",
+       "family": "gemini",
+       "name": "Gemini 4 Neon",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf",
+        "audio",
+        "video"
+       ],
+       "price": {
+        "in": 3,
+        "out": 15
+       }
+      },
+      {
+       "id": "gemini-helium",
+       "family": "gemini",
+       "name": "Gemini Helium",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf",
+        "audio",
+        "video"
+       ],
+       "price": null
+      },
+      {
+       "id": "gemini-3.8-flash",
+       "family": "gemini",
+       "name": "Gemini 3.8 Flash",
+       "size": "small",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf",
+        "audio",
+        "video"
+       ],
+       "price": null
+      },
+      {
+       "id": "gemini-nano-banana-3",
+       "family": "gemini",
+       "name": "Nano Banana 3",
+       "size": "large",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "gemini-nano-banana-2.1",
+       "family": "gemini",
+       "name": "Nano Banana 2.1",
+       "size": "medium",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "grok-4.7",
+       "family": "grok",
+       "name": "Grok 4.7",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "grok-4.6",
+       "family": "grok",
+       "name": "Grok 4.6",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "grok-4.5",
+       "family": "grok",
+       "name": "Grok 4.5",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image"
+       ],
+       "price": {
+        "in": 2,
+        "out": 6
+       }
+      },
+      {
+       "id": "grok-imagine-image-2.0",
+       "family": "grok",
+       "name": "Grok Imagine 2.0",
+       "size": "large",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null,
+       "not": [
+        "grok-cli"
+       ]
+      },
+      {
+       "id": "grok-imagine-image-quality",
+       "family": "grok",
+       "name": "Grok Imagine",
+       "size": "large",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null,
+       "only": [
+        "grok-cli"
+       ]
+      }
+     ],
+     "jobs": {
+      "code": {
+       "source": {
+        "name": "FrontierCode 2.0, published by Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+       },
+       "unit": "% of its fixes ready to merge",
+       "lower": false,
+       "order": [
+        {
+         "id": "claude-opus-5-6",
+         "score": 57.6,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": 52.1,
+         "guess": false
+        },
+        {
+         "id": "claude-fable-5-2",
+         "score": 50.2,
+         "guess": false
+        },
+        {
+         "id": "gemini-4-neon",
+         "score": 46.2,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.3-astra",
+         "score": 44.1,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": 43.8,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": 37,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "web": {
+       "source": {
+        "name": "Vals web app test, reported by Digital Applied",
+        "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+       },
+       "unit": "% of apps working",
+       "lower": false,
+       "order": [
+        {
+         "id": "gpt-6.3-astra",
+         "score": 85.2,
+         "guess": false
+        },
+        {
+         "id": "claude-opus-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-4-neon",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-fable-5-2",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "think": {
+       "source": {
+        "name": "Artificial Analysis Intelligence Index 5.1",
+        "url": "https://artificialanalysis.ai/"
+       },
+       "unit": "points",
+       "lower": false,
+       "order": [
+        {
+         "id": "claude-opus-5-6",
+         "score": 65,
+         "guess": false
+        },
+        {
+         "id": "claude-fable-5-2",
+         "score": 62,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.3-astra",
+         "score": 61,
+         "guess": false
+        },
+        {
+         "id": "gemini-4-neon",
+         "score": 59,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": 59,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": 55,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "write": {
+       "source": {
+        "name": "Arena text votes, reported by Toolify",
+        "url": "https://www.toolify.ai/learn/best-ai-models"
+       },
+       "unit": "points in blind votes",
+       "lower": false,
+       "order": [
+        {
+         "id": "gpt-6.3-astra",
+         "score": 1550,
+         "guess": false
+        },
+        {
+         "id": "claude-opus-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-fable-5-2",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-4-neon",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "research": {
+       "source": {
+        "name": "Artificial Analysis AA-Omniscience 1.1, reported by Digital Applied",
+        "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+       },
+       "unit": "% wrong answers, lower is better",
+       "lower": true,
+       "order": [
+        {
+         "id": "gemini-4-neon",
+         "score": 6,
+         "guess": false
+        },
+        {
+         "id": "claude-opus-5-6",
+         "score": 7,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.3-astra",
+         "score": 22,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "social": {
+       "source": {
+        "name": "The only one with X search built in",
+        "url": "https://docs.x.ai/"
+       },
+       "unit": "",
+       "lower": false,
+       "order": [
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.5",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "image": {
+       "source": {
+        "name": "Artificial Analysis picture votes",
+        "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+       },
+       "unit": "points in blind votes",
+       "lower": false,
+       "order": [
+        {
+         "id": "gpt-image-2.6-sunburst",
+         "score": 1266,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2.6-flare",
+         "score": 1228,
+         "guess": false
+        },
+        {
+         "id": "gemini-nano-banana-3",
+         "score": 1213,
+         "guess": false
+        },
+        {
+         "id": "gemini-nano-banana-2.1",
+         "score": 1171,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-imagine-image-2.0",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-imagine-image-quality",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "edit": {
+       "source": {
+        "name": "Arena picture editing votes, reported by Neurohive",
+        "url": "https://neurohive.io/en/news/nano-banana-3-google-image-model/"
+       },
+       "unit": "points in blind votes",
+       "lower": false,
+       "order": [
+        {
+         "id": "gemini-nano-banana-3",
+         "score": 1498,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2.6-sunburst",
+         "score": 1491,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2.6-flare",
+         "score": 1443,
+         "guess": false
+        },
+        {
+         "id": "gemini-nano-banana-2.1",
+         "score": 1416,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-imagine-image-2.0",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-imagine-image-quality",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "media": {
+       "source": {
+        "name": "Reads PDF, audio and video, up to 1 million tokens",
+        "url": "https://ai.google.dev/gemini-api/docs/models"
+       },
+       "unit": "",
+       "lower": false,
+       "order": [
+        {
+         "id": "gemini-4-neon",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.3-astra",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-opus-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "chat": {
+       "source": {
+        "name": "Quick and low cost for its score",
+        "url": "https://theairankings.com/best-ai-models/"
+       },
+       "unit": "",
+       "lower": false,
+       "order": [
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-haiku-5-5",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-3.8-flash",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6-luna",
+         "score": null,
+         "guess": false
+        }
+       ]
+      }
+     }
+    },
+    "team": [
+     {
+      "job": "code",
+      "model": "Claude Sonnet 5.6",
+      "modelId": "claude-sonnet-5-6",
+      "family": "claude",
+      "conn": "anthropic"
+     },
+     {
+      "job": "web",
+      "model": "Claude Sonnet 5.6",
+      "modelId": "claude-sonnet-5-6",
+      "family": "claude",
+      "conn": "anthropic"
+     },
+     {
+      "job": "think",
+      "model": "Claude Sonnet 5.6",
+      "modelId": "claude-sonnet-5-6",
+      "family": "claude",
+      "conn": "anthropic"
+     },
+     {
+      "job": "write",
+      "model": "Claude Sonnet 5.6",
+      "modelId": "claude-sonnet-5-6",
+      "family": "claude",
+      "conn": "anthropic"
+     },
+     {
+      "job": "research",
+      "model": "Claude Sonnet 5.6",
+      "modelId": "claude-sonnet-5-6",
+      "family": "claude",
+      "conn": "anthropic"
+     },
+     {
+      "job": "social",
+      "model": "Grok 4.6",
+      "modelId": "grok-4.6",
+      "family": "grok",
+      "conn": "xai"
+     },
+     {
+      "job": "image",
+      "model": "GPT Image 2.6 Flare",
+      "modelId": "gpt-image-2.6-flare",
+      "family": "gpt",
+      "conn": "openai"
+     },
+     {
+      "job": "edit",
+      "model": "GPT Image 2.6 Flare",
+      "modelId": "gpt-image-2.6-flare",
+      "family": "gpt",
+      "conn": "openai"
+     },
+     {
+      "job": "media",
+      "model": "Gemini Helium",
+      "modelId": "gemini-helium",
+      "family": "gemini",
+      "conn": "gemini"
+     },
+     {
+      "job": "chat",
+      "model": "GPT-6.2 Sol",
+      "modelId": "gpt-6.2-sol",
+      "family": "gpt",
+      "conn": "openai"
+     }
+    ],
+    "sessions": [
+     {
+      "id": "ID",
+      "title": "A new name",
+      "updatedAt": 1797910672211,
+      "runs": 1,
+      "files": 6,
+      "families": [
+       "claude",
+       "gpt"
+      ]
+     }
+    ],
+    "folder": "OUT",
+    "aaKey": false
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/redo",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"sessionId\":\"ID\",\"runId\":\"RUN\",\"partId\":\"p1\"}"
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {
+    "sessionId": "ID",
+    "runId": "RUN"
+   }
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/remove",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"nothere\"}"
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {}
+  },
+  {
+   "request": {
+    "method": "POST",
+    "path": "/api/remove",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "body": "{\"id\":\"ID\"}"
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {}
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/api/session?id=ID",
+    "headers": {}
+   },
+   "status": 400,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "json": {
+    "error": "That conversation is gone."
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/preview/PASS/ID/index.html",
+    "headers": {},
+    "cookie": false
+   },
+   "status": 404,
+   "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer"
+   },
+   "size": 10,
+   "sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/api/state",
+    "headers": {}
+   },
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "cache-control": "no-store"
+   },
+   "json": {
+    "settings": {
+     "prefer": "plan",
+     "mode": "auto",
+     "priority": "quick",
+     "pins": {},
+     "off": [],
+     "describe": false,
+     "check": false,
+     "sound": true,
+     "speak": false,
+     "look": "dark",
+     "autoRank": false,
+     "saveTo": ""
+    },
+    "connections": [
+     {
+      "id": "claude-code",
+      "status": "missing",
+      "detail": "Not installed",
+      "installed": false,
+      "models": null
+     },
+     {
+      "id": "codex",
+      "status": "missing",
+      "detail": "Not installed",
+      "installed": false,
+      "models": null
+     },
+     {
+      "id": "grok-cli",
+      "status": "missing",
+      "detail": "Not installed",
+      "installed": false,
+      "models": null
+     },
+     {
+      "id": "antigravity",
+      "status": "missing",
+      "detail": "Not installed",
+      "installed": false,
+      "models": null
+     },
+     {
+      "id": "anthropic",
+      "status": "ready",
+      "source": "env",
+      "hint": "good",
+      "models": [
+       "claude-opus-5-6",
+       "claude-sonnet-5-6",
+       "claude-fable-5-2",
+       "claude-haiku-5-5"
+      ],
+      "detail": "The key works"
+     },
+     {
+      "id": "openai",
+      "status": "ready",
+      "source": "env",
+      "hint": "good",
+      "models": [
+       "gpt-6.3-astra",
+       "gpt-6.2-sol",
+       "gpt-6-luna",
+       "gpt-image-2.6-sunburst",
+       "gpt-image-2.6-flare"
+      ],
+      "detail": "The key works"
+     },
+     {
+      "id": "gemini",
+      "status": "ready",
+      "source": "env",
+      "hint": "good",
+      "models": [
+       "gemini-4-neon",
+       "gemini-helium",
+       "gemini-3.8-flash",
+       "gemini-nano-banana-3",
+       "gemini-nano-banana-2.1"
+      ],
+      "detail": "The key works"
+     },
+     {
+      "id": "xai",
+      "status": "ready",
+      "source": "env",
+      "hint": "good",
+      "models": [
+       "grok-4.7",
+       "grok-4.6",
+       "grok-imagine-image-2.0"
+      ],
+      "detail": "The key works"
+     },
+     {
+      "id": "openrouter",
+      "status": "missing"
+     }
+    ],
+    "rankings": {
+     "checked": "2026-12-22",
+     "live": false,
+     "models": [
+      {
+       "id": "claude-opus-5-6",
+       "family": "claude",
+       "name": "Claude Opus 5.6",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": {
+        "in": 4,
+        "out": 20
+       }
+      },
+      {
+       "id": "claude-fable-5-2",
+       "family": "claude",
+       "name": "Claude Fable 5.2",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": {
+        "in": 8,
+        "out": 40
+       }
+      },
+      {
+       "id": "claude-sonnet-5-6",
+       "family": "claude",
+       "name": "Claude Sonnet 5.6",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": null
+      },
+      {
+       "id": "claude-haiku-5-5",
+       "family": "claude",
+       "name": "Claude Haiku 5.5",
+       "size": "small",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": null
+      },
+      {
+       "id": "gpt-6.3-astra",
+       "family": "gpt",
+       "name": "GPT-6.3 Astra",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf",
+        "audio",
+        "video"
+       ],
+       "price": {
+        "in": 8,
+        "out": 40
+       }
+      },
+      {
+       "id": "gpt-6.2-sol",
+       "family": "gpt",
+       "name": "GPT-6.2 Sol",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": {
+        "in": 2,
+        "out": 10
+       }
+      },
+      {
+       "id": "gpt-6-luna",
+       "family": "gpt",
+       "name": "GPT-6 Luna",
+       "size": "small",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf"
+       ],
+       "price": null
+      },
+      {
+       "id": "gpt-image-2.6-sunburst",
+       "family": "gpt",
+       "name": "GPT Image 2.6 Sunburst",
+       "size": "large",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "gpt-image-2.6-flare",
+       "family": "gpt",
+       "name": "GPT Image 2.6 Flare",
+       "size": "medium",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "gpt-image-2",
+       "family": "gpt",
+       "name": "GPT Image 2",
+       "size": "medium",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null,
+       "only": [
+        "codex"
+       ]
+      },
+      {
+       "id": "gemini-4-neon",
+       "family": "gemini",
+       "name": "Gemini 4 Neon",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf",
+        "audio",
+        "video"
+       ],
+       "price": {
+        "in": 3,
+        "out": 15
+       }
+      },
+      {
+       "id": "gemini-helium",
+       "family": "gemini",
+       "name": "Gemini Helium",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf",
+        "audio",
+        "video"
+       ],
+       "price": null
+      },
+      {
+       "id": "gemini-3.8-flash",
+       "family": "gemini",
+       "name": "Gemini 3.8 Flash",
+       "size": "small",
+       "kind": "text",
+       "sees": [
+        "image",
+        "pdf",
+        "audio",
+        "video"
+       ],
+       "price": null
+      },
+      {
+       "id": "gemini-nano-banana-3",
+       "family": "gemini",
+       "name": "Nano Banana 3",
+       "size": "large",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "gemini-nano-banana-2.1",
+       "family": "gemini",
+       "name": "Nano Banana 2.1",
+       "size": "medium",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "grok-4.7",
+       "family": "grok",
+       "name": "Grok 4.7",
+       "size": "large",
+       "kind": "text",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "grok-4.6",
+       "family": "grok",
+       "name": "Grok 4.6",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image"
+       ],
+       "price": null
+      },
+      {
+       "id": "grok-4.5",
+       "family": "grok",
+       "name": "Grok 4.5",
+       "size": "medium",
+       "kind": "text",
+       "sees": [
+        "image"
+       ],
+       "price": {
+        "in": 2,
+        "out": 6
+       }
+      },
+      {
+       "id": "grok-imagine-image-2.0",
+       "family": "grok",
+       "name": "Grok Imagine 2.0",
+       "size": "large",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null,
+       "not": [
+        "grok-cli"
+       ]
+      },
+      {
+       "id": "grok-imagine-image-quality",
+       "family": "grok",
+       "name": "Grok Imagine",
+       "size": "large",
+       "kind": "image",
+       "sees": [
+        "image"
+       ],
+       "price": null,
+       "only": [
+        "grok-cli"
+       ]
+      }
+     ],
+     "jobs": {
+      "code": {
+       "source": {
+        "name": "FrontierCode 2.0, published by Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+       },
+       "unit": "% of its fixes ready to merge",
+       "lower": false,
+       "order": [
+        {
+         "id": "claude-opus-5-6",
+         "score": 57.6,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": 52.1,
+         "guess": false
+        },
+        {
+         "id": "claude-fable-5-2",
+         "score": 50.2,
+         "guess": false
+        },
+        {
+         "id": "gemini-4-neon",
+         "score": 46.2,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.3-astra",
+         "score": 44.1,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": 43.8,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": 37,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "web": {
+       "source": {
+        "name": "Vals web app test, reported by Digital Applied",
+        "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+       },
+       "unit": "% of apps working",
+       "lower": false,
+       "order": [
+        {
+         "id": "gpt-6.3-astra",
+         "score": 85.2,
+         "guess": false
+        },
+        {
+         "id": "claude-opus-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-4-neon",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-fable-5-2",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "think": {
+       "source": {
+        "name": "Artificial Analysis Intelligence Index 5.1",
+        "url": "https://artificialanalysis.ai/"
+       },
+       "unit": "points",
+       "lower": false,
+       "order": [
+        {
+         "id": "claude-opus-5-6",
+         "score": 65,
+         "guess": false
+        },
+        {
+         "id": "claude-fable-5-2",
+         "score": 62,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.3-astra",
+         "score": 61,
+         "guess": false
+        },
+        {
+         "id": "gemini-4-neon",
+         "score": 59,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": 59,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": 55,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "write": {
+       "source": {
+        "name": "Arena text votes, reported by Toolify",
+        "url": "https://www.toolify.ai/learn/best-ai-models"
+       },
+       "unit": "points in blind votes",
+       "lower": false,
+       "order": [
+        {
+         "id": "gpt-6.3-astra",
+         "score": 1550,
+         "guess": false
+        },
+        {
+         "id": "claude-opus-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-fable-5-2",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-4-neon",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "research": {
+       "source": {
+        "name": "Artificial Analysis AA-Omniscience 1.1, reported by Digital Applied",
+        "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon"
+       },
+       "unit": "% wrong answers, lower is better",
+       "lower": true,
+       "order": [
+        {
+         "id": "gemini-4-neon",
+         "score": 6,
+         "guess": false
+        },
+        {
+         "id": "claude-opus-5-6",
+         "score": 7,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.3-astra",
+         "score": 22,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "social": {
+       "source": {
+        "name": "The only one with X search built in",
+        "url": "https://docs.x.ai/"
+       },
+       "unit": "",
+       "lower": false,
+       "order": [
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.5",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "image": {
+       "source": {
+        "name": "Artificial Analysis picture votes",
+        "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+       },
+       "unit": "points in blind votes",
+       "lower": false,
+       "order": [
+        {
+         "id": "gpt-image-2.6-sunburst",
+         "score": 1266,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2.6-flare",
+         "score": 1228,
+         "guess": false
+        },
+        {
+         "id": "gemini-nano-banana-3",
+         "score": 1213,
+         "guess": false
+        },
+        {
+         "id": "gemini-nano-banana-2.1",
+         "score": 1171,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-imagine-image-2.0",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-imagine-image-quality",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "edit": {
+       "source": {
+        "name": "Arena picture editing votes, reported by Neurohive",
+        "url": "https://neurohive.io/en/news/nano-banana-3-google-image-model/"
+       },
+       "unit": "points in blind votes",
+       "lower": false,
+       "order": [
+        {
+         "id": "gemini-nano-banana-3",
+         "score": 1498,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2.6-sunburst",
+         "score": 1491,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2.6-flare",
+         "score": 1443,
+         "guess": false
+        },
+        {
+         "id": "gemini-nano-banana-2.1",
+         "score": 1416,
+         "guess": false
+        },
+        {
+         "id": "gpt-image-2",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-imagine-image-2.0",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-imagine-image-quality",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "media": {
+       "source": {
+        "name": "Reads PDF, audio and video, up to 1 million tokens",
+        "url": "https://ai.google.dev/gemini-api/docs/models"
+       },
+       "unit": "",
+       "lower": false,
+       "order": [
+        {
+         "id": "gemini-4-neon",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.3-astra",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-opus-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        }
+       ]
+      },
+      "chat": {
+       "source": {
+        "name": "Quick and low cost for its score",
+        "url": "https://theairankings.com/best-ai-models/"
+       },
+       "unit": "",
+       "lower": false,
+       "order": [
+        {
+         "id": "gpt-6.2-sol",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-sonnet-5-6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-helium",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.7",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "grok-4.6",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "claude-haiku-5-5",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gemini-3.8-flash",
+         "score": null,
+         "guess": false
+        },
+        {
+         "id": "gpt-6-luna",
+         "score": null,
+         "guess": false
+        }
+       ]
+      }
+     }
+    },
+    "team": [
+     {
+      "job": "code",
+      "model": "Claude Sonnet 5.6",
+      "modelId": "claude-sonnet-5-6",
+      "family": "claude",
+      "conn": "anthropic"
+     },
+     {
+      "job": "web",
+      "model": "Claude Sonnet 5.6",
+      "modelId": "claude-sonnet-5-6",
+      "family": "claude",
+      "conn": "anthropic"
+     },
+     {
+      "job": "think",
+      "model": "Claude Sonnet 5.6",
+      "modelId": "claude-sonnet-5-6",
+      "family": "claude",
+      "conn": "anthropic"
+     },
+     {
+      "job": "write",
+      "model": "Claude Sonnet 5.6",
+      "modelId": "claude-sonnet-5-6",
+      "family": "claude",
+      "conn": "anthropic"
+     },
+     {
+      "job": "research",
+      "model": "Claude Sonnet 5.6",
+      "modelId": "claude-sonnet-5-6",
+      "family": "claude",
+      "conn": "anthropic"
+     },
+     {
+      "job": "social",
+      "model": "Grok 4.6",
+      "modelId": "grok-4.6",
+      "family": "grok",
+      "conn": "xai"
+     },
+     {
+      "job": "image",
+      "model": "GPT Image 2.6 Flare",
+      "modelId": "gpt-image-2.6-flare",
+      "family": "gpt",
+      "conn": "openai"
+     },
+     {
+      "job": "edit",
+      "model": "GPT Image 2.6 Flare",
+      "modelId": "gpt-image-2.6-flare",
+      "family": "gpt",
+      "conn": "openai"
+     },
+     {
+      "job": "media",
+      "model": "Gemini Helium",
+      "modelId": "gemini-helium",
+      "family": "gemini",
+      "conn": "gemini"
+     },
+     {
+      "job": "chat",
+      "model": "GPT-6.2 Sol",
+      "modelId": "gpt-6.2-sol",
+      "family": "gpt",
+      "conn": "openai"
+     }
+    ],
+    "sessions": [],
+    "folder": "OUT",
+    "aaKey": false
+   }
+  }
+ ]
+}

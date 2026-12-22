@@ -19,7 +19,7 @@ pub fn open(file: PathBuf) {
 
 pub fn error(message: &str) {
     let line = format!("{} {}\n", chrono::Local::now().format("%Y-%m-%d %H:%M:%S"), hide(message));
-    eprint!("{line}");
+    let _ = std::io::stderr().write_all(line.as_bytes());
     let Some(file) = FILE.get() else { return };
     if fs::metadata(file).is_ok_and(|m| m.len() > FULL) {
         let _ = fs::rename(file, file.with_extension("old.txt"));

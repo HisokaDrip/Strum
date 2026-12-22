@@ -5,12 +5,13 @@
 //! waiting. Every change goes out to the screens under that same lock, so they see the changes in order.
 
 use std::collections::{HashMap, HashSet};
+use std::panic::AssertUnwindSafe;
 use std::sync::{Arc, Mutex, PoisonError};
 use std::time::Duration;
 
 use chrono::{DateTime, Local, Utc};
-use futures_util::StreamExt;
 use futures_util::stream::FuturesUnordered;
+use futures_util::{FutureExt, StreamExt};
 use serde::{Deserialize, Serialize};
 use serde_json::{Map, Value, json};
 use tokio::sync::mpsc::{UnboundedReceiver, UnboundedSender, unbounded_channel};
@@ -312,6 +313,10 @@ impl Engine {
                 c.emit(&state);
             }
         });
+    }
+    /// The folder for finished work that the person chose, if any.
+    pub fn save_to(&self) -> String {
+        self.with(|c| c.settings.text("saveTo").into())
     }
     /// Is anything still being worked on?
     pub fn is_busy(&self) -> bool {
@@ -626,7 +631,7 @@ impl Engine {
             let end = tokio::select! {
                 biased;
                 _ = stopped.wait_for(|s| *s) => Err(ModelError::stopped()),
-                end = work => end,
+                end = AssertUnwindSafe(work).catch_unwind() => end.unwrap_or_else(|_| Err(ModelError::other("Something went wrong inside Strum. The file log.txt in the folder .strum says more."))),
             };
             match end {
                 Ok(()) => {

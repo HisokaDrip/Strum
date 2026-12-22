@@ -123,3 +123,33 @@ impl Drop for Mock {
         let _ = self.child.wait();
     }
 }
+
+const TIMES: [&str; 5] = ["startedAt", "endedAt", "createdAt", "updatedAt", "at"];
+/// Times are never the same twice, so every time becomes 1. Texts can be changed too.
+pub fn plain(v: &Value, text: &impl Fn(&str) -> String) -> Value {
+    match v {
+        Value::Object(o) => Value::Object(o.iter().map(|(k, v)| (k.clone(), if TIMES.contains(&k.as_str()) && v.is_number() { json!(1) } else { plain(v, text) })).collect()),
+        Value::Array(a) => Value::Array(a.iter().map(|v| plain(v, text)).collect()),
+        Value::String(s) => json!(text(s)),
+        other => other.clone(),
+    }
+}
+/// Every place where two results differ.
+pub fn compare(path: &str, js: &Value, rust: &Value, out: &mut Vec<String>) {
+    match (js, rust) {
+        (Value::Object(a), Value::Object(b)) => {
+            for k in a.keys().chain(b.keys().filter(|k| !a.contains_key(*k))) {
+                compare(&format!("{path}/{k}"), a.get(k).unwrap_or(&Value::Null), b.get(k).unwrap_or(&Value::Null), out);
+            }
+        }
+        (Value::Array(a), Value::Array(b)) if a.len() == b.len() => a.iter().zip(b).enumerate().for_each(|(i, (a, b))| compare(&format!("{path}/{i}"), a, b, out)),
+        _ if js == rust => {}
+        _ => out.push(format!("{path}\n   js:   {js}\n   rust: {rust}")),
+    }
+}
+
+/// When two parts save the same file at the same moment, either may be the last one. Both versions do that.
+pub fn is_a_tie(difference: &str, run: &Value) -> bool {
+    let Some(file) = strum::re!(r"/files/([^/]+)/(by|family|size)\n").group(difference, 1) else { return false };
+    run["parts"].as_array().unwrap().iter().filter(|p| p["files"].as_array().unwrap().contains(&json!(file))).count() > 1
+}
